@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Diário de Estágios — Victor Rodrigues</title>
+  <meta name="description" content="Painel diário automatizado de vagas de estágio com análise de aderência ao currículo e sugestões de ajustes por vaga." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Atualizado diariamente às 12:00 (BRT)</span>
+        </div>
+        <h1>Radar Diário de Estágios</h1>
+        <p class="subtitle" id="candidate-subtitle">
+          Victor Rodrigues de Oliveira · Engenharia da Computação · Software, IA, Dados &amp; Automação
+        </p>
+      </div>
+
+      <div class="header-actions">
+        <span class="updated-badge" id="last-updated-badge">Carregando...</span>
+        <nav class="profile-links" aria-label="Links profissionais">
+          <a class="btn btn-ghost" href="https://github.com/Victor-ro-dev" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/victor-ro-dev10" target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+          <button type="button" class="btn btn-icon" id="theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+            <span id="theme-icon">☀️</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- KPIs -->
+    <section class="kpi-grid" aria-label="Indicadores do dia">
+      <article class="kpi-card">
+        <span class="kpi-label">Vagas Abertas</span>
+        <strong class="kpi-value" id="kpi-total">0</strong>
+        <span class="kpi-hint">Verificadas e ativas</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Novas Hoje</span>
+        <strong class="kpi-value accent-blue" id="kpi-new">0</strong>
+        <span class="kpi-hint">Descobertas na última busca</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Alta Aderência (≥80%)</span>
+        <strong class="kpi-value accent-emerald" id="kpi-high">0</strong>
+        <span class="kpi-hint">Prioridade para candidatura</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Média de Aderência</span>
+        <strong class="kpi-value" id="kpi-avg">0%</strong>
+        <span class="kpi-hint">Score médio do radar</span>
+      </article>
+    </section>
+
+    <!-- Recomendações Gerais para o Currículo Hoje -->
+    <section class="panel tips-panel" id="tips-panel">
+      <button type="button" class="tips-toggle" id="tips-toggle" aria-expanded="true" aria-controls="tips-content">
+        <div class="tips-toggle-left">
+          <span class="tips-badge">Estratégia CV</span>
+          <h2>Recomendações Gerais para o Currículo Hoje</h2>
+        </div>
+        <span class="chevron" id="tips-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="tips-content" id="tips-content">
+        <p class="daily-summary" id="daily-summary">Carregando resumo do dia...</p>
+        <ul class="tips-list" id="general-cv-tips"></ul>
+      </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="panel filters-panel" aria-label="Filtros de vagas">
+      <div class="filters-top">
+        <div class="search-box">
+          <label for="search-input" class="sr-only">Buscar por cargo, empresa ou tecnologia</label>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Buscar por cargo, empresa, Python, C#, LangGraph, Databricks..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="filters-right">
+          <label class="toggle-chip">
+            <input type="checkbox" id="only-new-toggle" />
+            <span>Apenas novas hoje</span>
+          </label>
+
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">Ordenar vagas</label>
+            <select id="sort-select">
+              <option value="score">Maior aderência</option>
+              <option value="recent">Mais recentes</option>
+              <option value="company">Empresa A–Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-groups">
+        <div class="filter-group">
+          <span class="filter-label">Modalidade / Local:</span>
+          <div class="pill-row" id="modality-pills" role="group" aria-label="Filtrar por modalidade">
+            <button type="button" class="pill active" data-modality="Todas">Todas</button>
+            <button type="button" class="pill" data-modality="Remoto">Remoto</button>
+            <button type="button" class="pill" data-modality="Híbrido SP">Híbrido SP</button>
+            <button type="button" class="pill" data-modality="Campinas">Campinas</button>
+            <button type="button" class="pill" data-modality="Sorocaba">Sorocaba</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Área:</span>
+          <div class="pill-row" id="area-pills" role="group" aria-label="Filtrar por área">
+            <button type="button" class="pill active" data-area="Todas">Todas</button>
+            <button type="button" class="pill" data-area="Engenharia de Software">Engenharia de Software</button>
+            <button type="button" class="pill" data-area="IA / ML">IA / ML</button>
+            <button type="button" class="pill" data-area="Dados">Dados</button>
+            <button type="button" class="pill" data-area="Automação">Automação</button>
+            <button type="button" class="pill" data-area="TI / Tech">TI / Tech</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista de vagas -->
+    <section class="jobs-section" aria-label="Oportunidades encontradas">
+      <div class="jobs-header">
+        <h2>Oportunidades Verificadas</h2>
+        <span class="results-count" id="results-count">0 vagas exibidas</span>
+      </div>
+
+      <div id="jobs-container" class="jobs-grid"></div>
+
+      <div id="empty-state" class="panel empty-state hidden">
+        <div class="empty-icon" aria-hidden="true">📡</div>
+        <h3 id="empty-title">Nenhuma vaga carregada ainda</h3>
+        <p id="empty-description">
+          O Radar Diário de Estágios executa todos os dias às 12:00 (horário de São Paulo). Assim que a primeira busca rodar, as oportunidades, scores de aderência e sugestões de currículo aparecerão aqui.
+        </p>
+        <button type="button" class="btn btn-primary hidden" id="reset-filters-btn">Limpar filtros</button>
+      </div>
+    </section>
+
+    <!-- Histórico de execuções -->
+    <section class="panel history-panel" aria-label="Histórico de execuções">
+      <div class="history-header">
+        <h2>Histórico de Execuções</h2>
+        <span class="history-subtitle">Últimos 30 dias</span>
+      </div>
+      <div class="table-wrap" id="history-wrap">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Vagas Abertas</th>
+              <th>Novas no Dia</th>
+              <th>Alta Aderência (≥80%)</th>
+              <th>Média</th>
+            </tr>
+          </thead>
+          <tbody id="history-tbody"></tbody>
+        </table>
+      </div>
+      <p class="history-empty" id="history-empty">Nenhuma execução registrada no histórico até o momento.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Radar Diário de Estágios · Publicado automaticamente via GitHub Pages</span>
+      <span class="mono">TZ: America/Sao_Paulo</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
