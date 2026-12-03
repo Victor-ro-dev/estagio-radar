@@ -1,13 +1,27 @@
 {
-  "last_updated": "2026-12-03T12:00:00-03:00",
+  "last_updated": "2026-12-03T19:00:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
-  "total_open": 0,
-  "new_today": 0,
-  "high_match_count": 0,
-  "avg_match": 0,
-  "daily_summary": "Aguardando a primeira execução do Radar Diário de Estágios.",
-  "general_cv_tips": [],
-  "history": []
+  "total_open": 15,
+  "new_today": 15,
+  "high_match_count": 9,
+  "avg_match": 81,
+  "daily_summary": "Foram verificadas 15 vagas de estágio abertas e ativas em 03/12/2026 (4 Remotas, 6 Híbrido SP, 4 em Campinas e 1 em Sorocaba). Destaque imediato para SiDi em Campinas (publicada hoje, 94% de aderência com seu perfil em Python/LLMs/Docker/CI/CD) e para as trilhas de Automação, Dados e Software da Visagio/v(dev) (89%–92%).",
+  "general_cv_tips": [
+    "Adicione 'Previsão de formação: Dez/2028' logo no cabeçalho/resumo — vagas como Vivo Trilha Start, Radix Geração Desafio e SiDi filtram exatamente por janela de formatura e tempo mínimo de estágio.",
+    "Inclua palavras-chave de ATS muito pedidas hoje que já fazem parte da sua prática: 'ETL / Pipelines de Dados', 'Git', 'Linux', 'Metodologias Ágeis (Scrum/Kanban)' e 'Pandas'.",
+    "Mantenha duas variações sutis do Resumo prontas: uma focada em Software/IA (destacando FastAPI, C#/.NET, LangGraph, Docker e Pytest 90%) e outra em Dados/Automação (destacando Databricks, SQL, Power BI real-time, Power Automate e VBA).",
+    "Se já usou SQL Server/SSMS ou AutoCAD 2D em disciplinas da Facens, adicione na seção de Tecnologias/Matérias para destravar vagas específicas de Banco de Dados (Hyperativa) e Engenharia em Sorocaba (UniFacens Huawei).",
+    "Atenção ao prazo curto: a vaga remota de Implantação na Gaudium encerra inscrições em 04/12/2026 (amanhã), e o Estágio Huawei na UniFacens encerra em 14/12/2026."
+  ],
+  "history": [
+    {
+      "date": "2026-12-03",
+      "total_open": 15,
+      "new_today": 15,
+      "high_match": 9,
+      "avg_match": 81
+    }
+  ]
 }

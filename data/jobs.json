@@ -1,1 +1,798 @@
-[]
+[
+  {
+    "id": "sidi-dev-software-data-operations-campinas-2026-12-03",
+    "title": "Estágio em Desenvolvimento de Software (Data Operations)",
+    "company": "SiDi",
+    "location": "Campinas, SP (Presencial)",
+    "modality": "Campinas",
+    "area": "IA / ML",
+    "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "source": "Gupy",
+    "posted_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 94,
+    "summary": "Atuação no time de Data Operations do SiDi desenvolvendo ferramentas em Python e pipelines de automação/MLOps para dados de áudio e texto (NLP, redes neurais e LLMs), com CI/CD e Docker.",
+    "matched_skills": [
+      "Python",
+      "POO",
+      "LLMs",
+      "CI/CD",
+      "Docker",
+      "Data Analytics",
+      "Git",
+      "Inglês C1"
+    ],
+    "missing_skills": [
+      "NLP / Processamento de Fala",
+      "Regex avançado"
+    ],
+    "strengths": [
+      "Formação em Engenharia da Computação (6º semestre) e disponibilidade de 2 anos batem 100% com o requisito (formatura em dez/2028).",
+      "Experiência sólida em Python, LangGraph/LLMs (Camim Coach, CreditOps AI, AgroBot), Docker e pipelines CI/CD com GitHub Actions.",
+      "Inglês C1 atende integralmente à exigência de inglês avançado em leitura, escrita e conversação."
+    ],
+    "gaps": [
+      "Seu currículo foca em agentes de texto, RAG e visão computacional (AgroBot), sem mencionar explicitamente processamento de áudio/fala ou regex."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque já na primeira linha a experiência com pipelines de IA/LLM em Python, MLOps com Docker/CI/CD e Inglês C1 para projetos globais.",
+      "highlight_experiences": [
+        "AgroBot (microsserviços Docker, LangGraph e Data Flywheel para qualidade de dados de treino)",
+        "Camim Coach (agentes LangChain/LangGraph com validação em base de 100 currículos e CI/CD GitHub Actions)",
+        "CreditOps AI (FastAPI, Docker, observabilidade Prometheus/Grafana e Pytest)"
+      ],
+      "ats_keywords": [
+        "Python",
+        "POO",
+        "MLOps",
+        "DevOps",
+        "NLP",
+        "LLMs",
+        "Docker",
+        "CI/CD",
+        "Data Analytics",
+        "Git"
+      ],
+      "bullet_suggestions": [
+        "Em AgroBot e Camim Coach, explicite o tratamento, limpeza e validação de qualidade de dados não estruturados (texto/imagens) para alimentar modelos de IA.",
+        "Adicione 'MLOps', 'DevOps' e 'Git' explicitamente na seção de Tecnologias e Competências."
+      ]
+    }
+  },
+  {
+    "id": "vdev-visagio-dev-automacao-lowcode-sp-2026-12-03",
+    "title": "Estágio: Desenvolvedor(a) Automação / Low-Code SP",
+    "company": "v(dev) / Grupo Visagio",
+    "location": "São Paulo, SP (Híbrido / Banco de Talentos)",
+    "modality": "Híbrido SP",
+    "area": "Automação",
+    "url": "https://vdev.gupy.io/jobs/11358642",
+    "source": "Gupy",
+    "posted_at": "2026-05-25",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 92,
+    "summary": "Desenvolvimento e evolução de automações de processos, orquestração e soluções conectadas com IA/GenAI usando Python, C#, JavaScript, Power Automate e metodologias ágeis.",
+    "matched_skills": [
+      "Power Automate",
+      "Python",
+      "C#",
+      "JavaScript",
+      "VBA",
+      "IA / GenAI",
+      "Cloud (Azure)"
+    ],
+    "missing_skills": [
+      "UiPath / BluePrism",
+      "Scrum / Kanban explícito"
+    ],
+    "strengths": [
+      "Na CNH você já une exatamente o combo pedido: Power Automate + Agent Builder + Python + C#/.NET + VBA (redução de 2h para 10min no SAP).",
+      "Forte diferencial em integração de automações com IA generativa e cloud (Azure e Digital Ocean)."
+    ],
+    "gaps": [
+      "A vaga cita Scrum/Kanban e ferramentas RPA como UiPath/Power Apps; seu CV não lista metodologias ágeis explicitamente."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Enfatize o perfil híbrido entre Engenharia de Software, Automação de Processos (Power Automate, Python, VBA) e Agentes de IA.",
+      "highlight_experiences": [
+        "CNH (Power Automate, Agent Builder, Python para SharePoint e automação VBA Excel-SAP)",
+        "LumeMEI (automação de cadastro em massa de planilhas usando Gemini)"
+      ],
+      "ats_keywords": [
+        "Automação de Processos",
+        "Power Automate",
+        "Python",
+        "C#",
+        "GenAI",
+        "Orquestração",
+        "Scrum",
+        "Kanban"
+      ],
+      "bullet_suggestions": [
+        "No bullet da CNH sobre Power Automate e Agent Builder, mencione o termo 'orquestração e automação de processos corporativos (RPA/Low-Code)'.",
+        "Inclua 'Metodologias Ágeis (Scrum/Kanban)' em Competências caso tenha atuado com ritos ágeis na Camim ou CNH."
+      ]
+    }
+  },
+  {
+    "id": "vdev-visagio-engenheiro-dados-sp-2026-12-03",
+    "title": "Estágio: Engenheiro(a) de Dados SP",
+    "company": "v(dev) / Grupo Visagio",
+    "location": "São Paulo, SP (Híbrido / Banco de Talentos)",
+    "modality": "Híbrido SP",
+    "area": "Dados",
+    "url": "https://vdev.gupy.io/jobs/11357663",
+    "source": "Gupy",
+    "posted_at": "2026-05-25",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 90,
+    "summary": "Modelagem, coleta, limpeza e pipelines de ETL, otimização de bancos de dados, data lakes/lakehouses e estruturação de dados para soluções de AI e GenAI.",
+    "matched_skills": [
+      "SQL",
+      "Python",
+      "Databricks",
+      "PostgreSQL",
+      "Power BI",
+      "GenAI / AI",
+      "Cloud (Azure)"
+    ],
+    "missing_skills": [
+      "Pandas explícito",
+      "Data Warehouse / Lakehouse explícito"
+    ],
+    "strengths": [
+      "Experiência direta na CNH com Databricks, SQL e eliminação de extrações manuais via conexão em tempo real com Power BI.",
+      "Experiência em modelagem PostgreSQL (Camim Coach), vetorização pgvector (LumeMEI) e RAG com ChromaDB (AgroBot)."
+    ],
+    "gaps": [
+      "Faltam termos clássicos de Engenharia de Dados no texto como 'ETL', 'Data Lake / Lakehouse' e 'Pandas'."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Para vagas de dados, destaque 'Engenharia e Análise de Dados (SQL, Databricks, PostgreSQL, Pipelines ETL e dados para IA)'.",
+      "highlight_experiences": [
+        "CNH (Databricks/SQL + Power BI em tempo real e APIs FastAPI para KPIs)",
+        "Camim Coach (modelagem PostgreSQL e migrações Alembic/Django)",
+        "LumeMEI / AgroBot (estruturação de bases vetoriais pgvector e ChromaDB para RAG)"
+      ],
+      "ats_keywords": [
+        "Engenharia de Dados",
+        "ETL",
+        "SQL",
+        "Python",
+        "Databricks",
+        "Data Lake",
+        "PostgreSQL",
+        "GenAI"
+      ],
+      "bullet_suggestions": [
+        "No bullet de Databricks/Power BI da CNH, adicione o termo 'pipeline de dados / ETL em tempo real' para facilitar o match semântico.",
+        "Se usou Pandas nos scripts da CNH ou CreditOps AI, adicione 'Pandas' junto a Python em Tecnologias."
+      ]
+    }
+  },
+  {
+    "id": "vdev-visagio-dev-software-remoto-2026-12-03",
+    "title": "Estágio: Desenvolvedor(a) de Software",
+    "company": "v(dev) / Grupo Visagio",
+    "location": "Remoto (Brasil / Banco de Talentos)",
+    "modality": "Remoto",
+    "area": "Engenharia de Software",
+    "url": "https://vdev.gupy.io/jobs/11357264",
+    "source": "Gupy",
+    "posted_at": "2026-05-25",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 89,
+    "summary": "Atuação full-cycle em desenvolvimento front-end e/ou back-end, correção de bugs, arquitetura de sistemas e padrões de projeto em ambiente ágil 100% remoto.",
+    "matched_skills": [
+      "C#",
+      ".NET",
+      "Python",
+      "FastAPI",
+      "React / Next.js",
+      "Angular",
+      "POO / SOLID",
+      "Clean Architecture"
+    ],
+    "missing_skills": [
+      "Metodologias ágeis explícitas"
+    ],
+    "strengths": [
+      "Domina justamente a stack citada como diferencial na vaga (C# e .NET na CNH e LumeMEI) além de React/Next.js/Angular.",
+      "Currículo já comprova aplicação prática de POO, Design Patterns, SOLID, Clean Architecture e testes automatizados (90% cobertura)."
+    ],
+    "gaps": [
+      "A vaga pede familiaridade com metodologias ágeis e ciclo discovery-delivery; vale explicitar isso nas experiências."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Mantenha o foco em Engenharia de Software Full-Stack (C#/.NET, Python/FastAPI, React/Next.js) com boas práticas de arquitetura e testes.",
+      "highlight_experiences": [
+        "Camim Coach (SaaS full-stack FastAPI/Django + React/Next.js, Clean Architecture, SOLID e 90% cobertura Pytest)",
+        "CNH (APIs em C#/.NET integradas a Angular e SharePoint)",
+        "LumeMEI (SaaS C#/ASP.NET + Next.js/TypeScript)"
+      ],
+      "ats_keywords": [
+        "C#",
+        ".NET",
+        "Back-end",
+        "Front-end",
+        "SOLID",
+        "Design Patterns",
+        "Clean Architecture",
+        "Metodologias Ágeis"
+      ],
+      "bullet_suggestions": [
+        "Na Camim Coach, mencione atuação em todo o ciclo de desenvolvimento (levantamento com clientes até deploy contínuo em produção)."
+      ]
+    }
+  },
+  {
+    "id": "radix-geracao-desafio-remoto-2026-12-03",
+    "title": "Programa de Estágio Radix | Geração Desafio (Tecnologia)",
+    "company": "Radix Engenharia e Software",
+    "location": "Remoto (Remote-First / Brasil)",
+    "modality": "Remoto",
+    "area": "Engenharia de Software",
+    "url": "https://radix.inhire.app/vagas/535e3ecb-30af-4d84-919a-2a9c09a658d8/programa-de-estagio-radix-or-geracao-desafio",
+    "source": "InHire",
+    "posted_at": "2026-11-01",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 88,
+    "summary": "Programa de estágio em tecnologia Remote-First para projetos nacionais e globais de engenharia de software, dados e transformação digital, com foco em Engenharia da Computação (formatura Dez/2028).",
+    "matched_skills": [
+      "Engenharia da Computação",
+      "Formação Dez/2028",
+      "Inglês C1",
+      "Software & Dados",
+      "Projetos Reais"
+    ],
+    "missing_skills": [
+      "Iniciativas estudantis / extensão explícitas"
+    ],
+    "strengths": [
+      "Sua previsão de formatura (Dez/2028) e curso (Engenharia da Computação) coincidem exatamente com o critério do programa.",
+      "Inglês C1 e vivência apresentando produtos para clientes (Camim Coach) superam a exigência de inglês intermediário e comunicação com clientes."
+    ],
+    "gaps": [
+      "O edital cita como diferencial participação em grupos de pesquisa, empresa júnior ou projetos de extensão (seus projetos pessoais e Innovation Labs ajudam a cobrir isso)."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Inclua no topo do resumo 'Previsão de formação: Dez/2028 | Inglês C1 | Disponibilidade para projetos globais Remote-First'.",
+      "highlight_experiences": [
+        "CNH Innovation Labs (desenvolvimento colaborativo de soluções internas)",
+        "Camim Coach (apresentações do produto e aquisição de 10 clientes)",
+        "AgroBot e LumeMEI (projetos acadêmicos com entrega completa)"
+      ],
+      "ats_keywords": [
+        "Engenharia da Computação",
+        "Dez/2028",
+        "Remote-First",
+        "Inglês Avançado",
+        "Projetos de Tecnologia",
+        "Dados"
+      ],
+      "bullet_suggestions": [
+        "Destaque em AgroBot e LumeMEI o trabalho em equipe/projeto acadêmico de impacto real e sua participação no Innovation Labs da CNH."
+      ]
+    }
+  },
+  {
+    "id": "eldorado-validacao-automotiva-campinas-2026-12-03",
+    "title": "Estágio de Validação Automotiva",
+    "company": "Instituto de Pesquisas Eldorado",
+    "location": "Campinas, SP (Presencial)",
+    "modality": "Campinas",
+    "area": "Automação",
+    "url": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI3ODU5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "source": "Gupy",
+    "posted_at": "2026-11-03",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 85,
+    "summary": "Desenvolvimento de scripts, frameworks e ferramentas em Python para automação de testes, coleta de logs e validação de sistemas automotivos embarcados no Instituto Eldorado.",
+    "matched_skills": [
+      "Python",
+      "Pytest",
+      "Automação de Testes",
+      "Git",
+      "Inglês C1",
+      "Engenharia da Computação"
+    ],
+    "missing_skills": [
+      "Protocolos CAN / LIN",
+      "C / C++",
+      "Robot Framework"
+    ],
+    "strengths": [
+      "Domínio comprovado de Python, Pytest (90% cobertura na Camim Coach + CreditOps AI) e automação de rotinas e logs.",
+      "Formação em Engenharia da Computação na Facens com matérias de Sistemas Operacionais e Redes."
+    ],
+    "gaps": [
+      "Os diferenciais mencionam protocolos automotivos (CAN, LIN, serial), C/C++ e embarcados (Arduino/Raspberry Pi), que não aparecem no currículo."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Para o Eldorado, enfatize automação em Python, testes automatizados com Pytest e engenharia de qualidade/validação.",
+      "highlight_experiences": [
+        "Camim Coach (testes automatizados com Pytest atingindo 90% de cobertura)",
+        "CreditOps AI (Pytest, Ruff, Pyright e métricas/logs com Prometheus e Grafana)",
+        "CNH (automações Python/API e redução de tempo operacional)"
+      ],
+      "ats_keywords": [
+        "Python",
+        "Pytest",
+        "Automação de Testes",
+        "Git",
+        "Logs",
+        "Sistemas Operacionais",
+        "Inglês Técnico"
+      ],
+      "bullet_suggestions": [
+        "Se já trabalhou com C/C++, Arduino ou comunicação serial em disciplinas da Facens, liste em 'Tecnologias' ou em 'Matérias relevantes'."
+      ]
+    }
+  },
+  {
+    "id": "just-solutions-bi-analytics-dataviz-sp-2026-12-03",
+    "title": "Estágio em BI e Analytics/DataViz",
+    "company": "Just Solutions",
+    "location": "São Paulo, SP (Híbrido)",
+    "modality": "Híbrido SP",
+    "area": "Dados",
+    "url": "https://justsolutions.gupy.io/job/eyJqb2JJZCI6MTI4OTE5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "source": "Gupy",
+    "posted_at": "2026-11-23",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 84,
+    "summary": "Atuação na frente de BI, Analytics e DataViz com consultas SQL (BigQuery), construção de dashboards em Power BI, métricas de CRM e recomendações orientadas a dados.",
+    "matched_skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Análise de Dados",
+      "KPIs",
+      "Comunicação"
+    ],
+    "missing_skills": [
+      "BigQuery",
+      "DAX / Power Query explícitos",
+      "Métricas de CRM"
+    ],
+    "strengths": [
+      "Experiência exata na CNH com SQL, extração de KPIs e conexão em tempo real entre Databricks e Power BI.",
+      "Vivência em apresentações para clientes e stakeholders (Camim Coach), ótima para o pilar de storytelling com dados."
+    ],
+    "gaps": [
+      "Seu currículo não menciona DAX, Power Query nem Google BigQuery explicitamente."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque sua experiência atual como Estagiário de Data Analyst na CNH com foco em SQL, Power BI e geração de KPIs.",
+      "highlight_experiences": [
+        "CNH (Databricks/SQL + Power BI real-time eliminando extrações manuais de 3h)",
+        "CNH (automação Excel-SAP e KPIs da manufatura)"
+      ],
+      "ats_keywords": [
+        "SQL",
+        "Power BI",
+        "BI",
+        "Analytics",
+        "DataViz",
+        "KPIs",
+        "Storytelling com Dados"
+      ],
+      "bullet_suggestions": [
+        "Detalhe no bullet de Power BI da CNH se utilizou DAX, Power Query ou modelagem estrela para construir os painéis de KPIs."
+      ]
+    }
+  },
+  {
+    "id": "hyperativa-banco-de-dados-sp-2026-12-03",
+    "title": "Estagiário em Banco de Dados",
+    "company": "Hyperativa",
+    "location": "São Paulo, SP (Híbrido / Home Office)",
+    "modality": "Híbrido SP",
+    "area": "Dados",
+    "url": "https://hyperativa.gupy.io/jobs/12906893",
+    "source": "Gupy",
+    "posted_at": "2026-11-17",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 83,
+    "summary": "Suporte técnico com consultas SQL, scripts em SQL Management Studio, processamento de arquivos e apoio em relatórios com Excel e Power BI.",
+    "matched_skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "PostgreSQL",
+      "Processamento de Arquivos",
+      "Inglês C1"
+    ],
+    "missing_skills": [
+      "Microsoft SQL Server Management Studio (SSMS)"
+    ],
+    "strengths": [
+      "Atende com folga todos os requisitos obrigatórios e desejáveis (Engenharia da Computação, SQL, Power BI, Excel e Inglês C1).",
+      "Experiência em processamento em massa de arquivos e planilhas (CNH e LumeMEI)."
+    ],
+    "gaps": [
+      "A vaga menciona Microsoft SQL Management Studio; o CV cita SQL e PostgreSQL de forma geral."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Mantenha SQL, bancos relacionais e Power BI bem visíveis na primeira metade do currículo.",
+      "highlight_experiences": [
+        "CNH (SQL/Databricks, Power BI e processamento de bases Excel-SAP)",
+        "Camim Coach (modelagem PostgreSQL e migrações)",
+        "LumeMEI (processamento automatizado de planilhas)"
+      ],
+      "ats_keywords": [
+        "SQL",
+        "Banco de Dados",
+        "Power BI",
+        "Excel",
+        "Processamento de Arquivos",
+        "Relatórios"
+      ],
+      "bullet_suggestions": [
+        "Caso já tenha usado SQL Server/SSMS na CNH ou em C#/.NET, inclua 'SQL Server' ao lado de PostgreSQL na lista de Dados."
+      ]
+    }
+  },
+  {
+    "id": "vivo-programa-estagio-2027-start-sp-campinas-2026-12-03",
+    "title": "Programa de Estágio Vivo 2027 | Trilha Start",
+    "company": "Vivo (Telefônica Brasil)",
+    "location": "São Paulo e Campinas, SP (Híbrido 3x2)",
+    "modality": "Híbrido SP",
+    "area": "TI / Tech",
+    "url": "https://vivo.gupy.io/jobs/12875082",
+    "source": "Gupy",
+    "posted_at": "2026-11-13",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 81,
+    "summary": "Programa corporativo de estágio em ecossistema digital, 5G e tecnologia da Vivo, em modelo híbrido (3 dias presenciais, 2 em casa) com vagas em São Paulo e Campinas.",
+    "matched_skills": [
+      "Formação Dez/2028",
+      "Tecnologia e Inovação",
+      "Trabalho Colaborativo",
+      "Análise de Dados",
+      "Inglês C1"
+    ],
+    "missing_skills": [
+      "Narrativa de impacto comportamental / 5 Paixões"
+    ],
+    "strengths": [
+      "Previsão de formatura (Dez/2028) está exatamente dentro da janela exigida (Mar/2028 a Dez/2030).",
+      "Perfil forte em transformação digital, agilidade, inovação (CNH Innovation Labs) e foco no cliente (Camim Coach)."
+    ],
+    "gaps": [
+      "Programas corporativos como a Vivo avaliam muito fit cultural, simplicidade e resolução prática de problemas além do código."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Valorize seu perfil protagonista, orientado a resultados mensuráveis e colaboração entre áreas de negócio e tecnologia.",
+      "highlight_experiences": [
+        "CNH (Innovation Labs e redução de gargalos operacionais)",
+        "Camim Coach (apresentação a clientes e aquisição de +100 usuários)"
+      ],
+      "ats_keywords": [
+        "Transformação Digital",
+        "Inovação",
+        "Resultados",
+        "Colaboração",
+        "Proatividade",
+        "Dez/2028"
+      ],
+      "bullet_suggestions": [
+        "Na inscrição da Gupy, alinhe os resultados quantitativos da CNH e Camim às 5 competências comportamentais da Vivo (simplicidade, curiosidade, resultado)."
+      ]
+    }
+  },
+  {
+    "id": "geopixel-banco-de-dados-remoto-2026-12-03",
+    "title": "Estágio com ênfase em Banco de Dados",
+    "company": "Geopixel",
+    "location": "Remoto (Brasil)",
+    "modality": "Remoto",
+    "area": "Dados",
+    "url": "https://geopixel.gupy.io/jobs/12775883",
+    "source": "Gupy",
+    "posted_at": "2026-10-28",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 78,
+    "summary": "Estágio 100% remoto em estruturação e qualidade de bancos de dados, consultas SQL, automação de rotinas com Python e apoio em PostgreSQL/PostGIS.",
+    "matched_skills": [
+      "SQL",
+      "Python",
+      "PostgreSQL",
+      "Excel",
+      "Automação de Dados"
+    ],
+    "missing_skills": [
+      "QGIS",
+      "PostGIS / GeoPandas",
+      "Geoprocessamento"
+    ],
+    "strengths": [
+      "Forte aderência técnica na parte de SQL, PostgreSQL, automação de validação de dados em Python e Excel.",
+      "Experiência prévia com bancos PostgreSQL em produção (Camim Coach) e visão computacional/imagens (AgroBot)."
+    ],
+    "gaps": [
+      "A vaga pede foco específico em Geoprocessamento (QGIS, dados vetoriais, PostGIS) e cursos afins, embora aceite Análise de Dados/correlatos."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Enfatize seu domínio de PostgreSQL, consultas SQL e automação em Python para qualidade e padronização de dados.",
+      "highlight_experiences": [
+        "Camim Coach (modelagem PostgreSQL e testes de consistência)",
+        "CNH (scripts Python para análise e padronização de bases)"
+      ],
+      "ats_keywords": [
+        "SQL",
+        "PostgreSQL",
+        "Python",
+        "Qualidade de Dados",
+        "Excel",
+        "Automação"
+      ],
+      "bullet_suggestions": [
+        "Se tiver interesse na vaga, vale testar o básico de QGIS/GeoPandas em um mini-experimento para preencher o requisito principal."
+      ]
+    }
+  },
+  {
+    "id": "eldorado-suporte-ti-campinas-2026-12-03",
+    "title": "Estagiário(a) de Suporte de TI",
+    "company": "Instituto de Pesquisas Eldorado",
+    "location": "Campinas, SP (Presencial)",
+    "modality": "Campinas",
+    "area": "TI / Tech",
+    "url": "https://institutoeldorado.gupy.io/jobs/12823824",
+    "source": "Gupy",
+    "posted_at": "2026-11-04",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 76,
+    "summary": "Atuação em suporte de TI, administração de ambientes Microsoft 365/SharePoint, redes, Linux/Windows, inventário de ativos e melhoria contínua de infraestrutura.",
+    "matched_skills": [
+      "SharePoint",
+      "Microsoft 365",
+      "Redes de Computadores",
+      "Engenharia da Computação",
+      "Inglês C1"
+    ],
+    "missing_skills": [
+      "Hardware / Suporte N1 explícito",
+      "Linux explícito no CV"
+    ],
+    "strengths": [
+      "Vivência real na CNH integrando SharePoint, Power Automate e ecossistema Microsoft.",
+      "Cursa Engenharia da Computação com disciplinas de Redes e Sistemas Operacionais, além de Inglês C1."
+    ],
+    "gaps": [
+      "Seu currículo atual é muito forte em desenvolvimento e IA, o que pode parecer 'acima' ou distante de rotinas de suporte N1/hardware."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Para vagas de TI/Infra, valorize sua experiência com ecossistema Microsoft/SharePoint, Linux/Docker e troubleshooting.",
+      "highlight_experiences": [
+        "CNH (soluções e automações para SharePoint e ecossistema Microsoft)",
+        "Facens (disciplinas de Redes e Sistemas Operacionais)"
+      ],
+      "ats_keywords": [
+        "SharePoint",
+        "Microsoft 365",
+        "Redes",
+        "Linux",
+        "Windows",
+        "Infraestrutura",
+        "Inglês Técnico"
+      ],
+      "bullet_suggestions": [
+        "Inclua 'Linux' junto a Docker/Cloud em Competências e destaque a administração/integração do ambiente Microsoft/SharePoint na CNH."
+      ]
+    }
+  },
+  {
+    "id": "vinci-axians-ti-cat-sp-2026-12-03",
+    "title": "Estágio em TI | CAT (Central de Atendimento e Monitoramento)",
+    "company": "VINCI Energies / Axians",
+    "location": "São Paulo, SP (Híbrido)",
+    "modality": "Híbrido SP",
+    "area": "TI / Tech",
+    "url": "https://programa-estagio-ve.gupy.io/job/eyJqb2JJZCI6MTI4OTcxNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "source": "Gupy",
+    "posted_at": "2026-11-16",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 73,
+    "summary": "Atuação híbrida na Axians (VINCI Energies) em São Paulo com gestão de chamados (EasyVista), monitoramento de ambientes (Zabbix) e suporte de redes e TI.",
+    "matched_skills": [
+      "Monitoramento / Observabilidade",
+      "Redes",
+      "Excel",
+      "Inglês C1",
+      "Processos de TI"
+    ],
+    "missing_skills": [
+      "Zabbix",
+      "EasyVista / ITSM"
+    ],
+    "strengths": [
+      "Experiência em observabilidade e monitoramento de serviços em produção (Prometheus e Grafana no CreditOps AI) e base acadêmica de Redes.",
+      "Inglês C1 atende como diferencial imediato em multinacional francesa."
+    ],
+    "gaps": [
+      "Foco da vaga é operação/atendimento ITSM (EasyVista, Zabbix) e não desenvolvimento de software."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque sua facilidade com monitoramento de sistemas, comunicação clara com usuários e base em Redes.",
+      "highlight_experiences": [
+        "CreditOps AI (monitoramento de latência e saúde de serviços em produção com Prometheus/Grafana)",
+        "CNH (documentação, planilhas e automação de rotinas operacionais)"
+      ],
+      "ats_keywords": [
+        "Monitoramento",
+        "Redes de Computadores",
+        "ITSM",
+        "Pacote Office",
+        "Inglês"
+      ],
+      "bullet_suggestions": [
+        "Relacione sua vivência com Prometheus/Grafana ao conceito de monitoramento proativo de infraestrutura e SLAs."
+      ]
+    }
+  },
+  {
+    "id": "net-turbo-telecom-ti-campinas-2026-12-03",
+    "title": "Estágio em TI (Infraestrutura, Sistemas e Cloud)",
+    "company": "Net Turbo Telecom",
+    "location": "Campinas, SP (Presencial)",
+    "modality": "Campinas",
+    "area": "TI / Tech",
+    "url": "https://netturbotelecom.gupy.io/jobs/12847248",
+    "source": "Gupy",
+    "posted_at": "2026-11-06",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 72,
+    "summary": "Estágio presencial em Campinas com vivência em rotinas de TI corporativa, infraestrutura, cloud, redes, testes e validação de sistemas.",
+    "matched_skills": [
+      "Engenharia da Computação",
+      "Cloud (Azure / Digital Ocean)",
+      "Sistemas e Testes",
+      "Redes",
+      "Documentação"
+    ],
+    "missing_skills": [
+      "Vivência em operação telecom / ISP"
+    ],
+    "strengths": [
+      "Atende plenamente à formação exigida (Engenharia da Computação) e traz experiência prévia em cloud, testes e sistemas.",
+      "Forte perfil analítico e de melhoria contínua de processos (CNH e Camim Coach)."
+    ],
+    "gaps": [
+      "Escopo mais generalista de suporte/infraestrutura do que engenharia de software ou IA."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Equilibre a apresentação entre sistemas corporativos, cloud e testes/validação de ambientes.",
+      "highlight_experiences": [
+        "CNH (manutenção de sistemas corporativos e melhoria contínua de processos)",
+        "CreditOps AI / Camim Coach (cloud Azure/Digital Ocean e testes)"
+      ],
+      "ats_keywords": [
+        "Infraestrutura",
+        "Sistemas",
+        "Cloud",
+        "Testes",
+        "Redes",
+        "Melhoria Contínua"
+      ],
+      "bullet_suggestions": [
+        "Na CNH, dê visibilidade ao suporte à manutenção de sistemas e documentação técnica."
+      ]
+    }
+  },
+  {
+    "id": "gaudium-implantacao-remoto-2026-12-03",
+    "title": "Estagiário de Implantação (Apps & Operações Tech)",
+    "company": "Gaudium",
+    "location": "Remoto (100% Home Office)",
+    "modality": "Remoto",
+    "area": "TI / Tech",
+    "url": "https://gaudium.gupy.io/jobs/12884181",
+    "source": "Gupy",
+    "posted_at": "2026-11-13",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 70,
+    "summary": "Vaga 100% remota (inscrições até 04/12/2026) na empresa dona da plataforma Machine: implantação e atualização de apps Android/iOS, conformidade Google Play/App Store e interface com clientes.",
+    "matched_skills": [
+      "Formação Dez/2028",
+      "Plataformas Digitais",
+      "Contato com Clientes",
+      "Organização",
+      "Trabalho Remoto"
+    ],
+    "missing_skills": [
+      "Publicação Google Play / App Store",
+      "Google Workspace explícito"
+    ],
+    "strengths": [
+      "Já trabalhou 100% remoto na Camim Coach com contato direto com clientes (apresentações e onboarding de +100 usuários).",
+      "Formação em Dez/2028 cumpre o requisito mínimo (a partir de Dez/2027)."
+    ],
+    "gaps": [
+      "Vaga operacional de publicação/configuração de apps white-label (inscrição encerra em 04/12/2026 — aplicar rápido se houver interesse)."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque a experiência com trabalho 100% remoto, onboarding de clientes e gestão de releases/deploy.",
+      "highlight_experiences": [
+        "Camim Coach (trabalho remoto, apresentações para clientes e entregas de produto SaaS)",
+        "CNH (organização de processos e redução de tempo de cadastro)"
+      ],
+      "ats_keywords": [
+        "Implantação",
+        "Trabalho Remoto",
+        "Plataformas Digitais",
+        "Clientes",
+        "Google Workspace"
+      ],
+      "bullet_suggestions": [
+        "Se aplicar hoje (prazo 04/12), realce sua experiência remota na Camim Coach e atenção a padrões/compliance."
+      ]
+    }
+  },
+  {
+    "id": "unifacens-estagio-huawei-sorocaba-2026-12-03",
+    "title": "Estágio Huawei (Projeto ICT Academy)",
+    "company": "UniFacens",
+    "location": "Sorocaba, SP (Presencial na Facens)",
+    "modality": "Sorocaba",
+    "area": "TI / Tech",
+    "url": "https://facens.gupy.io/jobs/12732884",
+    "source": "Gupy",
+    "posted_at": "2026-10-15",
+    "verified_at": "2026-12-03",
+    "is_new_today": true,
+    "match_score": 68,
+    "summary": "Atuação presencial em Sorocaba no Projeto Huawei – ICT UniFacens apoiando projetos técnicos, documentação, análise de dados/planilhas e revisões em AutoCAD 2D.",
+    "matched_skills": [
+      "Estudante Facens",
+      "Análise de Dados",
+      "Planilhas",
+      "Inglês C1",
+      "Documentação Técnica"
+    ],
+    "missing_skills": [
+      "AutoCAD 2D"
+    ],
+    "strengths": [
+      "Localização imbatível (Sorocaba, dentro do próprio campus da Facens) e alinhamento total com ambiente acadêmico de tecnologia.",
+      "Domínio de planilhas, automação de dados e Inglês C1."
+    ],
+    "gaps": [
+      "Exige vivência acadêmica ou prática com AutoCAD 2D, que não consta no currículo atual."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Se você já cursou Desenho Técnico / AutoCAD na Engenharia da Computação na Facens, inclua imediatamente no currículo.",
+      "highlight_experiences": [
+        "Facens (projetos acadêmicos de tecnologia como AgroBot e LumeMEI)",
+        "CNH (organização de dados, planilhas e automação de processos)"
+      ],
+      "ats_keywords": [
+        "Facens",
+        "Projetos Técnicos",
+        "Análise de Dados",
+        "AutoCAD",
+        "Inglês",
+        "Documentação"
+      ],
+      "bullet_suggestions": [
+        "Inclua uma linha com disciplinas/ferramentas de desenho técnico ou projetos universitários realizados na Facens caso possua contato com AutoCAD."
+      ]
+    }
+  }
+]
