@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-03T19:00:00-03:00",
+  "last_updated": "2026-12-03T20:17:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
-  "total_open": 15,
-  "new_today": 15,
-  "high_match_count": 9,
-  "avg_match": 81,
-  "daily_summary": "Foram verificadas 15 vagas de estágio abertas e ativas em 03/12/2026 (4 Remotas, 6 Híbrido SP, 4 em Campinas e 1 em Sorocaba). Destaque imediato para SiDi em Campinas (publicada hoje, 94% de aderência com seu perfil em Python/LLMs/Docker/CI/CD) e para as trilhas de Automação, Dados e Software da Visagio/v(dev) (89%–92%).",
+  "total_open": 18,
+  "new_today": 5,
+  "high_match_count": 14,
+  "avg_match": 85,
+  "daily_summary": "Foram verificadas 18 vagas de estágio abertas e ativas em 03/12/2026 (4 Remotas, 9 em São Paulo, 4 em Campinas e 1 em Sorocaba), com média de aderência de 85% e 14 vagas acima de 80%. Destaque para as 5 novas descobertas de hoje: Instituto Eldorado em Análise de Dados e IA (95%, Campinas), KPMG RAS AI / Lighthouse Technology (93%, SP), Brasoftware Desenvolvimento de Soluções (92%, SP), Visagio Data Science e IA Generativa (91%, SP) e Grupo Solví em Dados e Tecnologia (87%, SP).",
   "general_cv_tips": [
-    "Adicione 'Previsão de formação: Dez/2028' logo no cabeçalho/resumo — vagas como Vivo Trilha Start, Radix Geração Desafio e SiDi filtram exatamente por janela de formatura e tempo mínimo de estágio.",
-    "Inclua palavras-chave de ATS muito pedidas hoje que já fazem parte da sua prática: 'ETL / Pipelines de Dados', 'Git', 'Linux', 'Metodologias Ágeis (Scrum/Kanban)' e 'Pandas'.",
-    "Mantenha duas variações sutis do Resumo prontas: uma focada em Software/IA (destacando FastAPI, C#/.NET, LangGraph, Docker e Pytest 90%) e outra em Dados/Automação (destacando Databricks, SQL, Power BI real-time, Power Automate e VBA).",
-    "Se já usou SQL Server/SSMS ou AutoCAD 2D em disciplinas da Facens, adicione na seção de Tecnologias/Matérias para destravar vagas específicas de Banco de Dados (Hyperativa) e Engenharia em Sorocaba (UniFacens Huawei).",
-    "Atenção ao prazo curto: a vaga remota de Implantação na Gaudium encerra inscrições em 04/12/2026 (amanhã), e o Estágio Huawei na UniFacens encerra em 14/12/2026."
+    "Adicione 'Git / GitHub', 'Linux' e 'Pandas' explicitamente na seção de Tecnologias — apareceram em quase todas as vagas top de hoje (Eldorado Dados e IA, SiDi, Brasoftware e v(dev) Dados).",
+    "Inclua 'Previsão de formação: Dez/2028 | Inglês C1' logo no cabeçalho/resumo para passar automaticamente nos filtros de elegibilidade da Radix, Vivo Trilha Start, SiDi e Eldorado.",
+    "No projeto AgroBot, explicite 'Visão Computacional, curadoria de imagens (EXIF) e busca semântica com ChromaDB' — isso eleva imediatamente seu fit com Eldorado (95%) e SiDi (94%).",
+    "No bloco da CNH, use termos de alto impacto em ATS como 'Pipelines ETL em tempo real (Databricks/SQL + Power BI)', 'ecossistema Microsoft / Power Platform' e 'orquestração RPA/Low-Code' para maximizar aderência com KPMG, Brasoftware e Visagio.",
+    "Atenção aos prazos curtos: Gaudium (Remoto) encerra inscrições amanhã (04/12/2026), UniFacens Huawei encerra em 14/12/2026 e Vivo Trilha Start encerra em 16/12/2026."
   ],
   "history": [
     {
       "date": "2026-12-03",
-      "total_open": 15,
-      "new_today": 15,
-      "high_match": 9,
-      "avg_match": 81
+      "total_open": 18,
+      "new_today": 5,
+      "high_match": 14,
+      "avg_match": 85
     }
   ]
 }
