@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-03T20:17:00-03:00",
+  "last_updated": "2026-12-06T17:27:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
   "total_open": 18,
-  "new_today": 5,
-  "high_match_count": 14,
-  "avg_match": 85,
-  "daily_summary": "Foram verificadas 18 vagas de estágio abertas e ativas em 03/12/2026 (4 Remotas, 9 em São Paulo, 4 em Campinas e 1 em Sorocaba), com média de aderência de 85% e 14 vagas acima de 80%. Destaque para as 5 novas descobertas de hoje: Instituto Eldorado em Análise de Dados e IA (95%, Campinas), KPMG RAS AI / Lighthouse Technology (93%, SP), Brasoftware Desenvolvimento de Soluções (92%, SP), Visagio Data Science e IA Generativa (91%, SP) e Grupo Solví em Dados e Tecnologia (87%, SP).",
+  "new_today": 3,
+  "high_match_count": 16,
+  "avg_match": 87,
+  "daily_summary": "Em 06/12/2026 foram verificadas 18 vagas de estágio abertas e ativas (4 Remotas, 10 em São Paulo, 3 em Campinas e 1 em Sorocaba), elevando a média de aderência para 87% com 16 vagas acima de 80%. Foram removidas 2 vagas encerradas (Radix Geração Desafio e Gaudium) e adicionadas 3 novas oportunidades verificadas hoje: MJV Technology & Innovation em IA / Vibe Coding (93%, Híbrido SP), Radix em Dados (86%, Remoto) e iSystems em Controle de Processos e Automação com IA Industrial (84%, Remoto).",
   "general_cv_tips": [
-    "Adicione 'Git / GitHub', 'Linux' e 'Pandas' explicitamente na seção de Tecnologias — apareceram em quase todas as vagas top de hoje (Eldorado Dados e IA, SiDi, Brasoftware e v(dev) Dados).",
-    "Inclua 'Previsão de formação: Dez/2028 | Inglês C1' logo no cabeçalho/resumo para passar automaticamente nos filtros de elegibilidade da Radix, Vivo Trilha Start, SiDi e Eldorado.",
-    "No projeto AgroBot, explicite 'Visão Computacional, curadoria de imagens (EXIF) e busca semântica com ChromaDB' — isso eleva imediatamente seu fit com Eldorado (95%) e SiDi (94%).",
-    "No bloco da CNH, use termos de alto impacto em ATS como 'Pipelines ETL em tempo real (Databricks/SQL + Power BI)', 'ecossistema Microsoft / Power Platform' e 'orquestração RPA/Low-Code' para maximizar aderência com KPMG, Brasoftware e Visagio.",
-    "Atenção aos prazos curtos: Gaudium (Remoto) encerra inscrições amanhã (04/12/2026), UniFacens Huawei encerra em 14/12/2026 e Vivo Trilha Start encerra em 16/12/2026."
+    "No bloco da Camim Coach, destaque explicitamente o fluxo de CI/CD assistido por IA (-35% no tempo de deploy) e agentes LangGraph/Clean Architecture — isso gera aderência imediata com a nova vaga da MJV em IA / Vibe Coding (93%).",
+    "Adicione 'Git / GitHub', 'Linux' e 'Pandas' explicitamente na seção de Tecnologias — continuam sendo os filtros ATS mais recorrentes nas vagas top (Eldorado 95%, SiDi 94%, Brasoftware 92% e v(dev) Dados 90%).",
+    "Inclua 'Previsão de formação: Dez/2028 | Inglês C1 | Disponibilidade Remota/Híbrida' no topo do currículo para aprovação rápida nos filtros da Radix Remoto (86%), iSystems Remoto (84%), SiDi (94%) e Vivo Trilha Start (81%).",
+    "No bloco da CNH, reforce 'KPIs de manufatura/indústria', 'Pipelines ETL em tempo real (Databricks/SQL + Power BI)' e 'Power Platform / RPA' para maximizar o fit tanto em vagas de Dados (KPMG, Radix, Solví) quanto em Automação Industrial com IA (iSystems).",
+    "Atenção aos prazos da semana: UniFacens Huawei (Sorocaba) encerra em 14/12/2026, Vivo Trilha Start encerra em 18/12/2026 e Eldorado Validação Automotiva encerra em 25/12/2026."
   ],
   "history": [
     {
@@ -22,6 +22,13 @@
       "new_today": 5,
       "high_match": 14,
       "avg_match": 85
+    },
+    {
+      "date": "2026-12-06",
+      "total_open": 18,
+      "new_today": 3,
+      "high_match": 16,
+      "avg_match": 87
     }
   ]
 }
