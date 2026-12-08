@@ -522,6 +522,62 @@
     }
   },
   {
+    "id": "vivo-trilha-expert-ia-sp-2026-12-08",
+    "title": "Programa de Estágio Vivo 2027 | Trilha Expert (IA Aplicada)",
+    "company": "Vivo (Telefônica Brasil)",
+    "location": "São Paulo, SP (Híbrido - 3x presencial / 2x remoto)",
+    "modality": "Híbrido SP",
+    "area": "IA / ML",
+    "url": "https://vivo.gupy.io/jobs/12877728",
+    "source": "Gupy",
+    "posted_at": "2026-11-13",
+    "verified_at": "2026-12-08",
+    "is_new_today": true,
+    "match_score": 91,
+    "summary": "Trilha acelerada do Programa de Estágio Vivo 2027 voltada a estudantes próximos da formatura para atuar em projetos reais de Inteligência Artificial aplicada ao negócio ou Cibersegurança, com apresentação final para lideranças (híbrido em SP; inscrições até 15/01/2027).",
+    "matched_skills": [
+      "Engenharia da Computação",
+      "Formação Dez/2028 (Janela 1º sem/28–1º sem/29)",
+      "Inteligência Artificial Aplicada",
+      "Projetos Autorais Ponta a Ponta",
+      "Apresentação de Resultados",
+      "Inglês C1 (Diferencial)"
+    ],
+    "missing_skills": [
+      "Cibersegurança explícita (caso opte por essa frente)"
+    ],
+    "strengths": [
+      "Encaixe exato nos critérios formais da Trilha Expert: Engenharia da Computação, formatura em Dez/2028 (exatamente dentro da janela 1º sem/2028 a 1º sem/2029) e Inglês C1 (citado como diferencial).",
+      "Portfólio sólido de IA aplicada a problemas reais de negócio (CreditOps AI, AgroBot, LumeMEI e agentes de RH na Camim Coach) somado à experiência apresentando produto e resultados para clientes e stakeholders."
+    ],
+    "gaps": [
+      "A trilha é competitiva e inclui avaliação de perfil (Teste MAPA), dinâmica em grupo e apresentação de projeto final; destaque tanto a profundidade técnica em IA quanto a visão de impacto para o negócio."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Posicione-se para a Trilha Expert destacando Engenharia da Computação (Dez/2028), Inglês C1 e histórico de entregas ponta a ponta de IA aplicada a resultados concretos de negócio.",
+      "highlight_experiences": [
+        "CreditOps AI (IA aplicada a decisão de crédito com LangGraph, Gemini, Random Forest e observabilidade)",
+        "Camim Coach (agentes de IA em produção com >80% acurácia e apresentações para aquisição de 10 clientes)",
+        "CNH (automações com Python, Databricks, Power Automate e Innovation Labs)"
+      ],
+      "ats_keywords": [
+        "Inteligência Artificial",
+        "IA Aplicada ao Negócio",
+        "Engenharia da Computação",
+        "Python",
+        "LLMs",
+        "Machine Learning",
+        "Metodologias Ágeis",
+        "Inglês Avançado",
+        "Dez/2028"
+      ],
+      "bullet_suggestions": [
+        "Nos projetos CreditOps AI e AgroBot, comece cada bullet pelo problema de negócio resolvido e o impacto gerado antes de listar a stack técnica — alinha diretamente com os valores da Vivo ('Resultado é comigo').",
+        "Deixe 'Previsão de formatura: Dez/2028 | Inglês C1' no cabeçalho para aprovação imediata na triagem da Trilha Expert."
+      ]
+    }
+  },
+  {
     "id": "visagio-data-science-ia-generativa-sp-2026-12-03",
     "title": "Estágio: Data Science e IA Generativa SP",
     "company": "Visagio Talentos",
@@ -965,58 +1021,6 @@
       ],
       "bullet_suggestions": [
         "Detalhe no bullet de Power BI da CNH se utilizou DAX, Power Query ou modelagem estrela para construir os painéis de KPIs."
-      ]
-    }
-  },
-  {
-    "id": "hyperativa-banco-de-dados-sp-2026-12-03",
-    "title": "Estagiário em Banco de Dados",
-    "company": "Hyperativa",
-    "location": "São Paulo, SP (Híbrido / Home Office)",
-    "modality": "Híbrido SP",
-    "area": "Dados",
-    "url": "https://hyperativa.gupy.io/jobs/12906893",
-    "source": "Gupy",
-    "posted_at": "2026-11-17",
-    "verified_at": "2026-12-08",
-    "is_new_today": false,
-    "match_score": 83,
-    "summary": "Suporte técnico com consultas SQL, scripts em SQL Management Studio, processamento de arquivos e apoio em relatórios com Excel e Power BI.",
-    "matched_skills": [
-      "SQL",
-      "Power BI",
-      "Excel",
-      "PostgreSQL",
-      "Processamento de Arquivos",
-      "Inglês C1"
-    ],
-    "missing_skills": [
-      "Microsoft SQL Server Management Studio (SSMS)"
-    ],
-    "strengths": [
-      "Atende com folga todos os requisitos obrigatórios e desejáveis (Engenharia da Computação, SQL, Power BI, Excel e Inglês C1).",
-      "Experiência em processamento em massa de arquivos e planilhas (CNH e LumeMEI)."
-    ],
-    "gaps": [
-      "A vaga menciona Microsoft SQL Management Studio; o CV cita SQL e PostgreSQL de forma geral."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Mantenha SQL, bancos relacionais e Power BI bem visíveis na primeira metade do currículo.",
-      "highlight_experiences": [
-        "CNH (SQL/Databricks, Power BI e processamento de bases Excel-SAP)",
-        "Camim Coach (modelagem PostgreSQL e migrações)",
-        "LumeMEI (processamento automatizado de planilhas)"
-      ],
-      "ats_keywords": [
-        "SQL",
-        "Banco de Dados",
-        "Power BI",
-        "Excel",
-        "Processamento de Arquivos",
-        "Relatórios"
-      ],
-      "bullet_suggestions": [
-        "Caso já tenha usado SQL Server/SSMS na CNH ou em C#/.NET, inclua 'SQL Server' ao lado de PostgreSQL na lista de Dados."
       ]
     }
   }
