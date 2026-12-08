@@ -71,7 +71,7 @@
     "source": "InHire",
     "posted_at": "2026-12-07",
     "verified_at": "2026-12-08",
-    "is_new_today": true,
+    "is_new_today": false,
     "match_score": 94,
     "summary": "Construção de produtos internos, automações, integrações via APIs, agentes de IA generativa (LLMs, prompts, MCP) e dashboards de dados para o time de Gente & Gestão da Gabriel (bolsa R$ 3.000/mês + +R$ 35k/ano em benefícios).",
     "matched_skills": [
@@ -190,7 +190,7 @@
     "source": "Gupy",
     "posted_at": "2026-12-07",
     "verified_at": "2026-12-08",
-    "is_new_today": true,
+    "is_new_today": false,
     "match_score": 93,
     "summary": "Atuação híbrida em São Paulo identificando oportunidades de automação, integrando ferramentas e desenvolvendo soluções práticas baseadas em Inteligência Artificial e análise de dados (bolsa R$ 4.000/mês, 6h/dia, horário flexível; inscrições até 05/02/2027).",
     "matched_skills": [
@@ -360,7 +360,7 @@
     "source": "InHire",
     "posted_at": "2026-12-07",
     "verified_at": "2026-12-08",
-    "is_new_today": true,
+    "is_new_today": false,
     "match_score": 92,
     "summary": "Programa de estágio de alta performance em Tecnologia e IA da Gabriel (transformação de vídeo de câmeras em inteligência urbana 24/7 em tempo real), com projeto autoral em 90 dias, remuneração R$ 39k–65k/ano + R$ 35k/ano em benefícios.",
     "matched_skills": [
@@ -532,7 +532,7 @@
     "source": "Gupy",
     "posted_at": "2026-11-13",
     "verified_at": "2026-12-08",
-    "is_new_today": true,
+    "is_new_today": false,
     "match_score": 91,
     "summary": "Trilha acelerada do Programa de Estágio Vivo 2027 voltada a estudantes próximos da formatura para atuar em projetos reais de Inteligência Artificial aplicada ao negócio ou Cibersegurança, com apresentação final para lideranças (híbrido em SP; inscrições até 15/01/2027).",
     "matched_skills": [
@@ -805,6 +805,62 @@
     }
   },
   {
+    "id": "elsys-geracao-elsys-2026-campinas-2026-12-08",
+    "title": "Programa de Estágio Geração Elsys 2026",
+    "company": "Elsys",
+    "location": "Valinhos / Região de Campinas, SP (Híbrido)",
+    "modality": "Campinas",
+    "area": "TI / Tech",
+    "url": "https://elsys.inhire.app/vagas/a5751803-2ed7-4714-a6ba-1833bacfe9bd/programa-de-estagio-geracao-elsys-2026",
+    "source": "InHire",
+    "posted_at": "2026-12-08",
+    "verified_at": "2026-12-08",
+    "is_new_today": true,
+    "match_score": 86,
+    "summary": "Programa de estágio híbrido na sede da Elsys em Valinhos (Região Metropolitana de Campinas) com trilhas estruturadas e mentoria em Engenharia, TI, Ciência de Dados, Automação e Inovação Digital, em empresa brasileira de Conectividade, Inteligência Artificial e Segurança Inteligente.",
+    "matched_skills": [
+      "Engenharia da Computação (6º semestre)",
+      "Inteligência Artificial / Visão Computacional",
+      "Ciência de Dados (Python / SQL / Power BI)",
+      "Automação de Processos",
+      "Desenvolvimento de Software (Python / C# / TypeScript)",
+      "Inovação (CNH Innovation Labs)"
+    ],
+    "missing_skills": [
+      "Telecomunicações / IoT embarcado explícito no CV"
+    ],
+    "strengths": [
+      "Atende a múltiplas frentes estratégicas do programa simultaneamente: Engenharia da Computação, TI/Sistemas, Ciência de Dados e Automação, com disponibilidade de 2 anos (formatura Dez/2028).",
+      "O portfólio de IA e visão computacional (AgroBot com MobileNetV2/TFLite, CreditOps AI e LumeMEI) dialoga diretamente com os pilares de Inteligência Artificial e Segurança Inteligente da Elsys, além de ser híbrido em Valinhos (próximo a Campinas/Sorocaba)."
+    ],
+    "gaps": [
+      "Por ser um programa abrangente de estágio sem stack fixa descrita, vale deixar claro no topo do currículo a preferência pelas trilhas de TI, IA, Dados ou Automação e destacar vivência prática em projetos reais."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque versatilidade técnica unindo Engenharia da Computação, Desenvolvimento de Software, Ciência de Dados, Automação e Inteligência Artificial aplicada a produtos conectados.",
+      "highlight_experiences": [
+        "CNH (Data Analytics com Python/Databricks/Power BI, APIs C#/.NET, automações e Innovation Labs)",
+        "AgroBot (Visão Computacional leve com MobileNetV2/TFLite e microsserviços Docker)",
+        "Camim Coach (SaaS full-stack FastAPI/React, agentes de IA e 90% de cobertura de testes)"
+      ],
+      "ats_keywords": [
+        "Engenharia da Computação",
+        "Tecnologia da Informação",
+        "Ciência de Dados",
+        "Automação",
+        "Inteligência Artificial",
+        "Inovação Digital",
+        "Python",
+        "SQL",
+        "C#"
+      ],
+      "bullet_suggestions": [
+        "No resumo, explicite disponibilidade para atuar no modelo híbrido na região de Campinas/Valinhos e interesse direto nas frentes de IA, Dados, Software e Automação.",
+        "Destaque o CNH Innovation Labs e os projetos autorais (AgroBot, CreditOps AI, LumeMEI) para demonstrar iniciativa e entregas reais."
+      ]
+    }
+  },
+  {
     "id": "radix-dados-comunicacao-remoto-2026-12-06",
     "title": "Estágio de Dados (Comunicação)",
     "company": "Radix Engenharia e Software",
@@ -967,60 +1023,6 @@
       "bullet_suggestions": [
         "No bloco da CNH, reforce o contexto industrial/manufatura e o acompanhamento de KPIs operacionais.",
         "Na Camim Coach, destaque o apoio a clientes na adoção da plataforma (onboarding e resolução de problemas técnicos)."
-      ]
-    }
-  },
-  {
-    "id": "just-solutions-bi-analytics-dataviz-sp-2026-12-03",
-    "title": "Estágio em BI e Analytics/DataViz",
-    "company": "Just Solutions",
-    "location": "São Paulo, SP (Híbrido)",
-    "modality": "Híbrido SP",
-    "area": "Dados",
-    "url": "https://justsolutions.gupy.io/job/eyJqb2JJZCI6MTI4OTE5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "source": "Gupy",
-    "posted_at": "2026-11-23",
-    "verified_at": "2026-12-08",
-    "is_new_today": false,
-    "match_score": 84,
-    "summary": "Atuação na frente de BI, Analytics e DataViz com consultas SQL (BigQuery), construção de dashboards em Power BI, métricas de CRM e recomendações orientadas a dados.",
-    "matched_skills": [
-      "SQL",
-      "Power BI",
-      "Excel",
-      "Análise de Dados",
-      "KPIs",
-      "Comunicação"
-    ],
-    "missing_skills": [
-      "BigQuery",
-      "DAX / Power Query explícitos",
-      "Métricas de CRM"
-    ],
-    "strengths": [
-      "Experiência exata na CNH com SQL, extração de KPIs e conexão em tempo real entre Databricks e Power BI.",
-      "Vivência em apresentações para clientes e stakeholders (Camim Coach), ótima para o pilar de storytelling com dados."
-    ],
-    "gaps": [
-      "Seu currículo não menciona DAX, Power Query nem Google BigQuery explicitamente."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Destaque sua experiência atual como Estagiário de Data Analyst na CNH com foco em SQL, Power BI e geração de KPIs.",
-      "highlight_experiences": [
-        "CNH (Databricks/SQL + Power BI real-time eliminando extrações manuais de 3h)",
-        "CNH (automação Excel-SAP e KPIs da manufatura)"
-      ],
-      "ats_keywords": [
-        "SQL",
-        "Power BI",
-        "BI",
-        "Analytics",
-        "DataViz",
-        "KPIs",
-        "Storytelling com Dados"
-      ],
-      "bullet_suggestions": [
-        "Detalhe no bullet de Power BI da CNH se utilizou DAX, Power Query ou modelagem estrela para construir os painéis de KPIs."
       ]
     }
   }

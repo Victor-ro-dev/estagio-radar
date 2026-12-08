@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-08T09:13:00-03:00",
+  "last_updated": "2026-12-08T18:22:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
   "total_open": 18,
-  "new_today": 4,
+  "new_today": 1,
   "high_match_count": 18,
   "avg_match": 90,
-  "daily_summary": "Em 08/12/2026 foram verificadas 18 vagas de estágio abertas e de altíssima aderência (3 Remotas, 12 em São Paulo e 3 em Campinas), com 100% das oportunidades acima de 80% e média de 90%. Todas as vagas principais seguem ativas e 4 novidades de destaque entraram hoje no radar: Gabriel em Engenharia de Produto e IA (94%), Pés Sem Dor em Inteligência Artificial (93%, bolsa R$ 4.000), Gabriel Estag.IA Tecnologia (92%) e Programa de Estágio Vivo 2027 Trilha Expert em IA Aplicada (91%, híbrido 3x2 em SP, inscrições até 15/01/2027).",
+  "daily_summary": "Em 08/12/2026 (atualização da noite) foram revalidadas ao vivo 18 vagas de estágio abertas de altíssima aderência (3 Remotas, 11 em São Paulo e 4 na região de Campinas), mantendo 100% das oportunidades acima de 80% e média de 90%. Todas as vagas principais seguem ativas (Eldorado IA 95%, Gabriel Produto e IA 94%, SiDi 94%, Pés Sem Dor IA 93%, MJV 93%, KPMG 93%) e entrou uma novidade no radar: Programa de Estágio Geração Elsys 2026 (86%, híbrido em Valinhos/Região de Campinas, frente TI/Tech, IA, Dados e Automação).",
   "general_cv_tips": [
     "No bloco da Camim Coach, destaque explicitamente 'agentes de IA (LangChain/LangGraph) e dashboards para operação de RH' + fluxo CI/CD assistido por IA (-35% tempo de deploy) — maximiza o match simultâneo com Gabriel Engenharia de Produto e IA (94%) e MJV Vibe Coding (93%).",
     "No projeto CreditOps AI, evidencie primeiro o problema de negócio e a lógica financeira determinística (Tabela Price, score de risco 0–1000 e compliance) para se destacar na Pés Sem Dor IA (93%, bolsa R$ 4.000), Vivo Trilha Expert (91%) e Solví (87%).",
-    "No projeto AgroBot, realce Visão Computacional (CNN MobileNetV2/TFLite, curadoria de imagens/EXIF e microsserviços Docker) para gerar fit direto com Eldorado IA (95%) e Gabriel Estag.IA Tecnologia (92%).",
+    "No projeto AgroBot, realce Visão Computacional (CNN MobileNetV2/TFLite, curadoria de imagens/EXIF e microsserviços Docker) para gerar fit direto com Eldorado IA (95%), Gabriel Estag.IA Tecnologia (92%) e Elsys (86%).",
     "Adicione 'Git / GitHub', 'Linux' e 'Pandas' explicitamente na seção de Tecnologias — continuam sendo os filtros ATS mais frequentes nas vagas de Campinas e SP (Eldorado 95%, SiDi 94%, Brasoftware 92% e v(dev) Dados 90%).",
     "Inclua 'Previsão de formatura: Dez/2028 | Inglês C1' no cabeçalho do currículo para aprovação imediata nos filtros de janela acadêmica da Vivo Trilha Expert (1º sem/28–1º sem/29), Gabriel (Dez/27–Jun/29), SiDi (94%) e Radix Remoto (86%)."
   ],
@@ -33,7 +33,7 @@
     {
       "date": "2026-12-08",
       "total_open": 18,
-      "new_today": 4,
+      "new_today": 1,
       "high_match": 18,
       "avg_match": 90
     }
