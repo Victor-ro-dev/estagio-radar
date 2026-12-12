@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T13:50:00-03:00",
+  "last_updated": "2026-12-11T12:45:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
@@ -7,13 +7,13 @@
   "new_today": 2,
   "high_match_count": 18,
   "avg_match": 92,
-  "daily_summary": "Em 12/12/2026 todas as 18 vagas anteriores foram revalidadas ao vivo e seguem abertas; curamos o radar mantendo as 18 oportunidades de maior aderência (3 Remotas, 13 em São Paulo e 2 em Campinas), elevando a aderência média para 92% (100% acima de 80%). Entraram 2 novidades de destaque absoluto hoje: hsnlabs — Estágio em Engenharia de IA (95%, 100% Remoto Brasil, Python, MCP, testes automatizados e observabilidade de agentes) e Enter — Programa de Estágio 2027 (94%, Engineering / AI Deployment no primeiro unicórnio de IA da América Latina, com opção presencial, híbrida ou remota).",
+  "daily_summary": "Em 11/12/2026 todas as 18 oportunidades anteriores foram revalidadas ao vivo e seguem abertas. Entraram 2 novas vagas verificadas hoje de altíssima aderência, elevando a média geral do radar para 92% (3 Remotas, 12 em São Paulo e 3 em Campinas): BTG Pactual — Estágio Short Job em Automation - Development para o 1º semestre de 2027 (94%, opção Remota ou Híbrida SP, foco em automação, pipelines de dados e integrações em nuvem) e Corteva Agriscience — Programa de Estágio 2027 em TI e Dados / Engenharia (91%, Campinas e Alphaville/SP, inscrições até 23/12/2026, com encaixe raro para sua experiência na CNH e projeto AgroBot).",
   "general_cv_tips": [
-    "Deixe o link do GitHub em destaque no cabeçalho apontando para CreditOps AI, AgroBot e LumeMEI — a triagem da hsnlabs (95%, Remoto) avalia projetos reais com LLMs no GitHub, e Enter (94%) + Gabriel (94%) valorizam entregas autorais em produção.",
-    "No CreditOps AI, explicite 'ferramentas determinísticas para agentes, validação de contratos de API, Pytest/Ruff/Pyright e observabilidade com Prometheus + Grafana' — gera match direto com hsnlabs (95%), Enter Engineering (94%), Itaú (91%) e Zippi (89%).",
-    "No LumeMEI, destaque o RAG vetorial (pgvector) cruzando legislação/compliance com dados reais do usuário — cria uma ponte imediata com o domínio regulatório/jurídico de IA da Enter (94%).",
-    "No bloco da Camim Coach, realce explicitamente 'agentes de IA (LangChain/LangGraph) para operação de RH com >80% acurácia, 90% cobertura Pytest e fluxo CI/CD assistido por IA (-35% tempo de deploy)' para brilhar em Gabriel (94%), MJV Vibe Coding (93%) e hsnlabs (95%).",
-    "Inclua 'Previsão de formatura: Dez/2028 | Inglês C1' no cabeçalho e adicione 'Git / GitHub', 'Linux' e 'Pandas' em Tecnologias para aprovação imediata nos filtros de Enter, Vivo Trilha Expert, Gabriel, SiDi (94%) e Eldorado (95%)."
+    "No bloco da CNH, destaque logo nos primeiros bullets as automações com impacto quantificado (Excel-SAP com VBA de 2h para 10min, Power Automate + Agent Builder + Python e pipeline Databricks/SQL + Power BI em tempo real) — impulsiona diretamente BTG Pactual Automation Development (94%), BTG Discovery (90%), KPMG RAS AI (93%) e v(dev) Automação (92%).",
+    "Para a Corteva Agriscience (91%, Campinas/Alphaville, até 23/12) e Instituto Eldorado (95%, Campinas), coloque o projeto AgroBot (CNN MobileNetV2, RAG Embrapa/CATI com ChromaDB, microsserviços Docker e WhatsApp) junto com a vivência em manufatura/agro na CNH — é um diferencial de domínio raríssimo.",
+    "Destaque CreditOps AI (score de risco 0–1000 com Random Forest/ROC-AUC, Tabela Price determinística, agente LangGraph e compliance) no topo dos projetos ao aplicar para BTG Pactual (94% e 90%), Itaú Unibanco (91%), Zippi Remoto (89%) e Pés Sem Dor IA (93%).",
+    "Adicione 'Git / GitHub', 'Linux' e 'Pandas' explicitamente na seção de Tecnologias — continuam sendo os filtros ATS mais recorrentes nas vagas de IA e Dados (Eldorado 95%, SiDi 94%, Brasoftware 92% e v(dev) Dados 90%).",
+    "Mantenha 'Previsão de formatura: Dez/2028 | Inglês C1' em destaque no cabeçalho do currículo para aprovação imediata nas triagens de janela acadêmica (Vivo Trilha Expert, Corteva 2027, Gabriel, Itaú, SiDi e Eldorado)."
   ],
   "history": [
     {
@@ -52,7 +52,7 @@
       "avg_match": 91
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-11",
       "total_open": 18,
       "new_today": 2,
       "high_match": 18,
