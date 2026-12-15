@@ -1,5 +1,69 @@
 [
   {
+    "id": "bask-health-software-engineering-intern-remoto-2026-12-14",
+    "title": "Software Engineering Intern (100% Remoto)",
+    "company": "Bask Health",
+    "location": "Remoto (Brasil)",
+    "modality": "Remoto",
+    "area": "Engenharia de Software",
+    "url": "https://jobs.workable.com/view/8RTm5RXzB1KRo67iYrE6Nd/remote-software-engineering-intern-in-brazil-at-bask-health",
+    "source": "Workable",
+    "posted_at": "2026-12-02",
+    "verified_at": "2026-12-14",
+    "is_new_today": true,
+    "match_score": 95,
+    "summary": "Estágio 100% remoto no Brasil em plataforma SaaS de telehealth com cultura AI-first (Cursor/Claude Code), atuando full-stack em produção com TypeScript, React, Next.js, APIs REST, bancos SQL, testes automatizados e CI/CD sob mentoria de engenheiros seniores.",
+    "matched_skills": [
+      "TypeScript / JavaScript",
+      "React & Next.js",
+      "REST APIs & Backend (FastAPI / Django / C#)",
+      "SQL / PostgreSQL",
+      "Testes Automatizados (Pytest 90%)",
+      "CI/CD & GitHub Actions",
+      "Engenharia AI-First & Agentes LLM",
+      "Experiência Remota em SaaS (Camim Coach)",
+      "Inglês C1 Fluente"
+    ],
+    "missing_skills": [
+      "Node.js explícito no CV",
+      "AWS / Serverless explícito no CV"
+    ],
+    "strengths": [
+      "Aderência quase total aos requisitos e diferenciais da vaga: na Camim Coach (100% remoto) você já construiu um SaaS em produção com React, Next.js, TypeScript, APIs REST, PostgreSQL, testes automatizados (90% cobertura Pytest) e CI/CD com fluxo assistido por IA (-35% tempo de deploy).",
+      "Combina forte cultura AI-first (projetos CreditOps AI, AgroBot e LumeMEI com agentes LLM e validação rigorosa) com Inglês C1 fluente para comunicação diária com time internacional."
+    ],
+    "gaps": [
+      "A vaga cita Node.js no backend e AWS/serverless como diferenciais; destaque sua fluência em TypeScript/Next.js (incluindo API routes) e experiência cloud transferível (Azure Container Apps, Digital Ocean e Docker)."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Use uma versão em inglês do currículo enfatizando 'Full-Stack Software Engineering Intern — TypeScript, React, Next.js, Python/REST APIs, PostgreSQL, 90% test coverage, CI/CD & AI-assisted engineering (Remote experience, C1 English)'.",
+      "highlight_experiences": [
+        "Camim Coach (100% remote SaaS: React/Next.js/TypeScript, REST APIs, PostgreSQL/Alembic, 90% Pytest coverage, GitHub Actions CI/CD with AI-assisted refactoring cutting deploy time by 35%)",
+        "LumeMEI (SaaS built with Next.js/TypeScript + ASP.NET backend + pgvector + Mercado Pago integration)",
+        "CreditOps AI (production-grade FastAPI, Docker, Azure Container Apps, Prometheus/Grafana, Pytest/Ruff/Pyright)"
+      ],
+      "ats_keywords": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "REST APIs",
+        "SQL",
+        "PostgreSQL",
+        "Automated Testing",
+        "CI/CD",
+        "GitHub",
+        "AI-Assisted Development",
+        "SaaS",
+        "Remote"
+      ],
+      "bullet_suggestions": [
+        "No bloco da Camim Coach (em inglês), abra com o impacto full-stack em SaaS remoto: 'Built and maintained React/Next.js/TypeScript dashboards and REST APIs with PostgreSQL, achieving 90% automated test coverage and cutting deploy times by 35% via AI-assisted CI/CD'.",
+        "Inclua o link do GitHub (github.com/Victor-ro-dev) no topo e destaque 'Git / GitHub' e 'AI-assisted workflows' para atender diretamente aos diferenciais da Bask Health."
+      ]
+    }
+  },
+  {
     "id": "eldorado-analise-dados-ia-campinas-2026-12-03",
     "title": "Estágio em Análise de Dados e IA",
     "company": "Instituto de Pesquisas Eldorado",
@@ -9,7 +73,7 @@
     "url": "https://institutoeldorado.gupy.io/jobs/12859750",
     "source": "Gupy",
     "posted_at": "2026-11-23",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 95,
     "summary": "Atuação em Campinas com análises exploratórias de dados, feedbacks e imagens, experimentações com LLMs e modelos multimodais (prompting, embeddings e busca semântica) e validação de modelos de IA.",
@@ -61,63 +125,6 @@
     }
   },
   {
-    "id": "saint-gobain-automacao-industria-40-sp-2026-12-13",
-    "title": "Estágio em Automação e Transformação Digital | Indústria 4.0",
-    "company": "Saint-Gobain",
-    "location": "São Paulo, SP (Híbrido)",
-    "modality": "Híbrido SP",
-    "area": "Automação",
-    "url": "https://joinus.saint-gobain.com/en/bra/hr/i/08163/333057/estagio-em-automacao-e-transformacao-digital-industria-40",
-    "source": "Saint-Gobain Carreiras",
-    "posted_at": "2026-12-04",
-    "verified_at": "2026-12-13",
-    "is_new_today": true,
-    "match_score": 94,
-    "summary": "Atuação híbrida em São Paulo na área de Dados e Transformação Digital da Saint-Gobain apoiando iniciativas de Indústria 4.0, digitalização de processos fabris, integração de dados industriais e desenvolvimento de aplicações em Python, SQL e plataforma Ignition.",
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Inglês C1 (Avançado)",
-      "Vivência em Manufatura / Indústria (CNH)",
-      "Automação & Integração de Sistemas",
-      "Banco de Dados & Databricks",
-      "Projetos de Automação & Dados"
-    ],
-    "missing_skills": [
-      "Plataforma Ignition (SCADA/IIoT) explícita no CV"
-    ],
-    "strengths": [
-      "Alinhamento raro entre requisitos e diferenciais da vaga: na CNH você já atua diariamente em ambiente de manufatura extraindo KPIs fabris com Python, FastAPI, Databricks e SQL, além de automatizar fluxos Excel-SAP e SharePoint.",
-      "Atende integralmente aos requisitos obrigatórios (Engenharia da Computação, Python, SQL e Inglês C1) e traz portfólio sólido de sistemas em produção e observabilidade (Prometheus/Grafana no CreditOps AI)."
-    ],
-    "gaps": [
-      "A vaga cita a plataforma industrial Ignition (que usa Python/Jython e SQL por baixo dos panos); destacar sua rapidez em aprender plataformas corporativas (Databricks, SharePoint/Angular, Power Automate) reduz bastante esse gap."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Destaque logo na abertura sua atuação em dados e automação de manufatura na CNH (Python, SQL, Databricks, integração de sistemas), Engenharia da Computação e Inglês C1.",
-      "highlight_experiences": [
-        "CNH (extração de KPIs da manufatura com Python, FastAPI, Databricks e SQL; automação Excel-SAP reduzindo processo de 2h para 10min; integrações C#/.NET e Power Automate)",
-        "CreditOps AI (FastAPI, Docker, Prometheus/Grafana para monitoramento e testes automatizados com Pytest)",
-        "AgroBot (arquitetura em microsserviços Docker e pipeline de dados de campo)"
-      ],
-      "ats_keywords": [
-        "Indústria 4.0",
-        "Transformação Digital",
-        "Python",
-        "SQL",
-        "Automação Industrial",
-        "Dados Industriais",
-        "Manufatura",
-        "Integração de Sistemas",
-        "Inglês Avançado"
-      ],
-      "bullet_suggestions": [
-        "No primeiro bullet da CNH, reforce 'digitalização e automação de processos de manufatura e extração de KPIs industriais em tempo real com Python, SQL e Databricks'.",
-        "Mencione 'Excel avançado / VBA' e 'documentação técnica e testes/monitoramento' nos blocos da CNH e CreditOps AI para cobrir todos os diferenciais listados."
-      ]
-    }
-  },
-  {
     "id": "btg-pactual-short-job-automation-development-remoto-2026-12-11",
     "title": "Estágio Short Job | Automation - Development (1º sem/2027)",
     "company": "BTG Pactual",
@@ -127,7 +134,7 @@
     "url": "https://carreiras.btgpactual.com/vagas/ops-automation/estagio-short-job-automation-development-1-semestre-de-2027/6188507004",
     "source": "BTG Carreiras",
     "posted_at": "2026-12-11",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 94,
     "summary": "Programa intensivo de 4 meses no 1º semestre de 2027 no time de desenvolvimento de OPS - Automation do BTG Pactual (modalidade presencial, híbrida ou remota conforme disponibilidade), construindo automações escaláveis, pipelines de processamento de dados, integrações entre sistemas e soluções de inteligência de negócio com Cloud/AWS.",
@@ -185,7 +192,7 @@
     "url": "https://gabriel.inhire.app/estagia/vagas/e89a005d-f9fb-4dc3-a30a-3ddf9fea8a4e/estagio-em-engenharia-de-produto-e-ia-or-gente-and-gestao",
     "source": "InHire",
     "posted_at": "2026-12-07",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 94,
     "summary": "Construção de produtos internos, automações, integrações via APIs, agentes de IA generativa (LLMs, prompts, MCP) e dashboards de dados para o time de Gente & Gestão da Gabriel (bolsa R$ 3.000/mês + +R$ 35k/ano em benefícios).",
@@ -234,6 +241,63 @@
     }
   },
   {
+    "id": "saint-gobain-automacao-industria-40-sp-2026-12-13",
+    "title": "Estágio em Automação e Transformação Digital | Indústria 4.0",
+    "company": "Saint-Gobain",
+    "location": "São Paulo, SP (Híbrido)",
+    "modality": "Híbrido SP",
+    "area": "Automação",
+    "url": "https://joinus.saint-gobain.com/en/bra/hr/i/08163/333057/estagio-em-automacao-e-transformacao-digital-industria-40",
+    "source": "Saint-Gobain Carreiras",
+    "posted_at": "2026-12-04",
+    "verified_at": "2026-12-14",
+    "is_new_today": false,
+    "match_score": 94,
+    "summary": "Atuação híbrida em São Paulo na área de Dados e Transformação Digital da Saint-Gobain apoiando iniciativas de Indústria 4.0, digitalização de processos fabris, integração de dados industriais e desenvolvimento de aplicações em Python, SQL e plataforma Ignition.",
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Inglês C1 (Avançado)",
+      "Vivência em Manufatura / Indústria (CNH)",
+      "Automação & Integração de Sistemas",
+      "Banco de Dados & Databricks",
+      "Projetos de Automação & Dados"
+    ],
+    "missing_skills": [
+      "Plataforma Ignition (SCADA/IIoT) explícita no CV"
+    ],
+    "strengths": [
+      "Alinhamento raro entre requisitos e diferenciais da vaga: na CNH você já atua diariamente em ambiente de manufatura extraindo KPIs fabris com Python, FastAPI, Databricks e SQL, além de automatizar fluxos Excel-SAP e SharePoint.",
+      "Atende integralmente aos requisitos obrigatórios (Engenharia da Computação, Python, SQL e Inglês C1) e traz portfólio sólido de sistemas em produção e observabilidade (Prometheus/Grafana no CreditOps AI)."
+    ],
+    "gaps": [
+      "A vaga cita a plataforma industrial Ignition (que usa Python/Jython e SQL por baixo dos panos); destacar sua rapidez em aprender plataformas corporativas (Databricks, SharePoint/Angular, Power Automate) reduz bastante esse gap."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque logo na abertura sua atuação em dados e automação de manufatura na CNH (Python, SQL, Databricks, integração de sistemas), Engenharia da Computação e Inglês C1.",
+      "highlight_experiences": [
+        "CNH (extração de KPIs da manufatura com Python, FastAPI, Databricks e SQL; automação Excel-SAP reduzindo processo de 2h para 10min; integrações C#/.NET e Power Automate)",
+        "CreditOps AI (FastAPI, Docker, Prometheus/Grafana para monitoramento e testes automatizados com Pytest)",
+        "AgroBot (arquitetura em microsserviços Docker e pipeline de dados de campo)"
+      ],
+      "ats_keywords": [
+        "Indústria 4.0",
+        "Transformação Digital",
+        "Python",
+        "SQL",
+        "Automação Industrial",
+        "Dados Industriais",
+        "Manufatura",
+        "Integração de Sistemas",
+        "Inglês Avançado"
+      ],
+      "bullet_suggestions": [
+        "No primeiro bullet da CNH, reforce 'digitalização e automação de processos de manufatura e extração de KPIs industriais em tempo real com Python, SQL e Databricks'.",
+        "Mencione 'Excel avançado / VBA' e 'documentação técnica e testes/monitoramento' nos blocos da CNH e CreditOps AI para cobrir todos os diferenciais listados."
+      ]
+    }
+  },
+  {
     "id": "sidi-dev-software-data-operations-campinas-2026-12-03",
     "title": "Estágio em Desenvolvimento de Software (Data Operations)",
     "company": "SiDi",
@@ -243,7 +307,7 @@
     "url": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
     "source": "Gupy",
     "posted_at": "2026-12-03",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 94,
     "summary": "Atuação no time de Data Operations do SiDi desenvolvendo ferramentas em Python e pipelines de automação/MLOps para dados de áudio e texto (NLP, redes neurais e LLMs), com CI/CD e Docker.",
@@ -304,7 +368,7 @@
     "url": "https://kpmg.inhire.app/starters-advisory-estagio/vagas/0548f1ea-e412-4218-950b-98b0f2519903/estagio-lighthouse-technology-lht-sao-paulo-sp",
     "source": "InHire",
     "posted_at": "2026-12-01",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 93,
     "summary": "Atuação na área de Lighthouse Technology (LHT) em Advisory da KPMG construindo dashboards, análises de dados, automação de processos e soluções de Inteligência Artificial com Python, SQL, Power BI e Databricks.",
@@ -362,7 +426,7 @@
     "url": "https://mjv.inhire.app/vagas/16e901b9-7cbc-49cb-8342-7b941685b594/estagiarioa-de-inteligencia-artificial-vibe-coding",
     "source": "InHire",
     "posted_at": "2026-12-04",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 93,
     "summary": "Atuação híbrida em São Paulo nos times de inovação e IA da MJV projetando e construindo soluções, plataformas e agentes inteligentes com metodologias modernas de desenvolvimento assistido por IA (vibe coding, Codex, agentes LLM).",
@@ -419,7 +483,7 @@
     "url": "https://pessemdor.gupy.io/jobs/12995976",
     "source": "Gupy",
     "posted_at": "2026-12-07",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 93,
     "summary": "Atuação híbrida em São Paulo identificando oportunidades de automação, integrando ferramentas e desenvolvendo soluções práticas baseadas em Inteligência Artificial e análise de dados (bolsa R$ 4.000/mês, 6h/dia, horário flexível; inscrições até 05/02/2027).",
@@ -465,61 +529,60 @@
     }
   },
   {
-    "id": "draiver-intern-ops-automation-remoto-2026-12-13",
-    "title": "Intern - Ops Automation (100% Remoto)",
-    "company": "Draiver",
-    "location": "Remoto (Brasil / Internacional)",
+    "id": "radix-estagio-dados-comunicacao-remoto-2026-12-14",
+    "title": "Estágio de Dados (Comunicação — 100% Remoto)",
+    "company": "Radix",
+    "location": "Remoto (Brasil)",
     "modality": "Remoto",
-    "area": "Automação",
-    "url": "https://applicants.selenios.com/screening/intern-ops-automation-1aeccba4-02ac-41a5-846c-06c74bab161e",
-    "source": "Selenios / Draiver",
-    "posted_at": "2026-11-06",
-    "verified_at": "2026-12-13",
+    "area": "Dados",
+    "url": "https://radix.inhire.app/vagas/bf2c2f15-63f1-4362-8370-59dc6a286060/estagio-de-dados-comunicacao",
+    "source": "InHire",
+    "posted_at": "2026-12-14",
+    "verified_at": "2026-12-14",
     "is_new_today": true,
     "match_score": 92,
-    "summary": "Estágio 100% remoto no Brasil atuando com times dos EUA, Brasil, México e Canadá na plataforma de logística veicular com IA da Draiver, identificando oportunidades de automação de processos operacionais e analisando bases de dados com SQL, Python e ferramentas de workflow/RPA.",
+    "summary": "Estágio 100% remoto no Brasil na Radix (empresa global de engenharia e tecnologia há 16 anos entre as melhores para trabalhar no país) atuando na extração, análise e visualização de dados de performance, criação de dashboards, segmentação de audiências e acompanhamento de KPIs com Power BI, SQL, Python e Excel.",
     "matched_skills": [
-      "SQL (Obrigatório)",
-      "Inglês C1 Fluente (Obrigatório)",
-      "Python para Scripts e Automação",
-      "Workflow Automation / RPA (Power Automate / VBA)",
-      "Excel Avançado",
-      "Experiência 100% Remota (Camim Coach)",
-      "Engenharia da Computação"
+      "Power BI & Dashboards (Diferencial)",
+      "SQL & Python para Dados (Diferencial)",
+      "Excel Avançado / VBA (Obrigatório)",
+      "Extração e Análise de KPIs (CNH)",
+      "Inglês C1 (Acima do Intermediário Pedido)",
+      "Engenharia da Computação",
+      "Experiência 100% Remota (Camim Coach)"
     ],
     "missing_skills": [
-      "Experiência prévia em logística / marketplace de motoristas",
-      "Colaboração prévia entre múltiplos fusos horários explícita"
+      "Experiência prévia com métricas de comunicação corporativa / campanhas"
     ],
     "strengths": [
-      "Atende 100% dos dois requisitos obrigatórios (SQL sólido e Inglês C1 fluente para comunicação diária internacional) e praticamente todos os desejáveis (Engenharia da Computação, Python para automação, Excel/VBA e Power Automate/Agent Builder).",
-      "Já possui experiência comprovada em trabalho 100% remoto na Camim Coach e entregas mensuráveis de automação operacional na CNH (redução de 2h para 10min em rotinas manuais)."
+      "Atende integralmente a todos os requisitos obrigatórios e todos os diferenciais técnicos da vaga: na CNH você já cria e mantém dashboards em tempo real integrando Databricks/SQL e Power BI, extrai KPIs e automatiza planilhas Excel/VBA e Python.",
+      "Traz Inglês C1 (a vaga exige intermediário para ambiente global) e histórico comprovado em trabalho 100% remoto (Camim Coach), com benefícios completos incluindo auxílio home office."
     ],
     "gaps": [
-      "A candidatura e o processo são em inglês e valorizam vivência em logística/marketplaces; prepare a versão em inglês do currículo destacando ganhos de eficiência operacional e trabalho remoto autônomo."
+      "O contexto de negócio é focado em performance de comunicações e segmentação de audiências; evidencie sua capacidade de traduzir métricas técnicas em insights claros para tomada de decisão e stakeholders."
     ],
     "cv_changes": {
-      "summary_tweak": "Use uma versão em inglês do currículo enfatizando 'SQL, Python scripting, Workflow Automation (Power Automate/VBA), Remote Collaboration & Fluent English (C1)'.",
+      "summary_tweak": "Destaque sua atuação atual em Data Analytics na CNH (Power BI em tempo real, SQL, Python, Databricks e Excel/VBA), perfil analítico orientado a KPIs, trabalho 100% remoto e Inglês C1.",
       "highlight_experiences": [
-        "CNH (Excel-SAP VBA automation cutting batch time from 2h to 10min; Power Automate + Agent Builder + Python workflows; real-time SQL/Databricks pipelines)",
-        "Camim Coach (100% remote software engineering internship with autonomous delivery and client-facing demos)",
-        "LumeMEI (automated bulk spreadsheet ingestion via Gemini API and PostgreSQL)"
+        "CNH (integração Databricks/SQL + Power BI em tempo real eliminando extrações de ~3h; extração de KPIs com Python/SQL; automação Excel/VBA)",
+        "Camim Coach (trabalho 100% remoto com dashboards analíticos e apresentações de resultados para clientes)",
+        "CreditOps AI (análise estatística, validação de modelos e dashboards de métricas em Grafana)"
       ],
       "ats_keywords": [
+        "Análise de Dados",
+        "Visualização de Dados",
+        "Power BI",
         "SQL",
         "Python",
-        "Ops Automation",
-        "Workflow Automation",
-        "RPA",
-        "Power Automate",
         "Excel",
-        "Database Analysis",
-        "Remote",
-        "Fluent English"
+        "Dashboards",
+        "KPIs",
+        "Transformação Digital",
+        "Inglês Avançado"
       ],
       "bullet_suggestions": [
-        "Envie o currículo em inglês com métricas claras de redução de trabalho manual ('cut manual ERP registration from 2 hours to 10 minutes via VBA/Excel and Python automation').",
-        "Explicite '100% Remote' na experiência da Camim Coach e destaque 'English (C1 - Fluent)' no topo."
+        "No bloco da CNH, reforce 'extração, organização e visualização de dados e KPIs em Power BI, SQL e Python para apoio à tomada de decisão'.",
+        "Na experiência da Camim Coach, evidencie a comunicação clara com stakeholders e a autonomia em regime 100% remoto."
       ]
     }
   },
@@ -533,7 +596,7 @@
     "url": "https://brasoftware.inhire.app/vagas/36837974-93f2-49cd-a5f2-97abbd31a351/estagio-em-desenvolvimento-de-solucoes",
     "source": "InHire",
     "posted_at": "2026-12-01",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 92,
     "summary": "Apoio no desenvolvimento de aplicações e automações (Full Code, Low Code e No Code), provas de conceito, workshops e soluções em ecossistema Microsoft Azure e Power Platform.",
@@ -584,6 +647,65 @@
     }
   },
   {
+    "id": "draiver-intern-ops-automation-remoto-2026-12-13",
+    "title": "Intern - Ops Automation (100% Remoto)",
+    "company": "Draiver",
+    "location": "Remoto (Brasil / Internacional)",
+    "modality": "Remoto",
+    "area": "Automação",
+    "url": "https://applicants.selenios.com/screening/intern-ops-automation-1aeccba4-02ac-41a5-846c-06c74bab161e",
+    "source": "Selenios / Draiver",
+    "posted_at": "2026-11-06",
+    "verified_at": "2026-12-14",
+    "is_new_today": false,
+    "match_score": 92,
+    "summary": "Estágio 100% remoto no Brasil atuando com times dos EUA, Brasil, México e Canadá na plataforma de logística veicular com IA da Draiver, identificando oportunidades de automação de processos operacionais e analisando bases de dados com SQL, Python e ferramentas de workflow/RPA.",
+    "matched_skills": [
+      "SQL (Obrigatório)",
+      "Inglês C1 Fluente (Obrigatório)",
+      "Python para Scripts e Automação",
+      "Workflow Automation / RPA (Power Automate / VBA)",
+      "Excel Avançado",
+      "Experiência 100% Remota (Camim Coach)",
+      "Engenharia da Computação"
+    ],
+    "missing_skills": [
+      "Experiência prévia em logística / marketplace de motoristas",
+      "Colaboração prévia entre múltiplos fusos horários explícita"
+    ],
+    "strengths": [
+      "Atende 100% dos dois requisitos obrigatórios (SQL sólido e Inglês C1 fluente para comunicação diária internacional) e praticamente todos os desejáveis (Engenharia da Computação, Python para automação, Excel/VBA e Power Automate/Agent Builder).",
+      "Já possui experiência comprovada em trabalho 100% remoto na Camim Coach e entregas mensuráveis de automação operacional na CNH (redução de 2h para 10min em rotinas manuais)."
+    ],
+    "gaps": [
+      "A candidatura e o processo são em inglês e valorizam vivência em logística/marketplaces; prepare a versão em inglês do currículo destacando ganhos de eficiência operacional e trabalho remoto autônomo."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Use uma versão em inglês do currículo enfatizando 'SQL, Python scripting, Workflow Automation (Power Automate/VBA), Remote Collaboration & Fluent English (C1)'.",
+      "highlight_experiences": [
+        "CNH (Excel-SAP VBA automation cutting batch time from 2h to 10min; Power Automate + Agent Builder + Python workflows; real-time SQL/Databricks pipelines)",
+        "Camim Coach (100% remote software engineering internship with autonomous delivery and client-facing demos)",
+        "LumeMEI (automated bulk spreadsheet ingestion via Gemini API and PostgreSQL)"
+      ],
+      "ats_keywords": [
+        "SQL",
+        "Python",
+        "Ops Automation",
+        "Workflow Automation",
+        "RPA",
+        "Power Automate",
+        "Excel",
+        "Database Analysis",
+        "Remote",
+        "Fluent English"
+      ],
+      "bullet_suggestions": [
+        "Envie o currículo em inglês com métricas claras de redução de trabalho manual ('cut manual ERP registration from 2 hours to 10 minutes via VBA/Excel and Python automation').",
+        "Explicite '100% Remote' na experiência da Camim Coach e destaque 'English (C1 - Fluent)' no topo."
+      ]
+    }
+  },
+  {
     "id": "gabriel-estagia-programa-estagio-2026-sp-2026-12-08",
     "title": "Estag.IA | Programa de Estágio 2026 (Tecnologia)",
     "company": "Gabriel",
@@ -593,7 +715,7 @@
     "url": "https://gabriel.inhire.app/estagia/vagas/850ff7d6-4f30-43f2-922e-768630664889/estagia-or-programa-de-estagio-2026",
     "source": "InHire",
     "posted_at": "2026-12-07",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 92,
     "summary": "Programa de estágio de alta performance em Tecnologia e IA da Gabriel (transformação de vídeo de câmeras em inteligência urbana 24/7 em tempo real), com projeto autoral em 90 dias, remuneração R$ 39k–65k/ano + R$ 35k/ano em benefícios.",
@@ -640,58 +762,116 @@
     }
   },
   {
-    "id": "vdev-visagio-dev-automacao-lowcode-sp-2026-12-03",
-    "title": "Estágio: Desenvolvedor(a) Automação / Low-Code SP",
-    "company": "v(dev) / Grupo Visagio",
-    "location": "São Paulo, SP (Híbrido / Banco de Talentos)",
+    "id": "grupo-boticario-programa-estagio-2027-sp-2026-12-14",
+    "title": "Programa de Estágio Grupo Boticário 2027 (Tecnologia, Dados & IA)",
+    "company": "Grupo Boticário",
+    "location": "São Paulo, SP (Híbrido)",
     "modality": "Híbrido SP",
-    "area": "Automação",
-    "url": "https://vdev.gupy.io/jobs/11358642",
-    "source": "Gupy",
-    "posted_at": "2026-05-25",
-    "verified_at": "2026-12-13",
-    "is_new_today": false,
-    "match_score": 92,
-    "summary": "Desenvolvimento e evolução de automações de processos, orquestração e soluções conectadas com IA/GenAI usando Python, C#, JavaScript, Power Automate e metodologias ágeis.",
+    "area": "TI / Tech",
+    "url": "https://www.grupoboticario.com.br/programa-de-estagio-e-trainee/",
+    "source": "Grupo Boticário Carreiras",
+    "posted_at": "2026-11-26",
+    "verified_at": "2026-12-14",
+    "is_new_today": true,
+    "match_score": 91,
+    "summary": "Programa de Estágio 2027 do Grupo Boticário com duração de até 24 meses (início abril/2027, bolsa R$ 2.300, 6h/dia, modelo híbrido em São Paulo) focado em protagonismo em projetos estratégicos utilizando tecnologia, dados e Inteligência Artificial, com trilha de capacitação em IA e mentoria (inscrições até 06/01/2027).",
     "matched_skills": [
-      "Power Automate",
-      "Python",
-      "C#",
-      "JavaScript",
-      "VBA",
-      "IA / GenAI",
-      "Cloud (Azure)"
+      "Mentalidade Orientada a Dados e IA",
+      "Engenharia da Computação (24 meses até Dez/2028)",
+      "Projetos Estratégicos com IA (CreditOps AI / AgroBot / LumeMEI)",
+      "Dados & Analytics (Python / SQL / Databricks / Power BI)",
+      "Engenharia de Software (C# / Python / Next.js)",
+      "Inglês C1"
     ],
     "missing_skills": [
-      "UiPath / BluePrism",
-      "Scrum / Kanban explícito"
+      "Experiência prévia no varejo / ecossistema de beleza"
     ],
     "strengths": [
-      "Na CNH você já une exatamente o combo pedido: Power Automate + Agent Builder + Python + C#/.NET + VBA (redução de 2h para 10min no SAP).",
-      "Forte diferencial em integração de automações com IA generativa e cloud (Azure e Digital Ocean)."
+      "Encaixe direto no perfil buscado pelo programa ('mentalidade orientada a dados e IA' e 'protagonismo em projetos estratégicos desde o primeiro dia'): une atuação corporativa em Data Analytics & Automação na CNH com portfólio robusto de IA aplicada (CreditOps AI, AgroBot, LumeMEI e agentes na Camim Coach).",
+      "Disponibilidade exata de 24 meses até a formatura (Dez/2028), atendendo com folga ao requisito mínimo de 15 meses e aproveitando o ciclo completo de 2 anos do programa."
     ],
     "gaps": [
-      "A vaga cita Scrum/Kanban e ferramentas RPA como UiPath/Power Apps; seu CV não lista metodologias ágeis explicitamente."
+      "O programa tem foco forte em impacto no negócio, colaboração e visão estratégica; destaque resultados concretos e mensuráveis das suas entregas técnicas (ganhos de tempo na CNH e aquisição de clientes na Camim Coach)."
     ],
     "cv_changes": {
-      "summary_tweak": "Enfatize o perfil híbrido entre Engenharia de Software, Automação de Processos (Power Automate, Python, VBA) e Agentes de IA.",
+      "summary_tweak": "Destaque seu perfil orientado a dados, tecnologia e Inteligência Artificial aplicada a resultados de negócio, com 24 meses disponíveis até a formatura (Dez/2028).",
       "highlight_experiences": [
-        "CNH (Power Automate, Agent Builder, Python para SharePoint e automação VBA Excel-SAP)",
-        "LumeMEI (automação de cadastro em massa de planilhas usando Gemini)"
+        "CNH (projetos de dados e automação com impacto direto: redução de 2h para 10min e eliminação de rotinas de 3h com Databricks/Power BI, além do Innovation Labs)",
+        "Camim Coach (agentes de IA em produção com >80% acurácia e participação na aquisição de 10 clientes/+100 usuários)",
+        "CreditOps AI & AgroBot (projetos autorais ponta a ponta com IA Generativa, ML e arquitetura em nuvem)"
       ],
       "ats_keywords": [
-        "Automação de Processos",
-        "Power Automate",
+        "Inteligência Artificial",
+        "Dados",
+        "Tecnologia",
+        "Inovação",
         "Python",
-        "C#",
-        "GenAI",
-        "Orquestração",
-        "Scrum",
-        "Kanban"
+        "SQL",
+        "Power BI",
+        "Databricks",
+        "Projetos Estratégicos",
+        "Dez/2028"
       ],
       "bullet_suggestions": [
-        "No bullet da CNH sobre Power Automate e Agent Builder, mencione o termo 'orquestração e automação de processos corporativos (RPA/Low-Code)'.",
-        "Inclua 'Metodologias Ágeis (Scrum/Kanban)' em Competências caso tenha atuado com ritos ágeis na Camim ou CNH."
+        "Na inscrição via 99jobs (acessada pelo botão da página oficial), conecte seus resultados na CNH e Camim Coach ao protagonismo em projetos de dados e IA.",
+        "Destaque a certificação 'AI Engineer for Developers Associate (DataCamp)' e a previsão de conclusão em Dez/2028."
+      ]
+    }
+  },
+  {
+    "id": "corteva-programa-estagio-2027-ti-dados-campinas-2026-12-11",
+    "title": "Programa de Estágio Corteva 2027 (TI e Dados / Engenharia)",
+    "company": "Corteva Agriscience",
+    "location": "Campinas, SP e Alphaville, SP (Híbrido)",
+    "modality": "Campinas",
+    "area": "Dados",
+    "url": "https://www.ciadeestagios.com.br/vagas/corteva/",
+    "source": "Cia de Estágios",
+    "posted_at": "2026-12-11",
+    "verified_at": "2026-12-14",
+    "is_new_today": false,
+    "match_score": 91,
+    "summary": "Programa de Estágio 2027 da Corteva Agriscience (multinacional global de proteção de cultivos e sementes) com duração de até 2 anos, início em fevereiro de 2027 e vagas em TI e Dados, Engenharia e P&D em Campinas e Alphaville/SP (bolsa R$ 2.200/mês + transporte + refeição + auxílio-internet + Wellhub + plano médico/odonto; inscrições até 23/12/2026).",
+    "matched_skills": [
+      "TI e Dados (Python / SQL / Databricks / Power BI)",
+      "Domínio Agrícola / AgroTech (AgroBot — Pragas no Milho)",
+      "Vivência em Multinacional Agroindustrial (CNH)",
+      "Engenharia da Computação (6º semestre — 2 anos até Dez/2028)",
+      "Inteligência Artificial & Visão Computacional",
+      "Inglês C1 (Ambiente Global)"
+    ],
+    "missing_skills": [
+      "Vivência específica em P&D agronômico / sementes"
+    ],
+    "strengths": [
+      "Alinhamento de domínio raríssimo no mercado: seu projeto AgroBot resolve exatamente um problema central da Corteva (detecção de pragas no milho com CNN MobileNetV2, RAG com bases Embrapa/CATI e diagnóstico via WhatsApp), somado à sua atuação atual na CNH (gigante de máquinas agrícolas).",
+      "Encaixe perfeito nos critérios formais: 6º semestre de Engenharia da Computação com exatos 2 anos disponíveis até Dez/2028 (duração do programa), domínio de Python/SQL/Databricks/Power BI/C# e Inglês C1 para ambiente global."
+    ],
+    "gaps": [
+      "Inscrições encerram em 23/12/2026 e o processo inclui painéis com estudo de caso e apresentação; vale priorizar a candidatura esta semana e preparar o storytelling do AgroBot e da CNH."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque sua combinação de Engenharia da Computação (Dez/2028), atuação em Data Analytics & TI na CNH, projeto autoral de IA para o agronegócio (AgroBot — detecção de pragas no milho) e Inglês C1.",
+      "highlight_experiences": [
+        "AgroBot (IA para detecção de pragas no milho com CNN MobileNetV2, RAG Embrapa/CATI, LangGraph e Data Flywheel com retorno de campo)",
+        "CNH (Data Analytics com Databricks, SQL, Power BI em tempo real, automações Python/VBA e APIs C#/.NET)",
+        "Camim Coach (desenvolvimento SaaS ponta a ponta e apresentações de produto para clientes)"
+      ],
+      "ats_keywords": [
+        "TI e Dados",
+        "Análise de Dados",
+        "Python",
+        "SQL",
+        "Databricks",
+        "Power BI",
+        "Inteligência Artificial",
+        "Engenharia da Computação",
+        "Agronegócio",
+        "Inglês Avançado"
+      ],
+      "bullet_suggestions": [
+        "Coloque o AgroBot em destaque absoluto na seção de Projetos, enfatizando o impacto prático para produtores rurais (diagnóstico de pragas no milho via WhatsApp com base técnica Embrapa/CATI).",
+        "No bloco da CNH, evidencie a entrega de dashboards em tempo real e automações em ambiente multinacional global."
       ]
     }
   },
@@ -705,8 +885,8 @@
     "url": "https://3coracoes.gupy.io/jobs/12994575",
     "source": "Gupy",
     "posted_at": "2026-12-09",
-    "verified_at": "2026-12-13",
-    "is_new_today": true,
+    "verified_at": "2026-12-14",
+    "is_new_today": false,
     "match_score": 91,
     "summary": "Atuação no time de Dados de E-Commerce do Grupo 3corações em São Paulo apoiando extração, limpeza e modelagem em Data Warehouse/Data Lake, criação de dashboards, integração de novas fontes via APIs/bancos relacionais e automação de relatórios recorrentes com SQL, Python e IA (inscrições até 19/02/2027).",
     "matched_skills": [
@@ -755,63 +935,6 @@
     }
   },
   {
-    "id": "corteva-programa-estagio-2027-ti-dados-campinas-2026-12-11",
-    "title": "Programa de Estágio Corteva 2027 (TI e Dados / Engenharia)",
-    "company": "Corteva Agriscience",
-    "location": "Campinas, SP e Alphaville, SP (Híbrido)",
-    "modality": "Campinas",
-    "area": "Dados",
-    "url": "https://www.ciadeestagios.com.br/vagas/corteva/",
-    "source": "Cia de Estágios",
-    "posted_at": "2026-12-11",
-    "verified_at": "2026-12-13",
-    "is_new_today": false,
-    "match_score": 91,
-    "summary": "Programa de Estágio 2027 da Corteva Agriscience (multinacional global de proteção de cultivos e sementes) com duração de até 2 anos, início em fevereiro de 2027 e vagas em TI e Dados, Engenharia e P&D em Campinas e Alphaville/SP (bolsa R$ 2.200/mês + transporte + refeição + auxílio-internet + Wellhub + plano médico/odonto; inscrições até 23/12/2026).",
-    "matched_skills": [
-      "TI e Dados (Python / SQL / Databricks / Power BI)",
-      "Domínio Agrícola / AgroTech (AgroBot — Pragas no Milho)",
-      "Vivência em Multinacional Agroindustrial (CNH)",
-      "Engenharia da Computação (6º semestre — 2 anos até Dez/2028)",
-      "Inteligência Artificial & Visão Computacional",
-      "Inglês C1 (Ambiente Global)"
-    ],
-    "missing_skills": [
-      "Vivência específica em P&D agronômico / sementes"
-    ],
-    "strengths": [
-      "Alinhamento de domínio raríssimo no mercado: seu projeto AgroBot resolve exatamente um problema central da Corteva (detecção de pragas no milho com CNN MobileNetV2, RAG com bases Embrapa/CATI e diagnóstico via WhatsApp), somado à sua atuação atual na CNH (gigante de máquinas agrícolas).",
-      "Encaixe perfeito nos critérios formais: 6º semestre de Engenharia da Computação com exatos 2 anos disponíveis até Dez/2028 (duração do programa), domínio de Python/SQL/Databricks/Power BI/C# e Inglês C1 para ambiente global."
-    ],
-    "gaps": [
-      "Inscrições encerram em 23/12/2026 e o processo inclui painéis com estudo de caso e apresentação; vale priorizar a candidatura esta semana e preparar o storytelling do AgroBot e da CNH."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Destaque sua combinação de Engenharia da Computação (Dez/2028), atuação em Data Analytics & TI na CNH, projeto autoral de IA para o agronegócio (AgroBot — detecção de pragas no milho) e Inglês C1.",
-      "highlight_experiences": [
-        "AgroBot (IA para detecção de pragas no milho com CNN MobileNetV2, RAG Embrapa/CATI, LangGraph e Data Flywheel com retorno de campo)",
-        "CNH (Data Analytics com Databricks, SQL, Power BI em tempo real, automações Python/VBA e APIs C#/.NET)",
-        "Camim Coach (desenvolvimento SaaS ponta a ponta e apresentações de produto para clientes)"
-      ],
-      "ats_keywords": [
-        "TI e Dados",
-        "Análise de Dados",
-        "Python",
-        "SQL",
-        "Databricks",
-        "Power BI",
-        "Inteligência Artificial",
-        "Engenharia da Computação",
-        "Agronegócio",
-        "Inglês Avançado"
-      ],
-      "bullet_suggestions": [
-        "Coloque o AgroBot em destaque absoluto na seção de Projetos, enfatizando o impacto prático para produtores rurais (diagnóstico de pragas no milho via WhatsApp com base técnica Embrapa/CATI).",
-        "No bloco da CNH, evidencie a entrega de dashboards em tempo real e automações em ambiente multinacional global."
-      ]
-    }
-  },
-  {
     "id": "itau-programa-estagio-corporativo-tech-dados-sp-2026-12-09",
     "title": "Programa de Estágio Corporativo 2026 (Tecnologia / Dados & Analytics)",
     "company": "Itaú Unibanco",
@@ -821,7 +944,7 @@
     "url": "https://vemproitau.gupy.io/jobs/11511312",
     "source": "Gupy",
     "posted_at": "2026-07-03",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 91,
     "summary": "Banco de Talentos oficial do Programa de Estágio Corporativo do Itaú Unibanco com trilhas de Tecnologia, Dados & Analytics e Produtos Digitais (bolsa R$ 2.600/mês + VR R$ 1.173,15 + plano de saúde/odonto + Wellhub/Totalpass; inscrições abertas até 10/01/2027).",
@@ -869,63 +992,6 @@
     }
   },
   {
-    "id": "visagio-data-science-ia-generativa-sp-2026-12-03",
-    "title": "Estágio: Data Science e IA Generativa SP",
-    "company": "Visagio Talentos",
-    "location": "São Paulo, SP (Híbrido)",
-    "modality": "Híbrido SP",
-    "area": "IA / ML",
-    "url": "https://visagio.gupy.io/jobs/12652087",
-    "source": "Gupy",
-    "posted_at": "2026-09-30",
-    "verified_at": "2026-12-13",
-    "is_new_today": false,
-    "match_score": 91,
-    "summary": "Atuação híbrida em São Paulo em projetos multidisciplinares de Ciência de Dados, Machine Learning, NLP, IA Generativa e otimização para diagnóstico e tomada de decisão em clientes.",
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "IA Generativa / LLMs",
-      "Machine Learning",
-      "Scikit-Learn",
-      "Análise de Dados",
-      "Comunicação com Clientes"
-    ],
-    "missing_skills": [
-      "Otimização / Simulação explícitas",
-      "Atividades extracurriculares (EJ / IC) explícitas"
-    ],
-    "strengths": [
-      "Está exatamente no 3º ano (6º semestre) de Engenharia da Computação e já construiu 3 projetos completos de IA Generativa e ML (CreditOps AI, AgroBot, LumeMEI) além dos agentes na Camim Coach.",
-      "Combina base técnica em SQL/Python/Databricks com vivência apresentando soluções para clientes."
-    ],
-    "gaps": [
-      "A vaga recomenda atividades extracurriculares (EJ, PET, IC) e cita estatística/otimização; seus projetos aplicados de alto nível e Innovation Labs compensam bem se destacados como liderança técnica."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Destaque sua experiência combinada em Data Science/ML (Scikit-Learn, ROC-AUC, Databricks/SQL) e IA Generativa (LangGraph, RAG, Gemini/OpenAI) orientada a impacto de negócio.",
-      "highlight_experiences": [
-        "CreditOps AI (Random Forest com validação ROC-AUC, Pipeline sem data leakage, entropia de Shannon e agente LangGraph)",
-        "Camim Coach (agentes de IA com >80% de acurácia validados em 100 currículos e contato com clientes)",
-        "CNH (Databricks, SQL, Power BI e Innovation Labs)"
-      ],
-      "ats_keywords": [
-        "Ciência de Dados",
-        "IA Generativa",
-        "Machine Learning",
-        "NLP",
-        "Python",
-        "SQL",
-        "Estatística",
-        "Metodologias Ágeis"
-      ],
-      "bullet_suggestions": [
-        "No CreditOps AI, dê destaque ao rigor estatístico (validação ROC-AUC, prevenção de data leakage e entropia de Shannon) para brilhar no teste de Data Science da Visagio.",
-        "Destaque o CNH Innovation Labs e projetos acadêmicos como iniciativas extras de alto impacto."
-      ]
-    }
-  },
-  {
     "id": "vivo-trilha-expert-ia-sp-2026-12-08",
     "title": "Programa de Estágio Vivo 2027 | Trilha Expert (IA Aplicada)",
     "company": "Vivo (Telefônica Brasil)",
@@ -935,7 +1001,7 @@
     "url": "https://vivo.gupy.io/jobs/12877728",
     "source": "Gupy",
     "posted_at": "2026-11-13",
-    "verified_at": "2026-12-13",
+    "verified_at": "2026-12-14",
     "is_new_today": false,
     "match_score": 91,
     "summary": "Trilha acelerada do Programa de Estágio Vivo 2027 voltada a estudantes próximos da formatura para atuar em projetos reais de Inteligência Artificial aplicada ao negócio ou Cibersegurança, com apresentação final para lideranças (híbrido em SP; inscrições até 15/01/2027).",
@@ -978,64 +1044,6 @@
       "bullet_suggestions": [
         "Nos projetos CreditOps AI e AgroBot, comece cada bullet pelo problema de negócio resolvido e o impacto gerado antes de listar a stack técnica — alinha diretamente com os valores da Vivo ('Resultado é comigo').",
         "Deixe 'Previsão de formatura: Dez/2028 | Inglês C1' no cabeçalho para aprovação imediata na triagem da Trilha Expert."
-      ]
-    }
-  },
-  {
-    "id": "btg-pactual-short-job-automation-discovery-sp-2026-12-10",
-    "title": "Estágio Short Job | Automation - Discovery (1º sem/2027)",
-    "company": "BTG Pactual",
-    "location": "São Paulo, SP (Presencial / Híbrido)",
-    "modality": "Híbrido SP",
-    "area": "Automação",
-    "url": "https://carreiras.btgpactual.com/vagas/ops-automation/estagio-short-job-automation-discovery-1-semestre-de-2027/6188501004",
-    "source": "BTG Carreiras",
-    "posted_at": "2026-12-10",
-    "verified_at": "2026-12-13",
-    "is_new_today": false,
-    "match_score": 90,
-    "summary": "Programa intensivo de 4 meses no 1º semestre de 2027 na área de OPS - Automation do BTG Pactual para mapear processos, conduzir discoveries, priorizar backlog e construir soluções de automação e melhoria operacional no maior banco de investimentos da América Latina.",
-    "matched_skills": [
-      "Automação de Processos (Power Automate / Python / VBA)",
-      "Engenharia da Computação",
-      "Discovery e Requisitos com Usuários",
-      "Análise de Dados (SQL / Databricks / Power BI)",
-      "Domínio Financeiro / Crédito (CreditOps AI)",
-      "Inglês C1"
-    ],
-    "missing_skills": [
-      "Vivência prévia em operações de banco de investimentos",
-      "Gestão de backlog / metodologias ágeis explícitas no CV"
-    ],
-    "strengths": [
-      "Histórico comprovado entregando automações com ganho direto de eficiência operacional na CNH (Excel-SAP reduzido de 2h para 10min e eliminação de extrações de 3h com Databricks/Power BI, além de Power Automate, Agent Builder e Python).",
-      "Combina forte base técnica com comunicação de negócio comprovada na Camim Coach (apresentações de produto e aquisição de 10 clientes) e afinidade financeira demonstrada no CreditOps AI (Tabela Price, risco de crédito e compliance)."
-    ],
-    "gaps": [
-      "O programa tem foco em discovery, priorização de backlog e interface entre Operações e Tecnologia durante 4 meses; destaque sua capacidade de traduzir dores de negócio em requisitos claros e entregas rápidas."
-    ],
-    "cv_changes": {
-      "summary_tweak": "Destaque sua atuação prática em automação de processos com impacto mensurável (CNH), levantamento de necessidades com usuários/clientes (Camim Coach) e projetos no domínio financeiro (CreditOps AI).",
-      "highlight_experiences": [
-        "CNH (automação VBA Excel-SAP reduzindo processo de 2h para 10min, Power Automate + Agent Builder + Python e integração Databricks/Power BI em tempo real)",
-        "CreditOps AI (lógica financeira determinística com Tabela Price, análise de risco de crédito e compliance)",
-        "Camim Coach (interface com clientes, apresentações de produto e entrega ponta a ponta)"
-      ],
-      "ats_keywords": [
-        "Automação de Processos",
-        "Melhoria de Processos",
-        "Discovery",
-        "Backlog",
-        "Requisitos",
-        "Python",
-        "Power Automate",
-        "SQL",
-        "Operações",
-        "Mercado Financeiro"
-      ],
-      "bullet_suggestions": [
-        "No bloco da CNH, abra os bullets destacando o diagnóstico de gargalos operacionais e o impacto quantificado (de 1min30s para 20s por cadastro; de 2h para 10min no fluxo completo).",
-        "No bloco da Camim Coach, explicite a tradução de demandas de usuários/clientes em backlog priorizado e entregas em produção."
       ]
     }
   }
