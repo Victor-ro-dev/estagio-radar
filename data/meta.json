@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-14T22:15:00-03:00",
+  "last_updated": "2026-12-15T13:20:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
   "total_open": 18,
-  "new_today": 3,
+  "new_today": 2,
   "high_match_count": 18,
   "avg_match": 93,
-  "daily_summary": "Em 14/12/2026 todas as 18 vagas anteriores foram revalidadas ao vivo e seguem abertas. Entraram 3 novas oportunidades verificadas hoje — elevando a média de aderência para 93% e dobrando as opções 100% remotas (agora 4 Remotas, 11 em São Paulo e 3 em Campinas) ao substituir 2 bancos de talentos mais antigos e 1 vaga duplicada do BTG: Bask Health — Software Engineering Intern (95%, 100% Remoto Brasil, stack full-stack TypeScript/React/Next.js + cultura AI-first), Radix — Estágio de Dados (92%, 100% Remoto Brasil, Power BI/SQL/Python/Excel em consultoria global de tecnologia) e Grupo Boticário — Programa de Estágio 2027 (91%, Híbrido SP, foco em Tecnologia, Dados & IA, bolsa R$ 2.300, inscrições até 06/01/2027).",
+  "daily_summary": "Em 15/12/2026 todas as 18 vagas anteriores foram revalidadas ao vivo e seguem abertas. Entraram 2 novas oportunidades 100% remotas de altíssima aderência (elevando o portfólio para 6 vagas Remotas, 9 em São Paulo e 3 em Campinas, com média de 93%): Bask Health — Machine Learning Engineering Intern (96%, 100% Remoto Brasil, foco em Python, Scikit-Learn, TensorFlow, ROC-AUC e APIs de inferência em produção) e v(dev) / Grupo Visagio — Estágio: Desenvolvedor(a) de Software (92%, 100% Remoto Brasil, stack C#/.NET, Full-Stack, Engenharia de Dados e Automação, inscrições até 31/12/2026), substituindo 2 posições 100% presenciais em São Paulo de menor aderência relativa.",
   "general_cv_tips": [
-    "Prepare hoje sua versão em inglês do currículo destacando React/Next.js/TypeScript, REST APIs, PostgreSQL, 90% de cobertura Pytest, CI/CD assistido por IA e trabalho 100% remoto (Camim Coach) + SQL/Python/VBA (CNH) e Inglês C1 — destrava simultaneamente duas vagas 100% remotas internacionais de topo: Bask Health (95%) e Draiver (92%).",
-    "Para as vagas 100% remotas no Brasil (Radix Dados 92% e BTG Pactual Automation 94%) e Híbrido SP (Saint-Gobain 94%, Grupo 3corações 91%), abra o bloco da CNH quantificando a eliminação de extrações de ~3h com Databricks/SQL + Power BI em tempo real e a automação Excel-SAP de 2h para 10min.",
-    "Fique atento aos prazos curtos de dezembro e início de janeiro: Corteva Agriscience (91%, Campinas — encerra em 23/12!), Grupo Boticário Estágio 2027 (91%, Híbrido SP — até 06/01/2027), Instituto Eldorado (95%, Campinas — até 08/01/2027), Itaú Unibanco (91% — até 10/01/2027) e SiDi (94%, Campinas — até 11/01/2027).",
-    "Coloque o link do GitHub (github.com/Victor-ro-dev) no topo junto com 'Previsão de formatura: Dez/2028 | Inglês C1' e adicione 'Git / GitHub', 'Linux', 'Pandas' e 'AI-Assisted Development' na seção de Tecnologias para maximizar a triagem ATS em Bask Health (95%), Eldorado (95%), SiDi (94%) e MJV (93%).",
-    "Destaque AgroBot (CNN MobileNetV2 + RAG Embrapa/CATI) para Corteva (91%), Eldorado (95%) e Gabriel (92%), e destaque CreditOps AI (Random Forest 0–1000, Tabela Price determinística, LangGraph) para BTG Pactual (94%), Itaú (91%), KPMG (93%) e Pés Sem Dor (93%)."
+    "Priorize hoje sua versão em inglês do currículo abrindo com Python, Scikit-Learn (ROC-AUC, pipeline sem data leakage), TensorFlow/Keras (CNN MobileNetV2), FastAPI/Docker/Azure, React/Next.js/TypeScript e trabalho 100% remoto + Inglês C1 — esse mesmo CV destrava o top 3 remoto internacional: Bask Health ML (96%), Bask Health SWE (95%) e Draiver Ops Automation (92%).",
+    "Para a nova vaga 100% remota da v(dev) / Grupo Visagio (92%, prazo 31/12/2026) e para Brasoftware (92%) e Itaú (91%), evidencie 'C# / .NET / ASP.NET' junto com Design Patterns, SOLID, Clean Architecture e atuação ponta a ponta do discovery ao deploy.",
+    "Fique atento aos prazos curtos de dezembro e início de janeiro: Corteva Agriscience (91%, Campinas — encerra em 23/12!), v(dev) Visagio (92%, Remoto — até 31/12), Grupo Boticário Estágio 2027 (91%, Híbrido SP — até 06/01/2027), Instituto Eldorado (95%, Campinas — até 08/01/2027), Itaú Unibanco (91% — até 10/01/2027) e SiDi (94%, Campinas — até 11/01/2027).",
+    "Coloque o link do GitHub (github.com/Victor-ro-dev) no topo junto com 'Previsão de formatura: Dez/2028 | Inglês C1' e adicione 'Git / GitHub', 'Linux', 'NumPy / pandas' e 'AI-Assisted Development' na seção de Tecnologias para maximizar a triagem ATS em Bask Health (96%/95%), Eldorado (95%), SiDi (94%) e MJV (93%).",
+    "Quantifique no topo da experiência da CNH o impacto de dados e automação (Databricks/SQL + Power BI em tempo real eliminando rotinas de ~3h; automação Excel-SAP de 2h para 10min) — diferencia fortemente para BTG Pactual (94%), Saint-Gobain (94%), KPMG (93%) e Radix Remoto (92%)."
   ],
   "history": [
     {
@@ -69,6 +69,13 @@
       "date": "2026-12-14",
       "total_open": 18,
       "new_today": 3,
+      "high_match": 18,
+      "avg_match": 93
+    },
+    {
+      "date": "2026-12-15",
+      "total_open": 18,
+      "new_today": 2,
       "high_match": 18,
       "avg_match": 93
     }
