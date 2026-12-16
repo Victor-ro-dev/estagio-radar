@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-15T13:20:00-03:00",
+  "last_updated": "2026-12-16T17:55:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
   "total_open": 18,
-  "new_today": 2,
+  "new_today": 7,
   "high_match_count": 18,
-  "avg_match": 93,
-  "daily_summary": "Em 15/12/2026 todas as 18 vagas anteriores foram revalidadas ao vivo e seguem abertas. Entraram 2 novas oportunidades 100% remotas de altíssima aderência (elevando o portfólio para 6 vagas Remotas, 9 em São Paulo e 3 em Campinas, com média de 93%): Bask Health — Machine Learning Engineering Intern (96%, 100% Remoto Brasil, foco em Python, Scikit-Learn, TensorFlow, ROC-AUC e APIs de inferência em produção) e v(dev) / Grupo Visagio — Estágio: Desenvolvedor(a) de Software (92%, 100% Remoto Brasil, stack C#/.NET, Full-Stack, Engenharia de Dados e Automação, inscrições até 31/12/2026), substituindo 2 posições 100% presenciais em São Paulo de menor aderência relativa.",
+  "avg_match": 94,
+  "daily_summary": "Em 16/12/2026 todas as vagas anteriores foram revalidadas ao vivo e ampliamos a varredura para LinkedIn, Vagas.com, Eureca, Universia e Workday. Entraram 7 novas oportunidades verificadas de altíssima aderência (93% a 96%), elevando a média geral para 94% e cobrindo todas as 4 regiões do perfil (7 Remotas, 6 em São Paulo, 4 em Campinas e 1 em Sorocaba): destaque absoluto para Motorola Solutions — Software Engineering Intern / Ecosystem Ops (96%, 100% Remoto, C#/.NET + REST APIs + ETL, aberta hoje), AWS Tech Intern 2027 (95%, SP), Docusign Cloud Platform Engineer AI & Search (94%, Híbrido SP), TransUnion Ciência de Dados (94%, Vagas.com, Híbrido SP 2x/sem), Samsung SRBR Engenharia de Dados em P&D de IA (94%, Campinas), Prysmian Intern IT LATAM em SharePoint/MS Power (93%, Sorocaba) e FMC Data & Business Analytics LATAM (93%, Híbrido Campinas).",
   "general_cv_tips": [
-    "Priorize hoje sua versão em inglês do currículo abrindo com Python, Scikit-Learn (ROC-AUC, pipeline sem data leakage), TensorFlow/Keras (CNN MobileNetV2), FastAPI/Docker/Azure, React/Next.js/TypeScript e trabalho 100% remoto + Inglês C1 — esse mesmo CV destrava o top 3 remoto internacional: Bask Health ML (96%), Bask Health SWE (95%) e Draiver Ops Automation (92%).",
-    "Para a nova vaga 100% remota da v(dev) / Grupo Visagio (92%, prazo 31/12/2026) e para Brasoftware (92%) e Itaú (91%), evidencie 'C# / .NET / ASP.NET' junto com Design Patterns, SOLID, Clean Architecture e atuação ponta a ponta do discovery ao deploy.",
-    "Fique atento aos prazos curtos de dezembro e início de janeiro: Corteva Agriscience (91%, Campinas — encerra em 23/12!), v(dev) Visagio (92%, Remoto — até 31/12), Grupo Boticário Estágio 2027 (91%, Híbrido SP — até 06/01/2027), Instituto Eldorado (95%, Campinas — até 08/01/2027), Itaú Unibanco (91% — até 10/01/2027) e SiDi (94%, Campinas — até 11/01/2027).",
-    "Coloque o link do GitHub (github.com/Victor-ro-dev) no topo junto com 'Previsão de formatura: Dez/2028 | Inglês C1' e adicione 'Git / GitHub', 'Linux', 'NumPy / pandas' e 'AI-Assisted Development' na seção de Tecnologias para maximizar a triagem ATS em Bask Health (96%/95%), Eldorado (95%), SiDi (94%) e MJV (93%).",
-    "Quantifique no topo da experiência da CNH o impacto de dados e automação (Databricks/SQL + Power BI em tempo real eliminando rotinas de ~3h; automação Excel-SAP de 2h para 10min) — diferencia fortemente para BTG Pactual (94%), Saint-Gobain (94%), KPMG (93%) e Radix Remoto (92%)."
+    "Mantenha duas versões prontas do CV hoje: a versão em inglês (destacando C#/.NET, REST APIs, Python, Scikit-Learn/ROC-AUC, TensorFlow, RAG/AI-driven search, Docker/Azure, CI/CD e Inglês C1) destrava simultaneamente Motorola Solutions Remoto (96%), Bask Health ML/SWE (96%/95%), AWS Tech (95%), Docusign (94%), FMC LATAM (93%) e Draiver (92%).",
+    "Na vaga 100% remota da Motorola Solutions (96%, aberta hoje) e na Prysmian em Sorocaba (93%), coloque no topo da experiência da CNH suas entregas em C#/.NET, SharePoint Framework, Power Automate/Agent Builder e pipelines ETL em Databricks/SQL.",
+    "Para TransUnion Ciência de Dados (94%, Vagas.com, híbrido 2x/sem em SP) e Samsung SRBR P&D de IA (94%, Campinas), dê destaque absoluto ao CreditOps AI (Random Forest em Scikit-Learn para risco de crédito 0–1000 sem data leakage + ROC-AUC) e ao AgroBot (curadoria de datasets e Data Flywheel).",
+    "Inclua no cabeçalho 'Previsão de formatura: Dez/2028 | Inglês C1 | Espanhol B1 | GitHub: github.com/Victor-ro-dev' — o Espanhol B1 e a janela exata de 24 meses são diferenciais diretos para Prysmian LATAM (Sorocaba) e FMC LATAM (Campinas).",
+    "Atenção aos prazos curtos de virada de ano: v(dev) Visagio Remoto (até 31/12/2026), Instituto Eldorado Campinas (até 08/01/2027), Docusign (até 10/01/2027), SiDi e Samsung Campinas (até 11/01/2027), AWS Tech (até 14/01/2027) e Motorola Solutions Remoto (até 15/01/2027)."
   ],
   "history": [
     {
@@ -78,6 +78,13 @@
       "new_today": 2,
       "high_match": 18,
       "avg_match": 93
+    },
+    {
+      "date": "2026-12-16",
+      "total_open": 18,
+      "new_today": 7,
+      "high_match": 18,
+      "avg_match": 94
     }
   ]
 }
