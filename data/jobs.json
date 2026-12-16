@@ -1,5 +1,67 @@
 [
   {
+    "id": "shopee-junior-ai-engineer-associate-sp-2026-12-16",
+    "title": "[Júnior] AI Engineer Associate | Business Intelligence & Planning",
+    "company": "Shopee",
+    "location": "São Paulo, SP (Híbrido)",
+    "modality": "Híbrido SP",
+    "area": "IA / ML",
+    "url": "https://careers.shopee.sg/job-detail/J02222370/1",
+    "source": "LinkedIn / Shopee Careers",
+    "posted_at": "2026-12-11",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 97,
+    "summary": "Posição Júnior/Associate híbrida em São Paulo para construir e manter agentes de IA Generativa e arquiteturas RAG em produção usando Python, SQL, LangChain, Gemini/OpenAI, bancos vetoriais (Chroma/similares) e ferramentas low-code de IA, com foco em controle de alucinações e FinOps de tokens (aberta até 10/01/2027).",
+    "matched_skills": [
+      "Python & SQL",
+      "LangChain / LangGraph & Agentes Conversacionais",
+      "RAG & Bancos Vetoriais (ChromaDB / pgvector)",
+      "APIs de LLM (Gemini / OpenAI)",
+      "Controle de Alucinações & Ferramentas Determinísticas (CreditOps AI)",
+      "Low-Code de IA (Power Automate / Agent Builder)",
+      "IA Generativa em Produção (Camim Coach)",
+      "Inglês C1 Avançado"
+    ],
+    "missing_skills": [
+      "Langfuse / Langflow / Spark explícitos no CV",
+      "Graduação concluída (cursando 6º sem — checar flexibilidade CLT)"
+    ],
+    "strengths": [
+      "Aderência técnica quase 100% à stack exata da vaga: você já coloca agentes LangChain/LangGraph em produção (Camim Coach >80% acurácia), usa ChromaDB + Gemini + cache semântico (AgroBot), pgvector (LumeMEI), ferramentas determinísticas contra alucinação (CreditOps AI) e Agent Builder/Power Automate (CNH).",
+      "Combina mais de 2 anos de experiência prática em software/IA/dados com Inglês C1 avançado e certificação DataCamp AI Engineer."
+    ],
+    "gaps": [
+      "Por ser vaga CLT Associate/Júnior, pode exigir graduação concluída ou disponibilidade integral; destaque seus 2+ anos de experiência prática em produção e projetos ponta a ponta com métricas de acurácia e observabilidade (Prometheus/Grafana)."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Posicione-se como 'AI Engineer (Associate/Junior) — +2 anos de experiência prática construindo Agentes LLM (LangChain/LangGraph), RAG com ChromaDB/pgvector, Gemini/OpenAI, Python/SQL e sistemas de IA em produção (Inglês C1)'.",
+      "highlight_experiences": [
+        "CreditOps AI (agente ReAct LangGraph + Gemini com ferramentas determinísticas zero alucinação, RAG SHA-256, FastAPI, Docker e observabilidade Prometheus/Grafana)",
+        "AgroBot & LumeMEI (RAG com ChromaDB + cache semântico e pgvector + Gemini em produção)",
+        "Camim Coach & CNH (agentes LangChain em produção com >80% acurácia; automações Agent Builder/Power Automate + Databricks/SQL)"
+      ],
+      "ats_keywords": [
+        "AI Engineer",
+        "Python",
+        "SQL",
+        "LLM",
+        "RAG",
+        "AI Agents",
+        "LangChain",
+        "LangGraph",
+        "ChromaDB",
+        "Gemini",
+        "OpenAI",
+        "IA Generativa em Produção"
+      ],
+      "bullet_suggestions": [
+        "No CreditOps AI, destaque explicitamente 'prevenção de alucinações via ferramentas determinísticas, RAG validado e monitoramento de performance em Prometheus/Grafana'.",
+        "No AgroBot, evidencie 'agente conversacional via WhatsApp com ChromaDB, cache semântico (redução de custo/latência de tokens) e orquestração LangGraph'."
+      ]
+    }
+  },
+  {
     "id": "motorola-solutions-ecosystem-ops-software-intern-remoto-2026-12-16",
     "title": "Software Engineering Intern — Ecosystem Ops (100% Remoto)",
     "company": "Motorola Solutions",
@@ -183,6 +245,64 @@
     }
   },
   {
+    "id": "fullstack-junior-forward-deployed-ai-engineer-remoto-2026-12-16",
+    "title": "[Júnior] Junior Forward Deployed AI Engineer — AI/ML & Data Track (100% Remoto)",
+    "company": "FullStack",
+    "location": "Remoto (Brasil / LATAM)",
+    "modality": "Remoto",
+    "area": "IA / ML",
+    "url": "https://talent.fullstack.com/jobs/c93b09fa-a382-485f-a0e8-0afb93098c32",
+    "source": "LinkedIn / FullStack",
+    "posted_at": "2026-12-12",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 95,
+    "summary": "Vaga Júnior 100% remota (Brasil/LATAM) atuando na linha de frente com clientes norte-americanos (Fortune 500) para levar sistemas de IA, RAG, pipelines de dados e agentes LLM do discovery à produção confiável com avaliação rigorosa (aberta até 19/01/2027).",
+    "matched_skills": [
+      "Agentes LLM & RAG em Produção (LangGraph / ChromaDB / pgvector)",
+      "Avaliação de Modelos & Confiabilidade (ROC-AUC / Sem Data Leakage / Entropia)",
+      "SQL, Databricks & Engenharia de Dados (CNH)",
+      "FastAPI, Docker, Azure & Observabilidade (Prometheus / Grafana)",
+      "Experiência 100% Remota & Demos para Clientes (Camim Coach)",
+      "Inglês C1 Fluente"
+    ],
+    "missing_skills": [
+      "Experiência formal em consultoria com clientes Fortune 500"
+    ],
+    "strengths": [
+      "Encaixe perfeito na filosofia da vaga ('make agents trustworthy by getting data, context, and evaluation right'): no CreditOps AI você uniu ferramentas determinísticas, validação ROC-AUC sem data leakage e transbordo por entropia de Shannon; na Camim Coach validou agentes com >80% acurácia em 100 currículos e apresentou o produto para clientes.",
+      "Traz 100% de autonomia em regime remoto, Inglês C1 fluente e forte julgamento técnico entre SQL, automação determinística, ML tradicional e agentes LLM."
+    ],
+    "gaps": [
+      "Vaga internacional 100% em inglês em ritmo acelerado de consultoria; destaque sua capacidade de ir do discovery à produção em poucos dias e documentar decisões arquiteturais."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Use sua versão em inglês destacando 'Junior AI Engineer — Production LLM Agents, RAG Retrieval & Evaluation, Leak-Free ML Pipelines, Python/SQL/FastAPI/Docker, Client-Facing Demos & 100% Remote Experience (C1 English)'.",
+      "highlight_experiences": [
+        "CreditOps AI (deterministic tool-calling LangGraph agent, zero-hallucination financial logic, Shannon-entropy human handoff, ROC-AUC validation & Prometheus/Grafana observability)",
+        "AgroBot (2-microservice Docker architecture separating MobileNetV2 vision from ChromaDB RAG with 70% confidence threshold & semantic cache)",
+        "Camim Coach (100% remote SaaS, >80% accuracy CV-analysis agents validated on 100 resumes, client demos driving 10 client acquisitions)"
+      ],
+      "ats_keywords": [
+        "Forward Deployed AI Engineer",
+        "AI/ML",
+        "RAG",
+        "LLM Agents",
+        "Model Evaluation",
+        "Data Pipelines",
+        "Python",
+        "SQL",
+        "Docker",
+        "Production AI",
+        "Remote"
+      ],
+      "bullet_suggestions": [
+        "Enfatize no topo de cada projeto a confiabilidade em produção ('zero-hallucination deterministic tools', '70% confidence threshold + semantic caching', '90% Pytest coverage').",
+        "Destaque a experiência de apresentações técnicas para aquisição de 10 clientes na Camim Coach para evidenciar o perfil consultivo ('consultant, operator, engineer')."
+      ]
+    }
+  },
+  {
     "id": "bask-health-software-engineering-intern-remoto-2026-12-14",
     "title": "Software Engineering Intern (100% Remoto)",
     "company": "Bask Health",
@@ -361,6 +481,63 @@
       "bullet_suggestions": [
         "Nos projetos AgroBot, LumeMEI e CreditOps AI (em inglês), use explicitamente os termos 'AI-driven semantic search', 'data retrieval optimization' e 'semantic caching'.",
         "No bloco da Camim Coach, destaque o ganho de produtividade de engenharia ('AI-assisted CI/CD refactoring cutting deployment time by 35%') — conecta direto com 'developer experience' citado pela Docusign."
+      ]
+    }
+  },
+  {
+    "id": "qi-tech-junior-software-engineer-i-fullstack-sp-2026-12-16",
+    "title": "[Júnior] Software Engineer I (Fullstack / Fundos de Investimento)",
+    "company": "QI Tech",
+    "location": "São Paulo, SP (Presencial)",
+    "modality": "Híbrido SP",
+    "area": "Engenharia de Software",
+    "url": "https://qitech.inhire.app/vagas/f34ade2f-0625-4f95-a1e9-3106dfe407f5/desenvolvedor-fullstack-or-fundos-de-investimento",
+    "source": "LinkedIn / InHire",
+    "posted_at": "2026-12-10",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 94,
+    "summary": "Vaga Júnior (Software Engineer I) na QI Tech (fintech de infraestrutura financeira avaliada em +US$ 2 bi) construindo produtos financeiros e APIs ponta a ponta com preferência por Python, testes automatizados, computação em nuvem e alta performance (aberta até 09/01/2027).",
+    "matched_skills": [
+      "Python (Preferência Explícita da Vaga — FastAPI / Django)",
+      "Full-Stack Web (React / Next.js / TypeScript)",
+      "APIs Financeiras & Domínio de Crédito (CreditOps AI / Stripe / Mercado Pago)",
+      "Testes Automatizados (Pytest 90% Cobertura)",
+      "Cloud, Docker & CI/CD (Azure / Digital Ocean / GitHub Actions)",
+      "PostgreSQL & Clean Architecture / SOLID"
+    ],
+    "missing_skills": [
+      "AWS / GCP e IaC (Terraform) explícitos no CV"
+    ],
+    "strengths": [
+      "A vaga destaca explicitamente preferência por Python, entrega ponta a ponta (da ideia ao deploy), baterias de testes e interesse por cloud/operações — exatamente sua rotina na Camim Coach (FastAPI/Django, React/Next.js, 90% Pytest, CI/CD) e no CreditOps AI (APIs financeiras determinísticas, Docker, Azure, Prometheus/Grafana).",
+      "Forte aderência ao setor financeiro (CreditOps AI com Tabela Price, score de risco e compliance + integrações Stripe e Mercado Pago)."
+    ],
+    "gaps": [
+      "A QI Tech menciona AWS/GCP e infraestrutura como código; destaque sua vivência real com deploy em nuvem (Azure Container Apps, Digital Ocean), Docker e pipelines CI/CD automatizados."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque seu perfil Full-Stack Python/TypeScript com mentalidade de dono, +2 anos entregando APIs e SaaS ponta a ponta (90% cobertura de testes, CI/CD, Docker/Cloud) e forte foco em produtos financeiros.",
+      "highlight_experiences": [
+        "Camim Coach (APIs FastAPI/Django, React/Next.js/TypeScript, PostgreSQL/Alembic, 90% cobertura Pytest, integração Stripe e CI/CD GitHub Actions)",
+        "CreditOps AI (FastAPI para análise de crédito e Tabela Price determinística, Docker, Azure Container Apps, Prometheus/Grafana e Pytest/Ruff/Pyright)",
+        "LumeMEI (SaaS com integração Mercado Pago e arquitetura escalável)"
+      ],
+      "ats_keywords": [
+        "Python",
+        "Software Engineer",
+        "Fullstack",
+        "APIs REST",
+        "Testes Automatizados",
+        "Pytest",
+        "Cloud",
+        "Docker",
+        "CI/CD",
+        "Fintech"
+      ],
+      "bullet_suggestions": [
+        "No CreditOps AI e Camim Coach, destaque a atuação ponta a ponta ('do rascunho ao deploy em produção com 90% de cobertura de testes e monitoramento').",
+        "Mencione as integrações financeiras reais com Stripe e Mercado Pago."
       ]
     }
   },
@@ -773,6 +950,64 @@
     }
   },
   {
+    "id": "john-deere-junior-engenheiro-software-web-indaiatuba-2026-12-16",
+    "title": "[Júnior] Pessoa Engenheira de Software JR (Desenvolvedor Web) — Indaiatuba/SP",
+    "company": "John Deere",
+    "location": "Indaiatuba / Região de Campinas, SP",
+    "modality": "Campinas",
+    "area": "Engenharia de Software",
+    "url": "https://careers.deere.com/careers/job/137484870177",
+    "source": "LinkedIn / John Deere Careers",
+    "posted_at": "2026-12-15",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 93,
+    "summary": "Vaga Júnior no R&D Center da John Deere (Intelligent Solutions Group — ISG) em Indaiatuba/SP desenvolvendo aplicações web full-stack (JavaScript, React, Node.js), APIs e integrações para o Operations Center de agricultura digital em times globais (aberta até 14/01/2027).",
+    "matched_skills": [
+      "Desenvolvimento Full-Stack Web (React / Next.js / TypeScript / JS)",
+      "APIs & Integrações de Sistemas (FastAPI / C# / .NET / REST)",
+      "Domínio Agroindustrial & Agricultura Digital (CNH + AgroBot)",
+      "Inglês C1 Fluente (Acima do Intermediário Pedido)",
+      "Metodologias Ágeis, Testes & CI/CD",
+      "Localização Próxima (Sorocaba -> Indaiatuba)"
+    ],
+    "missing_skills": [
+      "Node.js explícito no CV",
+      "Graduação concluída (verificar elegibilidade cursando 6º sem)"
+    ],
+    "strengths": [
+      "Sinergia de setor e localização dificílima de bater: você já atua na CNH (máquinas agrícolas, Sorocaba) e criou o AgroBot (IA para agricultura digital), enquanto Indaiatuba fica muito próxima de Sorocaba/Campinas.",
+      "Domina React/TypeScript/JavaScript (Camim Coach e LumeMEI), APIs e integrações (C#/.NET, FastAPI, SAP/SharePoint) e traz Inglês C1 para comunicação verbal diária com equipes globais."
+    ],
+    "gaps": [
+      "A vaga pede Node.js junto com React e cita graduação em Engenharia/TI; destaque sua fluência em TypeScript/JavaScript full-stack (Next.js) e experiência real em produção com APIs REST."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque sua atuação em software full-stack (React, Next.js, TypeScript/JavaScript, APIs REST e integrações), vivência no setor de máquinas agrícolas/manufatura (CNH + AgroBot) e Inglês C1 para times globais.",
+      "highlight_experiences": [
+        "Camim Coach (interfaces, dashboards e SaaS full-stack em React, Next.js e TypeScript com APIs REST, testes 90% e CI/CD)",
+        "CNH (APIs C#/.NET, SharePoint/Angular e integração de sistemas em multinacional agrícola)",
+        "AgroBot (solução digital para agricultura com microsserviços Docker e diagnóstico em campo)"
+      ],
+      "ats_keywords": [
+        "Full Stack",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "APIs",
+        "Integração de Sistemas",
+        "Metodologias Ágeis",
+        "Agricultura Digital",
+        "Inglês Avançado"
+      ],
+      "bullet_suggestions": [
+        "No bloco da Camim Coach, suba para o topo o desenvolvimento full-stack com React, Next.js e TypeScript integrado a APIs REST e banco PostgreSQL.",
+        "Destaque a experiência atual em multinacional de máquinas agrícolas (CNH) e o projeto AgroBot voltado ao produtor rural."
+      ]
+    }
+  },
+  {
     "id": "prysmian-intern-it-latam-bi-sharepoint-sorocaba-2026-12-16",
     "title": "Intern IT (LATAM BI, SharePoint & MS Power)",
     "company": "Prysmian",
@@ -885,6 +1120,173 @@
       "bullet_suggestions": [
         "No bloco da CNH, destaque como os dashboards Power BI/Databricks e automações apoiaram tomada de decisão e eficiência operacional.",
         "Reforce na Camim Coach o contato direto com stakeholders/clientes e documentação técnica."
+      ]
+    }
+  },
+  {
+    "id": "engie-tag-programa-estagio-2027-eureca-sp-2026-12-16",
+    "title": "[Estágio 2027 · Início Mar/2027] Programa de Estágio ENGIE & TAG 2027 (Tecnologia & Dados)",
+    "company": "ENGIE Brasil & TAG",
+    "location": "São Paulo, SP (Híbrido / Presencial)",
+    "modality": "Híbrido SP",
+    "area": "Dados",
+    "url": "https://go.eureca.me/EstagioEngie&Tag_hotsite",
+    "source": "Eureca",
+    "posted_at": "2026-12-13",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 92,
+    "summary": "Programa de Estágio 2027 da ENGIE Brasil e TAG via Eureca com trilha de Tecnologia, Dados e Inovação (30h/semana, início previsto em março/2027, processo 100% online até admissão; inscrições abertas até 22/01/2027 para formatura entre Jul/2028 e Jul/2029).",
+    "matched_skills": [
+      "Formatura Dez/2028 (Exatamente na Janela Jul/2028–Jul/2029)",
+      "Engenharia da Computação",
+      "Tecnologia, Dados & Inovação (Python / SQL / Databricks / Power BI)",
+      "Automação & IA (CNH / CreditOps AI / AgroBot)",
+      "Inglês C1 (Acima do Intermediário Pedido)"
+    ],
+    "missing_skills": [
+      "Experiência prévia no setor de energia / utilities"
+    ],
+    "strengths": [
+      "Critérios formais 100% alinhados: formatura prevista em Dez/2028 cai exatamente no meio da janela exigida (Jul/2028 a Jul/2029), com processo seletivo 100% online na plataforma Eureca.",
+      "Seu histórico de dados, automação e inovação na CNH (Databricks/SQL/Power BI + Innovation Labs) e projetos de IA posicionam você muito bem para a trilha de Tecnologia, Dados e Inovação."
+    ],
+    "gaps": [
+      "O processo conta com dinâmica de case de negócio e entrevista com líderes; prepare exemplos claros de como suas automações e dashboards geraram impacto mensurável."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque Engenharia da Computação (Previsão de formatura: Dez/2028), atuação em Dados, Automação e Inovação na CNH e projetos de IA aplicada.",
+      "highlight_experiences": [
+        "CNH (Databricks/SQL + Power BI em tempo real, automações VBA/Python/Power Automate e Innovation Labs)",
+        "Camim Coach (desenvolvimento SaaS ponta a ponta e apresentações de produto para clientes)",
+        "CreditOps AI & AgroBot (inovação aplicada com IA e dados)"
+      ],
+      "ats_keywords": [
+        "Tecnologia",
+        "Dados",
+        "Inovação",
+        "Python",
+        "SQL",
+        "Power BI",
+        "Automação",
+        "Engenharia da Computação",
+        "Dez/2028"
+      ],
+      "bullet_suggestions": [
+        "No cadastro da Eureca, deixe explícita a formatura em Dez/2028 e quantifique os ganhos de eficiência da CNH (2h para 10min e eliminação de rotinas de 3h)."
+      ]
+    }
+  },
+  {
+    "id": "quero-quero-junior-engenheiro-dados-remoto-2026-12-16",
+    "title": "[Júnior] Engenheiro(a) de Dados Júnior (100% Remoto)",
+    "company": "Lojas Quero-Quero S.A.",
+    "location": "Remoto (Brasil)",
+    "modality": "Remoto",
+    "area": "Dados",
+    "url": "https://sedeadministrativaquero-quero.pandape.infojobs.com.br/Detail/4015813",
+    "source": "LinkedIn / PandaPé",
+    "posted_at": "2026-12-09",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 92,
+    "summary": "Vaga CLT Júnior 100% remota construindo e operando plataforma de dados em Microsoft Fabric sobre Azure (Lakehouse Delta, notebooks Spark) e Data Warehouse PostgreSQL, com pipelines em PySpark/SQL, Git/CI/CD e uso de IA no desenvolvimento (aberta até 08/01/2027).",
+    "matched_skills": [
+      "Databricks / Spark & SQL (CNH)",
+      "Azure & Ecossistema Microsoft (Azure Container Apps / Power BI)",
+      "PostgreSQL & Modelagem de Banco de Dados (Camim Coach)",
+      "Python para Pipelines de Dados",
+      "Git / CI/CD (GitHub Actions)",
+      "Uso de IA no Desenvolvimento (Camim Coach -35% Deploy)",
+      "Experiência 100% Remota"
+    ],
+    "missing_skills": [
+      "Microsoft Fabric / Airflow / Data Factory explícitos no CV",
+      "Arquitetura Medallion (Bronze/Silver/Gold) explícita no CV"
+    ],
+    "strengths": [
+      "Excelente encaixe de stack: você já opera pipelines em Databricks + SQL + Power BI (CNH), modela bancos PostgreSQL com migrações (Camim Coach), faz deploy em Azure e utiliza IA no ciclo de desenvolvimento/CI/CD (-35% tempo de deploy).",
+      "Regime 100% remoto com benefícios completos (VA/VR, plano médico/odonto, Wellhub/Gympass)."
+    ],
+    "gaps": [
+      "A vaga especifica Microsoft Fabric (Lakehouse Delta) e orquestração em Data Factory/Airflow; destaque Databricks/Spark + SQL + Azure + PostgreSQL como stack diretamente equivalente."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Enfatize sua experiência em Engenharia e Análise de Dados com Python, Databricks/Spark, SQL, PostgreSQL, Azure, Power BI e pipelines CI/CD em regime 100% remoto.",
+      "highlight_experiences": [
+        "CNH (pipelines de dados em Python, Databricks e SQL integrados em tempo real ao Power BI, eliminando rotinas manuais de ~3h)",
+        "Camim Coach (modelagem PostgreSQL com Alembic/Django Migrations, CI/CD GitHub Actions com refatoração via IA e trabalho 100% remoto)",
+        "CreditOps AI (deploy em Azure Container Apps, Docker e monitoramento de métricas em Prometheus/Grafana)"
+      ],
+      "ats_keywords": [
+        "Engenharia de Dados",
+        "Python",
+        "PySpark",
+        "Databricks",
+        "SQL",
+        "PostgreSQL",
+        "Azure",
+        "CI/CD",
+        "Git",
+        "Remoto"
+      ],
+      "bullet_suggestions": [
+        "Na CNH, evidencie a estruturação e qualidade das cargas em Databricks/SQL e a redução de tempo operacional com pipelines automatizados.",
+        "Na Camim Coach, destaque o uso de IA para acelerar refatoração e CI/CD ('uso de IA no desenvolvimento' é diferencial explícito da vaga)."
+      ]
+    }
+  },
+  {
+    "id": "xp-inc-pre-inscricao-programa-estagio-sp-2026-12-16",
+    "title": "[Pré-Inscrição Ativa] Programa de Estágio XP Inc. (Tecnologia & Dados)",
+    "company": "XP Inc.",
+    "location": "São Paulo, SP (Híbrido)",
+    "modality": "Híbrido SP",
+    "area": "TI / Tech",
+    "url": "https://job-boards.greenhouse.io/candidaturasdirecionadasxpinc/jobs/8093105002",
+    "source": "Greenhouse / XP Inc.",
+    "posted_at": "2026-12-16",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 92,
+    "summary": "Canal oficial de Pré-Inscrição da XP Inc. no Greenhouse para entrar no radar prioritário de recrutamento do Programa de Estágio antes da abertura da próxima janela regular (Tecnologia, Dados, Engenharia e Mercado Financeiro).",
+    "matched_skills": [
+      "Engenharia da Computação (Dez/2028)",
+      "C# / .NET & Python (Stacks Fortes na XP Inc.)",
+      "Dados, SQL, Databricks & Power BI (CNH)",
+      "Domínio Financeiro & Crédito (CreditOps AI)",
+      "Perfil Empreendedor & Apresentação para Clientes (Camim Coach)"
+    ],
+    "missing_skills": [
+      "Experiência prévia direta em mercado financeiro / corretora"
+    ],
+    "strengths": [
+      "A XP Inc. utiliza fortemente C#/.NET, Python, React/TypeScript e dados em nuvem — exatamente o núcleo da sua stack técnica.",
+      "Fazer a pré-inscrição oficial no Greenhouse garante prioridade assim que a próxima janela do programa abrir, e o projeto CreditOps AI comprova afinidade com o setor financeiro."
+    ],
+    "gaps": [
+      "Por ser pré-inscrição para a próxima turma, mantenha o currículo atualizado no Greenhouse e acompanhe o portal lp.xpi.com.br/programa_de_estagio na abertura."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Enfatize seu perfil empreendedor e orientado a dados unindo C#/.NET, Python, React/Next.js, Databricks/SQL e modelagem financeira (CreditOps AI).",
+      "highlight_experiences": [
+        "CreditOps AI (modelagem de crédito, Tabela Price determinística, Random Forest 0–1000 e compliance)",
+        "CNH (APIs C#/.NET, Python/FastAPI, Databricks/SQL e Power BI em tempo real)",
+        "Camim Coach (protagonismo em startup SaaS com aquisição de 10 clientes e +100 usuários)"
+      ],
+      "ats_keywords": [
+        "C#",
+        ".NET",
+        "Python",
+        "SQL",
+        "Dados",
+        "Tecnologia",
+        "Mercado Financeiro",
+        "Raciocínio Lógico",
+        "Análise de Crédito"
+      ],
+      "bullet_suggestions": [
+        "Destaque a combinação C#/.NET + Python + CreditOps AI e o impacto comercial na Camim Coach (alinhado aos valores Sonho Grande e Espírito Empreendedor da XP)."
       ]
     }
   },
@@ -1059,6 +1461,62 @@
       "bullet_suggestions": [
         "Nos blocos da CNH e LumeMEI, destaque explicitamente 'C# / .NET / ASP.NET' logo no início para ativar a correspondência direta com o exemplo de stack da v(dev).",
         "Na Camim Coach, realce a atuação em todo o ciclo de vida (do discovery com clientes ao deploy automatizado em CI/CD com GitHub Actions)."
+      ]
+    }
+  },
+  {
+    "id": "uol-junior-engenheiro-software-fullstack-sp-2026-12-16",
+    "title": "[Júnior] Engenheiro de Software Jr. (Full Stack — Híbrido 1x/sem SP)",
+    "company": "UOL",
+    "location": "São Paulo, SP (Híbrido — apenas 1x/semana)",
+    "modality": "Híbrido SP",
+    "area": "Engenharia de Software",
+    "url": "https://uol.gupy.io/jobs/11989006",
+    "source": "LinkedIn / Gupy",
+    "posted_at": "2026-12-12",
+    "verified_at": "2026-12-16",
+    "is_new_today": true,
+    "match_score": 91,
+    "summary": "Vaga Júnior Full Stack no UOL Conteúdo e Serviços em modelo híbrido super flexível (apenas 1x por semana em São Paulo), atuando com arquitetura distribuída, integração entre sistemas, metodologias ágeis e uso de IA na Engenharia de Software (aberta até 22/02/2027).",
+    "matched_skills": [
+      "Desenvolvimento Full-Stack (React / Next.js / TypeScript / Python / C#)",
+      "Integração entre Sistemas & APIs REST",
+      "Ferramentas de IA na Engenharia de Software (Diferencial)",
+      "Arquitetura em Microsserviços & Docker (AgroBot / CreditOps AI)",
+      "Testes Automatizados (Pytest 90%) & CI/CD",
+      "Clean Architecture & SOLID"
+    ],
+    "missing_skills": [
+      "Java / Kotlin e GraphQL explícitos no CV (citados como diferenciais)"
+    ],
+    "strengths": [
+      "Modelo híbrido raríssimo para quem mora em Sorocaba: apenas 1 dia presencial por semana em São Paulo.",
+      "Cobre diretamente os diferenciais de integração entre sistemas, arquitetura distribuída (microsserviços Docker) e uso de ferramentas de IA na engenharia de software (fluxo CI/CD com IA na Camim Coach reduzindo deploy em 35%)."
+    ],
+    "gaps": [
+      "A vaga menciona Java/Kotlin e GraphQL como diferenciais; destaque sua forte base em linguagens tipadas orientadas a objetos (C#/.NET e TypeScript) e APIs REST."
+    ],
+    "cv_changes": {
+      "summary_tweak": "Destaque sua atuação Full-Stack (React/Next.js/TypeScript, C#/.NET, Python), integração entre sistemas, microsserviços Docker, 90% de cobertura de testes e fluxo de desenvolvimento assistido por IA.",
+      "highlight_experiences": [
+        "Camim Coach (SaaS Full-Stack React/Next.js/TypeScript + APIs REST, Clean Architecture, 90% Pytest e CI/CD com IA reduzindo deploy em 35%)",
+        "CNH (APIs C#/.NET integradas a Angular/SharePoint e sistemas corporativos)",
+        "AgroBot & CreditOps AI (arquitetura distribuída em microsserviços Docker com observabilidade)"
+      ],
+      "ats_keywords": [
+        "Full Stack",
+        "Engenharia de Software",
+        "TypeScript",
+        "React",
+        "APIs REST",
+        "Microsserviços",
+        "Integração de Sistemas",
+        "IA na Engenharia de Software",
+        "CI/CD"
+      ],
+      "bullet_suggestions": [
+        "Destaque no bloco da Camim Coach o fluxo de engenharia assistido por IA (-35% tempo de deploy) — diferencial explícito do UOL.",
+        "Realce a experiência com C#/.NET + TypeScript para demonstrar domínio em POO e tipagem estática transferível para Java/Kotlin."
       ]
     }
   }

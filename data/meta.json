@@ -1,14 +1,15 @@
 {
-  "last_updated": "2026-12-16T17:55:00-03:00",
+  "last_updated": "2026-12-16T18:05:00-03:00",
   "timezone": "America/Sao_Paulo",
   "site_url": "https://victor-ro-dev.github.io/estagio-radar/",
   "candidate_name": "Victor Rodrigues de Oliveira",
-  "total_open": 18,
-  "new_today": 7,
-  "high_match_count": 18,
+  "total_open": 26,
+  "new_today": 15,
+  "high_match_count": 26,
   "avg_match": 94,
-  "daily_summary": "Em 16/12/2026 todas as vagas anteriores foram revalidadas ao vivo e ampliamos a varredura para LinkedIn, Vagas.com, Eureca, Universia e Workday. Entraram 7 novas oportunidades verificadas de altíssima aderência (93% a 96%), elevando a média geral para 94% e cobrindo todas as 4 regiões do perfil (7 Remotas, 6 em São Paulo, 4 em Campinas e 1 em Sorocaba): destaque absoluto para Motorola Solutions — Software Engineering Intern / Ecosystem Ops (96%, 100% Remoto, C#/.NET + REST APIs + ETL, aberta hoje), AWS Tech Intern 2027 (95%, SP), Docusign Cloud Platform Engineer AI & Search (94%, Híbrido SP), TransUnion Ciência de Dados (94%, Vagas.com, Híbrido SP 2x/sem), Samsung SRBR Engenharia de Dados em P&D de IA (94%, Campinas), Prysmian Intern IT LATAM em SharePoint/MS Power (93%, Sorocaba) e FMC Data & Business Analytics LATAM (93%, Híbrido Campinas).",
+  "daily_summary": "Atualização ampliada de 16/12/2026: agora com 26 oportunidades verificadas (média de 94% de aderência), incluindo 18 vagas de estágio, 6 vagas de nível [Júnior] alinhadas à sua stack e 2 programas 2027 / Pré-Inscrição (9 Remotas, 11 em São Paulo, 5 em Campinas e 1 em Sorocaba). Destaques de [Júnior]: Shopee AI Engineer Associate (97%, Híbrido SP — LangChain/RAG/Chroma/Gemini), FullStack Forward Deployed AI Engineer (95%, 100% Remoto), QI Tech Software Engineer I (94%, Python/Fintech), John Deere Eng. Software JR (93%, Indaiatuba/Campinas), Quero-Quero Eng. de Dados Jr (92%, 100% Remoto) e UOL Full Stack Jr (91%, Híbrido 1x/sem SP). Em programas 2027 e pré-inscrição: ENGIE & TAG 2027 via Eureca (início Mar/2027) e Pré-Inscrição oficial XP Inc. no Greenhouse.",
   "general_cv_tips": [
+    "Para as 6 vagas [Júnior] adicionadas hoje (Shopee AI Engineer 97%, FullStack AI Remoto 95%, QI Tech 94%, John Deere Indaiatuba 93%, Quero-Quero Dados Remoto 92% e UOL 1x/sem 91%), posicione seus +2 anos de experiência prática (CNH + Camim Coach) junto com os projetos em produção (CreditOps AI, AgroBot, LumeMEI) enfatizando autonomia, cobertura de testes (90% Pytest) e impacto mensurável.",
     "Mantenha duas versões prontas do CV hoje: a versão em inglês (destacando C#/.NET, REST APIs, Python, Scikit-Learn/ROC-AUC, TensorFlow, RAG/AI-driven search, Docker/Azure, CI/CD e Inglês C1) destrava simultaneamente Motorola Solutions Remoto (96%), Bask Health ML/SWE (96%/95%), AWS Tech (95%), Docusign (94%), FMC LATAM (93%) e Draiver (92%).",
     "Na vaga 100% remota da Motorola Solutions (96%, aberta hoje) e na Prysmian em Sorocaba (93%), coloque no topo da experiência da CNH suas entregas em C#/.NET, SharePoint Framework, Power Automate/Agent Builder e pipelines ETL em Databricks/SQL.",
     "Para TransUnion Ciência de Dados (94%, Vagas.com, híbrido 2x/sem em SP) e Samsung SRBR P&D de IA (94%, Campinas), dê destaque absoluto ao CreditOps AI (Random Forest em Scikit-Learn para risco de crédito 0–1000 sem data leakage + ROC-AUC) e ao AgroBot (curadoria de datasets e Data Flywheel).",
@@ -81,9 +82,9 @@
     },
     {
       "date": "2026-12-16",
-      "total_open": 18,
-      "new_today": 7,
-      "high_match": 18,
+      "total_open": 26,
+      "new_today": 15,
+      "high_match": 26,
       "avg_match": 94
     }
   ]
