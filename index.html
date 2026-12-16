@@ -35,6 +35,9 @@
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/victor-ro-dev10" target="_blank" rel="noopener noreferrer">
             LinkedIn ↗
           </a>
+          <button type="button" class="btn btn-ghost" id="contact-settings-btn" title="Configurar e-mail e telefone apenas no seu navegador para os PDFs de CV">
+            ⚙️ Contatos CV
+          </button>
           <button type="button" class="btn btn-icon" id="theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
             <span id="theme-icon">☀️</span>
           </button>
@@ -188,6 +191,52 @@
       <span class="mono">TZ: America/Sao_Paulo</span>
     </div>
   </footer>
+
+  <!-- Modal: CV ATS por Vaga -->
+  <div class="modal-backdrop hidden" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="badge badge-new" id="cv-modal-badge">CV ATS</span>
+          <h2 id="cv-modal-title">Currículo Otimizado para ATS</h2>
+          <p class="modal-subtitle" id="cv-modal-subtitle"></p>
+        </div>
+        <button type="button" class="btn btn-icon" id="cv-modal-close" aria-label="Fechar modal">✕</button>
+      </div>
+
+      <div class="modal-toolbar">
+        <div class="toolbar-group">
+          <div class="lang-switch" role="group" aria-label="Idioma do currículo">
+            <button type="button" class="pill active" id="cv-lang-pt" data-lang="pt">Português</button>
+            <button type="button" class="pill" id="cv-lang-en" data-lang="en">English</button>
+          </div>
+          <button type="button" class="btn btn-ghost btn-small" id="cv-toggle-contact">⚙️ Contatos locais</button>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-ghost btn-small" id="cv-copy-text">📋 Copiar texto ATS</button>
+          <button type="button" class="btn btn-primary btn-small" id="cv-print-pdf">🖨️ Salvar / Imprimir PDF</button>
+        </div>
+      </div>
+
+      <div class="contact-drawer hidden" id="cv-contact-drawer">
+        <div class="contact-drawer-info">
+          <strong>Privacidade garantida:</strong> seu e-mail e telefone ficam salvos <em>apenas no navegador (localStorage)</em> e nunca são enviados ao GitHub. Eles aparecem automaticamente no cabeçalho do PDF.
+        </div>
+        <div class="contact-drawer-fields">
+          <input type="email" id="local-email-input" placeholder="Seu e-mail (ex: nome@gmail.com)" autocomplete="email" />
+          <input type="text" id="local-phone-input" placeholder="Seu telefone (ex: (15) 99999-9999)" autocomplete="tel" />
+          <button type="button" class="btn btn-primary btn-small" id="save-local-contact">Salvar local</button>
+          <button type="button" class="btn btn-ghost btn-small" id="clear-local-contact">Limpar</button>
+        </div>
+      </div>
+
+      <div class="cv-adaptations-bar" id="cv-adaptations-bar"></div>
+
+      <div class="modal-body">
+        <div class="cv-paper" id="cv-paper"></div>
+      </div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

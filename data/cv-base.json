@@ -1,0 +1,328 @@
+{
+  "name": "Victor Rodrigues de Oliveira",
+  "location": "Sorocaba, SP",
+  "linkedin": "linkedin.com/in/victor-ro-dev10",
+  "github": "github.com/Victor-ro-dev",
+  "pt": {
+    "labels": {
+      "summary": "Resumo",
+      "experience": "Experiência Profissional",
+      "projects": "Projetos",
+      "education": "Educação",
+      "certifications": "Certificações",
+      "skills": "Tecnologias e Competências",
+      "languages": "Idiomas"
+    },
+    "default_summary": "Estudante de Engenharia da Computação (previsão de formatura: Dez/2028) e Engenheiro de Software/IA com mais de 2 anos de experiência prática, com foco em desenvolvimento, manutenção e escala de sistemas, dados, automações e soluções web/IA.",
+    "experience": [
+      {
+        "id": "cnh",
+        "company": "CNH",
+        "role": "Estágio em Data Analyst – Híbrido/Sorocaba, SP",
+        "period": "Fev 2026 – presente",
+        "tags": ["python", "fastapi", "databricks", "sql", "vba", "excel", "sap", "power bi", "c#", ".net", "sharepoint", "angular", "power automate", "agent builder", "dados", "automação", "manufatura", "kpis", "microsoft"],
+        "bullets": [
+          {
+            "text": "Desenvolvi automações e APIs em Python/FastAPI/Databricks/SQL para análise de dados e extração de KPIs da manufatura.",
+            "tags": ["python", "fastapi", "databricks", "sql", "api", "dados", "analytics", "kpis", "manufatura", "automação", "etl"]
+          },
+          {
+            "text": "Automatizei com VBA processos de cadastro entre Excel e SAP, reduzindo o tempo de cada cadastro de 1 min 30 s para 20 s e o processamento de uma base completa de 2 h para 10 min.",
+            "tags": ["vba", "excel", "sap", "rpa", "automação", "processos", "manufatura", "eficiência"]
+          },
+          {
+            "text": "Integrei Databricks/SQL e Power BI em uma conexão de dados em tempo real, eliminando as extrações quinzenais e mensais de bases, que levavam cerca de 3 horas cada, e passando a disponibilizar dados mais atualizados para análise.",
+            "tags": ["databricks", "sql", "power bi", "bi", "dashboards", "dados", "etl", "pipelines", "analytics", "spark"]
+          },
+          {
+            "text": "Fui responsável pela manutenção e criação de novas features de APIs em C#/.NET, integradas a soluções SharePoint Framework com Angular, e retomei projetos que estavam em backlog.",
+            "tags": ["c#", ".net", "asp.net", "api", "rest", "sharepoint", "angular", "software", "backend", "integração", "web"]
+          },
+          {
+            "text": "Elaborei automações que integravam Power Automate, Agent Builder e Python para sistemas do SharePoint.",
+            "tags": ["power automate", "agent builder", "python", "sharepoint", "power platform", "low code", "automação", "rpa", "ia", "agentes", "microsoft"]
+          },
+          {
+            "text": "Participei do Innovation Labs, iniciativa interna que reúne estagiários interessados em tecnologia (C#, Python, ecossistema Microsoft) em projetos de desenvolvimento de soluções de software para os setores da empresa.",
+            "tags": ["c#", "python", "microsoft", "inovação", "poc", "software", "protótipos"]
+          }
+        ]
+      },
+      {
+        "id": "camim",
+        "company": "Camim Coach e Consultoria",
+        "role": "Estágio em Software Developer – Remoto/BR",
+        "period": "Abr 2025 – Fev 2026",
+        "tags": ["saas", "fastapi", "django", "python", "langchain", "langgraph", "ia", "react", "next.js", "typescript", "stripe", "openai", "jwt", "pytest", "postgresql", "alembic", "ci/cd", "github actions", "remoto", "full-stack"],
+        "bullets": [
+          {
+            "text": "Responsável pelo desenvolvimento e manutenção de um sistema SaaS e suas APIs (FastAPI/Django Rest Framework), aplicando boas práticas (POO, Design Patterns, SOLID, Clean Architecture).",
+            "tags": ["saas", "fastapi", "django", "python", "api", "rest", "poo", "design patterns", "solid", "clean architecture", "software", "backend"]
+          },
+          {
+            "text": "Apliquei LangChain/LangGraph em agentes de IA para análise de currículos e perfis comportamentais, atingindo mais de 80% de acurácia em validação com um conjunto de 100 currículos de bases internas.",
+            "tags": ["langchain", "langgraph", "ia", "agentes", "llm", "generativa", "rh", "people", "validação", "acurácia"]
+          },
+          {
+            "text": "Construí interfaces, landing page e dashboards em React/Next.js/TypeScript, com foco em UI/UX para o público de RH.",
+            "tags": ["react", "next.js", "typescript", "javascript", "frontend", "full-stack", "dashboards", "web", "rh"]
+          },
+          {
+            "text": "Encarregado das integrações de serviços externos, como Stripe, API da OpenAI e autenticação JWT, dentro de uma arquitetura Clean Architecture.",
+            "tags": ["integração", "api", "stripe", "openai", "jwt", "clean architecture", "fintech", "pagamentos", "llm"]
+          },
+          {
+            "text": "Implementei testes automatizados com Pytest (sync/async) sobre regras de negócio e endpoints, atingindo 90% de cobertura do código.",
+            "tags": ["pytest", "testes", "qualidade", "qa", "python", "backend", "software"]
+          },
+          {
+            "text": "Modelei o banco de dados PostgreSQL e estruturei as migrações com Alembic e Django Migrations.",
+            "tags": ["postgresql", "sql", "banco de dados", "alembic", "dados", "backend"]
+          },
+          {
+            "text": "Implementei pipelines de CI/CD com GitHub Actions para testes e validação do deploy na Digital Ocean, com mapeamento de erros e um fluxo que devolve a falha a uma IA para refatorar o código e reenviá-lo a um novo ciclo de CI/CD, reduzindo em 35% o tempo de deploy.",
+            "tags": ["ci/cd", "github actions", "git", "devops", "cloud", "digital ocean", "ia", "vibe coding", "automação", "deploy"]
+          },
+          {
+            "text": "Contribuí para a aquisição de 10 clientes e mais de 100 usuários, ajudando a organizar as reuniões de apresentação e apresentando o produto aos clientes.",
+            "tags": ["clientes", "apresentação", "demos", "produto", "consultoria", "negócio", "comunicação"]
+          }
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "id": "creditops",
+        "title": "CreditOps AI – Projeto Pessoal: Agente de Análise de Crédito",
+        "period": "Nov 2026 – presente",
+        "tags": ["ia", "ml", "machine learning", "crédito", "fintech", "financeiro", "langgraph", "gemini", "random forest", "scikit-learn", "roc-auc", "rag", "fastapi", "docker", "azure", "prometheus", "grafana", "pytest", "observabilidade", "dados"],
+        "bullets": [
+          "Desenvolvi um agente de análise de crédito com LangGraph (ciclo ReAct) e Gemini, em que o LLM conduz a conversa e pede apenas os dados que faltam, enquanto cálculos e decisões ficam em ferramentas determinísticas em Python, evitando alucinação de taxas e valores.",
+          "Treinei um modelo Random Forest (Scikit-Learn) que estima a probabilidade de inadimplência e a converte em credit score (0 a 1000) e faixa de risco, com Pipeline de pré-processamento sem vazamento de dados e validação por ROC-AUC.",
+          "Implementei RAG com TF-IDF e similaridade de cosseno sobre a política de crédito em Markdown, com recarga automática por hash SHA-256, permitindo alterar taxas e regras sem reimplantar o código, e simulação de propostas pela Tabela Price com regras de compliance (reprovação por risco crítico ou comprometimento de renda acima de 35%).",
+          "Criei um mecanismo de transbordo para atendimento humano baseado em entropia de Shannon, que identifica casos ambíguos (como renda informal) e gera um protocolo em vez de arriscar uma decisão.",
+          "Construí a API em FastAPI com memória multi-turno, containerizei com Docker e publiquei em produção na nuvem (Azure Container Apps), com monitoramento em Prometheus e Grafana (latência P95, tokens, custo em reais e taxa de transbordo) e qualidade garantida por Pytest, Ruff e Pyright."
+        ]
+      },
+      {
+        "id": "agrobot",
+        "title": "AgroBot – Projeto Acadêmico: Detecção de Pragas no Milho com IA",
+        "period": "Ago 2026 – Nov 2026",
+        "tags": ["ia", "ml", "visão computacional", "imagens", "cnn", "tensorflow", "keras", "tflite", "mobilenet", "agro", "agronegócio", "langgraph", "docker", "microsserviços", "rag", "chromadb", "busca semântica", "cache semântico", "gemini", "data flywheel", "datasets"],
+        "bullets": [
+          "Desenhei uma solução de baixo custo para diagnóstico de pragas no milho via WhatsApp (Evolution API), em que o produtor recebe o diagnóstico e a orientação a partir de uma foto, sem instalar aplicativo.",
+          "Construí uma CNN com MobileNetV2 (blocos residuais invertidos) treinada em duas etapas (warmup e fine-tuning com BatchNormalization congelado), usando Data Augmentation, correção de orientação EXIF e perda ponderada por classe, com inferência leve em TFLite.",
+          "Orquestrei o fluxo com LangGraph em dois microsserviços Docker (visão e RAG/LLM): diagnósticos com confiança abaixo de 70% pedem nova foto sem acionar o LLM, e um cache semântico reaproveita respostas recorrentes, reduzindo custo e latência.",
+          "Implementei RAG com ChromaDB sobre cartilhas da Embrapa e da CATI, com Gemini gerando respostas ancoradas nos documentos e memória por produtor para perguntas de seguimento.",
+          "Criei um ciclo de melhoria contínua (Data Flywheel): quando o produtor confirma se o diagnóstico acertou, a foto é salva e incorporada ao próximo treino, evoluindo o modelo com dados reais de campo."
+        ]
+      },
+      {
+        "id": "lumemei",
+        "title": "LumeMEI – Projeto Acadêmico: Sistema de Gestão Inteligente para MEI",
+        "period": "Fev 2026 – Jul 2026",
+        "tags": ["c#", ".net", "asp.net", "next.js", "typescript", "react", "full-stack", "saas", "langchain", "langgraph", "rag", "pgvector", "postgresql", "gemini", "mercado pago", "fintech", "web", "busca semântica"],
+        "bullets": [
+          "Desenvolvi uma solução SaaS com C#/ASP.NET e Next.js/TypeScript que centraliza gastos, receitas, investimentos, despesas e lucro do microempreendedor em um só lugar, dando visão clara da saúde financeira do negócio.",
+          "Construí um agente com LangChain e LangGraph usando RAG com vetorização no pgvector, cruzando a legislação atualizada do MEI com os dados do usuário na plataforma para orientações personalizadas.",
+          "Apliquei um fluxo com IA (Gemini) que lê planilhas e cadastra os dados em massa, permitindo migrar o histórico financeiro em poucos passos com menos erros.",
+          "Realizei a integração com o Mercado Pago, permitindo contratação e pagamento diretamente dentro da plataforma."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Facens, Engenharia da Computação – 6º Semestre",
+        "period": "Fev 2024 – Dez 2028",
+        "details": "Matérias relevantes: Algoritmos, Análise de Dados, Estrutura de Dados, Banco de Dados, POO, Sistemas Operacionais, Redes, Desenvolvimento Web."
+      }
+    ],
+    "certifications": [
+      "AI Engineer for Developers Associate Certificate – DataCamp"
+    ],
+    "skills": [
+      {
+        "label": "Linguagens e frameworks",
+        "items": ["C#", ".NET/ASP.NET", "Python", "FastAPI", "Django", "JavaScript/TypeScript", "React/Next.js", "Angular"]
+      },
+      {
+        "label": "IA & Machine Learning",
+        "items": ["LangChain", "LangGraph", "APIs de LLM (Gemini, OpenAI)", "RAG", "Scikit-Learn", "Random Forest", "Redes Neurais", "CNN", "TensorFlow/Keras", "TFLite", "MobileNet", "YOLO", "ChromaDB", "pgvector"]
+      },
+      {
+        "label": "Dados, Automação e Infraestrutura",
+        "items": ["SQL", "PostgreSQL", "Databricks", "Power BI", "Power Automate", "VBA", "SharePoint", "Docker", "Git/GitHub", "CI/CD (GitHub Actions)", "Pytest", "Prometheus", "Grafana", "Cloud Computing (Azure, Digital Ocean)"]
+      },
+      {
+        "label": "Soft skills",
+        "items": ["Comunicação", "Aprendizagem Contínua", "Inovação", "Proatividade", "Escuta Ativa"]
+      }
+    ],
+    "languages": [
+      "Inglês C1: Compreensão de textos técnicos, conversação avançada e produção de textos claros e estruturados.",
+      "Espanhol B1: Compreensão de textos básicos, conversação sobre temas do cotidiano e produção de textos simples.",
+      "Português: Nativo."
+    ]
+  },
+  "en": {
+    "labels": {
+      "summary": "Summary",
+      "experience": "Professional Experience",
+      "projects": "Projects",
+      "education": "Education",
+      "certifications": "Certifications",
+      "skills": "Technologies & Skills",
+      "languages": "Languages"
+    },
+    "default_summary": "Computer Engineering student (Expected Graduation: Dec 2028) and Software/AI Engineer with 2+ years of hands-on production experience building scalable web applications, REST APIs, data/automation pipelines, and applied AI/ML systems.",
+    "experience": [
+      {
+        "id": "cnh",
+        "company": "CNH",
+        "role": "Data Analyst Intern – Hybrid / Sorocaba, SP (Brazil)",
+        "period": "Feb 2026 – Present",
+        "tags": ["python", "fastapi", "databricks", "sql", "vba", "excel", "sap", "power bi", "c#", ".net", "sharepoint", "angular", "power automate", "agent builder", "data", "automation", "manufacturing", "kpis", "microsoft"],
+        "bullets": [
+          {
+            "text": "Developed automations and APIs in Python, FastAPI, Databricks, and SQL for data analysis and manufacturing KPI extraction.",
+            "tags": ["python", "fastapi", "databricks", "sql", "api", "data", "analytics", "kpis", "manufacturing", "automation", "etl"]
+          },
+          {
+            "text": "Automated Excel-to-SAP registration workflows using VBA, reducing individual record time from 1m30s to 20s and full batch processing from 2 hours to 10 minutes.",
+            "tags": ["vba", "excel", "sap", "rpa", "automation", "ops", "workflow", "efficiency"]
+          },
+          {
+            "text": "Integrated Databricks/SQL with Power BI via real-time data connections, eliminating ~3-hour biweekly/monthly manual extractions and delivering up-to-date analytics.",
+            "tags": ["databricks", "sql", "power bi", "bi", "dashboards", "data", "etl", "pipelines", "analytics", "spark"]
+          },
+          {
+            "text": "Maintained and built new features for C#/.NET APIs integrated with SharePoint Framework and Angular solutions, unblocking backlog projects.",
+            "tags": ["c#", ".net", "asp.net", "api", "rest", "sharepoint", "angular", "software", "backend", "integrations", "web"]
+          },
+          {
+            "text": "Built workflow automations integrating Power Automate, Agent Builder, and Python for corporate SharePoint systems.",
+            "tags": ["power automate", "agent builder", "python", "sharepoint", "power platform", "low code", "automation", "rpa", "ai", "agents", "microsoft"]
+          },
+          {
+            "text": "Participated in Innovation Labs, an internal technology initiative (C#, Python, Microsoft ecosystem) delivering software prototypes and PoCs for business units.",
+            "tags": ["c#", "python", "microsoft", "innovation", "poc", "software", "prototypes"]
+          }
+        ]
+      },
+      {
+        "id": "camim",
+        "company": "Camim Coach e Consultoria",
+        "role": "Software Developer Intern – 100% Remote (Brazil)",
+        "period": "Apr 2025 – Feb 2026",
+        "tags": ["saas", "fastapi", "django", "python", "langchain", "langgraph", "ai", "react", "next.js", "typescript", "stripe", "openai", "jwt", "pytest", "postgresql", "alembic", "ci/cd", "github actions", "remote", "full-stack"],
+        "bullets": [
+          {
+            "text": "Developed and maintained a production SaaS platform and REST APIs (FastAPI, Django Rest Framework) applying OOP, Design Patterns, SOLID, and Clean Architecture.",
+            "tags": ["saas", "fastapi", "django", "python", "api", "rest", "oop", "design patterns", "solid", "clean architecture", "software", "backend"]
+          },
+          {
+            "text": "Built LangChain/LangGraph AI agents for resume and behavioral profile analysis, achieving >80% accuracy validated on an internal benchmark of 100 resumes.",
+            "tags": ["langchain", "langgraph", "ai", "agents", "llm", "generative", "hr", "validation", "accuracy"]
+          },
+          {
+            "text": "Built responsive interfaces, landing pages, and dashboards in React, Next.js, and TypeScript focused on UI/UX for HR teams.",
+            "tags": ["react", "next.js", "typescript", "javascript", "frontend", "full-stack", "dashboards", "web", "hr"]
+          },
+          {
+            "text": "Engineered third-party integrations including Stripe, OpenAI API, and JWT authentication within a Clean Architecture backend.",
+            "tags": ["integrations", "api", "stripe", "openai", "jwt", "clean architecture", "fintech", "payments", "llm"]
+          },
+          {
+            "text": "Implemented automated test suites with Pytest (sync/async) covering business logic and API endpoints, achieving 90% code coverage.",
+            "tags": ["pytest", "testing", "automated testing", "qa", "python", "backend", "software"]
+          },
+          {
+            "text": "Modeled PostgreSQL relational schemas and managed database migrations using Alembic and Django Migrations.",
+            "tags": ["postgresql", "sql", "database", "alembic", "data", "backend"]
+          },
+          {
+            "text": "Built GitHub Actions CI/CD pipelines for automated testing and Digital Ocean deployments, including an AI-assisted error-refactoring loop that reduced deploy times by 35%.",
+            "tags": ["ci/cd", "github actions", "git", "devops", "cloud", "digital ocean", "ai", "ai-assisted", "automation", "deploy"]
+          },
+          {
+            "text": "Contributed to acquiring 10 clients and 100+ users by organizing and leading live technical product demos for prospective customers.",
+            "tags": ["clients", "demos", "product", "consulting", "business", "communication"]
+          }
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "id": "creditops",
+        "title": "CreditOps AI – Personal Project: AI Credit Analysis Agent",
+        "period": "Nov 2026 – Present",
+        "tags": ["ai", "ml", "machine learning", "credit", "fintech", "financial", "langgraph", "gemini", "random forest", "scikit-learn", "roc-auc", "rag", "fastapi", "docker", "azure", "prometheus", "grafana", "pytest", "observability", "data"],
+        "bullets": [
+          "Built a ReAct credit-analysis agent using LangGraph and Gemini where the LLM handles dialogue while deterministic Python tools execute financial calculations and decisions, preventing rate hallucinations.",
+          "Trained a Scikit-Learn Random Forest model estimating default probability and mapping it to a 0–1000 credit score and risk tier, using a leak-free preprocessing Pipeline validated via ROC-AUC.",
+          "Implemented RAG (TF-IDF + cosine similarity) over Markdown credit policies with SHA-256 hot-reload, plus Price Table loan simulation and compliance guardrails.",
+          "Designed a Shannon-entropy human handoff mechanism that flags ambiguous cases (e.g., informal income) and creates an escalation ticket instead of making unsafe decisions.",
+          "Deployed a multi-turn FastAPI service containerized with Docker on Azure Container Apps, monitored via Prometheus & Grafana (P95 latency, tokens, cost, handoff rate) with quality enforced by Pytest, Ruff, and Pyright."
+        ]
+      },
+      {
+        "id": "agrobot",
+        "title": "AgroBot – Academic Project: Corn Pest Detection with AI",
+        "period": "Aug 2026 – Nov 2026",
+        "tags": ["ai", "ml", "computer vision", "images", "cnn", "tensorflow", "keras", "tflite", "mobilenet", "agro", "agribusiness", "langgraph", "docker", "microservices", "rag", "chromadb", "semantic search", "semantic cache", "gemini", "data flywheel", "datasets"],
+        "bullets": [
+          "Designed a low-cost corn pest diagnostic assistant delivered over WhatsApp (Evolution API), allowing farmers to receive diagnosis and field guidance from a single photo with no dedicated app.",
+          "Trained a MobileNetV2 CNN (TensorFlow/Keras) in two stages (warmup + fine-tuning with frozen BatchNorm) using Data Augmentation, EXIF orientation correction, and class-weighted loss, deployed for lightweight TFLite inference.",
+          "Orchestrated a 2-microservice Docker architecture (vision + RAG/LLM) with LangGraph: predictions below 70% confidence request a new photo without calling the LLM, while a semantic cache reuses frequent answers to cut latency and cost.",
+          "Implemented AI-driven semantic search and RAG with ChromaDB over Embrapa/CATI agricultural manuals grounded with Gemini and per-farmer conversation memory.",
+          "Built a field Data Flywheel capturing farmer feedback over WhatsApp to continuously expand and retrain the vision dataset."
+        ]
+      },
+      {
+        "id": "lumemei",
+        "title": "LumeMEI – Academic Project: Intelligent Management SaaS for Micro-Entrepreneurs",
+        "period": "Feb 2026 – Jul 2026",
+        "tags": ["c#", ".net", "asp.net", "next.js", "typescript", "react", "full-stack", "saas", "langchain", "langgraph", "rag", "pgvector", "postgresql", "gemini", "mercado pago", "fintech", "web", "semantic search"],
+        "bullets": [
+          "Built a full-stack SaaS with C#/ASP.NET and Next.js/TypeScript centralizing revenue, expenses, investments, and profit tracking for micro-entrepreneurs.",
+          "Engineered a LangChain/LangGraph agent with vector RAG on PostgreSQL pgvector, cross-referencing updated tax legislation with user financial records for personalized guidance.",
+          "Implemented a Gemini-powered bulk spreadsheet ingestion pipeline enabling rapid historical data migration with minimal manual input.",
+          "Integrated Mercado Pago payment processing for seamless in-app subscription checkout."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Facens, B.Sc. in Computer Engineering – 6th Semester",
+        "period": "Feb 2024 – Dec 2028",
+        "details": "Relevant Coursework: Algorithms, Data Analysis, Data Structures, Databases, Object-Oriented Programming, Operating Systems, Computer Networks, Web Development."
+      }
+    ],
+    "certifications": [
+      "AI Engineer for Developers Associate Certificate – DataCamp"
+    ],
+    "skills": [
+      {
+        "label": "Languages & Frameworks",
+        "items": ["C#", ".NET/ASP.NET", "Python", "FastAPI", "Django", "JavaScript/TypeScript", "React/Next.js", "Angular"]
+      },
+      {
+        "label": "AI & Machine Learning",
+        "items": ["LangChain", "LangGraph", "LLM APIs (Gemini, OpenAI)", "RAG", "Scikit-Learn", "Random Forest", "Neural Networks", "CNN", "TensorFlow/Keras", "TFLite", "MobileNet", "YOLO", "ChromaDB", "pgvector"]
+      },
+      {
+        "label": "Data, Automation & Infrastructure",
+        "items": ["SQL", "PostgreSQL", "Databricks", "Power BI", "Power Automate", "VBA", "SharePoint", "Docker", "Git/GitHub", "CI/CD (GitHub Actions)", "Pytest", "Prometheus", "Grafana", "Cloud Computing (Azure, Digital Ocean)"]
+      },
+      {
+        "label": "Soft Skills",
+        "items": ["Communication", "Continuous Learning", "Innovation", "Proactivity", "Active Listening"]
+      }
+    ],
+    "languages": [
+      "English (C1 – Advanced/Fluent): Technical reading, fluent conversation, and clear structured writing.",
+      "Spanish (B1 – Intermediate): Reading comprehension, everyday conversation, and structured writing.",
+      "Portuguese: Native."
+    ]
+  }
+}

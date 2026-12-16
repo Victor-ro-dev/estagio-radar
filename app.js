@@ -1,6 +1,9 @@
 const state = {
   meta: null,
   jobs: [],
+  cvBase: null,
+  activeCvJob: null,
+  activeCvLang: "pt",
   search: "",
   modality: "Todas",
   area: "Todas",
@@ -8,9 +11,12 @@ const state = {
   sort: "score",
 };
 
+const CONTACT_STORAGE_KEY = "estagio-radar-private-contact";
+
 const els = {
   themeToggle: document.getElementById("theme-toggle"),
   themeIcon: document.getElementById("theme-icon"),
+  contactSettingsBtn: document.getElementById("contact-settings-btn"),
   lastUpdatedBadge: document.getElementById("last-updated-badge"),
   kpiTotal: document.getElementById("kpi-total"),
   kpiNew: document.getElementById("kpi-new"),
@@ -35,6 +41,23 @@ const els = {
   historyTbody: document.getElementById("history-tbody"),
   historyEmpty: document.getElementById("history-empty"),
   toast: document.getElementById("toast"),
+  cvModal: document.getElementById("cv-modal"),
+  cvModalBadge: document.getElementById("cv-modal-badge"),
+  cvModalTitle: document.getElementById("cv-modal-title"),
+  cvModalSubtitle: document.getElementById("cv-modal-subtitle"),
+  cvModalClose: document.getElementById("cv-modal-close"),
+  cvLangPt: document.getElementById("cv-lang-pt"),
+  cvLangEn: document.getElementById("cv-lang-en"),
+  cvToggleContact: document.getElementById("cv-toggle-contact"),
+  cvContactDrawer: document.getElementById("cv-contact-drawer"),
+  localEmailInput: document.getElementById("local-email-input"),
+  localPhoneInput: document.getElementById("local-phone-input"),
+  saveLocalContact: document.getElementById("save-local-contact"),
+  clearLocalContact: document.getElementById("clear-local-contact"),
+  cvAdaptationsBar: document.getElementById("cv-adaptations-bar"),
+  cvCopyText: document.getElementById("cv-copy-text"),
+  cvPrintPdf: document.getElementById("cv-print-pdf"),
+  cvPaper: document.getElementById("cv-paper"),
 };
 
 function initTheme() {
@@ -274,9 +297,14 @@ function renderJobs() {
             <span>${score}%</span>
             <small>Aderência</small>
           </div>
-          <a class="btn btn-primary" href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer">
-            Candidatar-se ↗
-          </a>
+          <div class="job-action-buttons">
+            <a class="btn btn-primary" href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer">
+              Candidatar-se ↗
+            </a>
+            <button type="button" class="btn btn-cv open-cv-btn">
+              📄 CV ATS desta vaga
+            </button>
+          </div>
         </div>
       </div>
 
@@ -348,12 +376,499 @@ function renderJobs() {
       copyBtn.addEventListener("click", () => copyText(copyPayload));
     }
 
+    const openCvBtn = card.querySelector(".open-cv-btn");
+    if (openCvBtn) {
+      openCvBtn.addEventListener("click", () => openCvModal(job));
+    }
+
     els.jobsContainer.appendChild(card);
   });
 }
 
+/* ===========================
+   ATS CV Tailoring & Modal
+   =========================== */
+
+function getLocalContact() {
+  try {
+    const raw = localStorage.getItem(CONTACT_STORAGE_KEY);
+    if (!raw) return { email: "", phone: "" };
+    const parsed = JSON.parse(raw);
+    return {
+      email: String(parsed.email || "").trim(),
+      phone: String(parsed.phone || "").trim(),
+    };
+  } catch {
+    return { email: "", phone: "" };
+  }
+}
+
+function detectPreferredLang(job) {
+  if (!job) return "pt";
+  const text = `${job.title || ""} ${job.cv_changes?.summary_tweak || ""}`.toLowerCase();
+  if (
+    text.includes("versão em inglês") ||
+    text.includes("currículo em inglês") ||
+    text.includes("cv em inglês") ||
+    /\b(intern|engineer|associate|remote work|forward deployed)\b/i.test(job.title || "")
+  ) {
+    return "en";
+  }
+  return "pt";
+}
+
+function normalizeToken(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
+function extractJobSignalText(job) {
+  return normalizeToken(
+    [
+      job.title,
+      job.company,
+      job.area,
+      job.modality,
+      job.summary,
+      ...(job.matched_skills || []),
+      ...(job.cv_changes?.ats_keywords || []),
+      ...(job.cv_changes?.highlight_experiences || []),
+    ].join(" ")
+  );
+}
+
+function scoreTagsAgainstSignal(tags, signal) {
+  if (!Array.isArray(tags)) return 0;
+  let score = 0;
+  tags.forEach((tag) => {
+    const norm = normalizeToken(tag);
+    if (norm && signal.includes(norm)) score += 2;
+  });
+  return score;
+}
+
+function buildTailoredSummary(job, lang, cvLang) {
+  if (!job) return cvLang.default_summary;
+  const kws = (job.cv_changes?.ats_keywords || []).slice(0, 6);
+  const kwText = kws.join(", ");
+  const isJunior = /\[júnior\]|junior|associate|engineer i/i.test(job.title || "");
+  const cleanTitle = String(job.title || "")
+    .replace(/\[[^\]]+\]\s*/g, "")
+    .replace(/\s*\(100% Remoto\)/gi, "")
+    .trim();
+
+  if (lang === "en") {
+    const level = isJunior
+      ? "Software & AI Engineer (2+ years of hands-on production experience; B.Sc. Computer Engineering, Dec 2028)"
+      : "Computer Engineering student (Expected Graduation: Dec 2028) and Software/AI Engineer with 2+ years of hands-on production experience";
+    return `${level}, aligned with ${cleanTitle} at ${job.company}. Proven track record delivering production systems, automations, and data/AI pipelines across ${kwText || "Python, C#/.NET, TypeScript, SQL, Databricks, Docker, and LLM Agents"}, with fluent English (C1) and 100% remote collaboration experience.`;
+  }
+
+  const levelPt = isJunior
+    ? "Engenheiro de Software/IA com mais de 2 anos de experiência prática em produção (Engenharia da Computação – Facens, Dez/2028)"
+    : "Estudante de Engenharia da Computação (6º semestre – previsão de formatura: Dez/2028) e Engenheiro de Software/IA com mais de 2 anos de experiência prática";
+  return `${levelPt}, com foco direcionado à vaga de ${cleanTitle} (${job.company}). Experiência comprovada em entregas de produção envolvendo ${kwText || "Python, C#/.NET, React/Next.js, SQL, Databricks, Power BI, Docker e Agentes de IA"}, com Inglês C1, Espanhol B1 e histórico de resultados mensuráveis em times híbridos e remotos.`;
+}
+
+function buildTailoredCv(job, lang) {
+  const base = state.cvBase;
+  if (!base) return null;
+  const cvLang = base[lang] || base.pt;
+  const signal = job ? extractJobSignalText(job) : "";
+
+  const experience = cvLang.experience.map((exp) => {
+    const bullets = [...exp.bullets]
+      .map((b, idx) => ({
+        text: b.text,
+        score: job ? scoreTagsAgainstSignal(b.tags, signal) : 0,
+        idx,
+      }))
+      .sort((a, b) => b.score - a.score || a.idx - b.idx)
+      .map((b) => b.text);
+    return {
+      ...exp,
+      expScore: job ? scoreTagsAgainstSignal(exp.tags, signal) : 0,
+      bullets,
+    };
+  });
+
+  const projects = [...cvLang.projects]
+    .map((proj, idx) => ({
+      ...proj,
+      score: job ? scoreTagsAgainstSignal(proj.tags, signal) : 0,
+      idx,
+    }))
+    .sort((a, b) => b.score - a.score || a.idx - b.idx);
+
+  const jobKeywords = (job?.cv_changes?.ats_keywords || []).map((k) => normalizeToken(k));
+  const skills = cvLang.skills.map((group) => {
+    const sortedItems = [...group.items]
+      .map((item, idx) => {
+        const norm = normalizeToken(item);
+        const matched = jobKeywords.some((kw) => kw && (norm.includes(kw) || kw.includes(norm)));
+        return { item, matched, idx };
+      })
+      .sort((a, b) => Number(b.matched) - Number(a.matched) || a.idx - b.idx)
+      .map((x) => x.item);
+    return { label: group.label, items: sortedItems };
+  });
+
+  const topProjectName = projects[0]?.title.split("–")[0].trim() || "CreditOps AI";
+  const matchedKeywords = (job?.cv_changes?.ats_keywords || []).slice(0, 7);
+
+  return {
+    name: base.name,
+    location: base.location,
+    linkedin: base.linkedin,
+    github: base.github,
+    labels: cvLang.labels,
+    summary: buildTailoredSummary(job, lang, cvLang),
+    experience,
+    projects,
+    education: cvLang.education,
+    certifications: cvLang.certifications,
+    skills,
+    languages: cvLang.languages,
+    meta: {
+      topProjectName,
+      matchedKeywords,
+    },
+  };
+}
+
+function renderCvHtml(cv, contact, forPrint = false) {
+  const contactParts = [cv.location];
+  if (contact.email) contactParts.push(contact.email);
+  if (contact.phone) contactParts.push(contact.phone);
+
+  const missingContactHint =
+    !forPrint && (!contact.email || !contact.phone)
+      ? ` <span class="cv-contact-hint">· (clique em "Contatos locais" acima para incluir e-mail/telefone no PDF)</span>`
+      : "";
+
+  return `
+    <h1>${escapeHtml(cv.name)}</h1>
+    <p class="cv-contact-line">${escapeHtml(contactParts.join(" | "))}${missingContactHint}</p>
+    <p class="cv-contact-line">${escapeHtml(cv.linkedin)} | ${escapeHtml(cv.github)}</p>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.summary)}</div>
+      <p class="cv-summary-text">${escapeHtml(cv.summary)}</p>
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.experience)}</div>
+      ${cv.experience
+        .map(
+          (exp) => `
+        <div class="cv-entry">
+          <div class="cv-entry-header">
+            <div class="cv-entry-title"><strong>${escapeHtml(exp.company)}</strong>, ${escapeHtml(exp.role)}</div>
+            <div class="cv-entry-period">${escapeHtml(exp.period)}</div>
+          </div>
+          <ul>
+            ${exp.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
+          </ul>
+        </div>
+      `
+        )
+        .join("")}
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.projects)}</div>
+      ${cv.projects
+        .map(
+          (proj) => `
+        <div class="cv-entry">
+          <div class="cv-entry-header">
+            <div class="cv-entry-title"><strong>${escapeHtml(proj.title)}</strong></div>
+            <div class="cv-entry-period">${escapeHtml(proj.period)}</div>
+          </div>
+          <ul>
+            ${proj.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}
+          </ul>
+        </div>
+      `
+        )
+        .join("")}
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.education)}</div>
+      ${cv.education
+        .map(
+          (ed) => `
+        <div class="cv-entry">
+          <div class="cv-entry-header">
+            <div class="cv-entry-title"><strong>${escapeHtml(ed.institution)}</strong></div>
+            <div class="cv-entry-period">${escapeHtml(ed.period)}</div>
+          </div>
+          <ul><li>${escapeHtml(ed.details)}</li></ul>
+        </div>
+      `
+        )
+        .join("")}
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.certifications)}</div>
+      <ul>
+        ${cv.certifications.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
+      </ul>
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.skills)}</div>
+      <ul>
+        ${cv.skills
+          .map(
+            (s) =>
+              `<li><strong>${escapeHtml(s.label)}:</strong> ${escapeHtml(s.items.join(", "))}</li>`
+          )
+          .join("")}
+      </ul>
+    </div>
+
+    <div class="cv-section">
+      <div class="cv-section-title">${escapeHtml(cv.labels.languages)}</div>
+      <ul>
+        ${cv.languages.map((l) => `<li>${escapeHtml(l)}</li>`).join("")}
+      </ul>
+    </div>
+  `;
+}
+
+function buildCvPlainText(cv, contact) {
+  const lines = [];
+  const contactParts = [cv.location, contact.email, contact.phone].filter(Boolean);
+  lines.push(cv.name.toUpperCase());
+  lines.push(contactParts.join(" | "));
+  lines.push(`${cv.linkedin} | ${cv.github}`);
+  lines.push("");
+  lines.push(cv.labels.summary.toUpperCase());
+  lines.push(cv.summary);
+  lines.push("");
+  lines.push(cv.labels.experience.toUpperCase());
+  cv.experience.forEach((exp) => {
+    lines.push(`${exp.company} — ${exp.role} (${exp.period})`);
+    exp.bullets.forEach((b) => lines.push(`• ${b}`));
+    lines.push("");
+  });
+  lines.push(cv.labels.projects.toUpperCase());
+  cv.projects.forEach((proj) => {
+    lines.push(`${proj.title} (${proj.period})`);
+    proj.bullets.forEach((b) => lines.push(`• ${b}`));
+    lines.push("");
+  });
+  lines.push(cv.labels.education.toUpperCase());
+  cv.education.forEach((ed) => {
+    lines.push(`${ed.institution} (${ed.period})`);
+    lines.push(`• ${ed.details}`);
+  });
+  lines.push("");
+  lines.push(cv.labels.certifications.toUpperCase());
+  cv.certifications.forEach((c) => lines.push(`• ${c}`));
+  lines.push("");
+  lines.push(cv.labels.skills.toUpperCase());
+  cv.skills.forEach((s) => lines.push(`• ${s.label}: ${s.items.join(", ")}`));
+  lines.push("");
+  lines.push(cv.labels.languages.toUpperCase());
+  cv.languages.forEach((l) => lines.push(`• ${l}`));
+  return lines.join("\n");
+}
+
+function renderActiveCv() {
+  if (!state.cvBase) return;
+  const job = state.activeCvJob;
+  const lang = state.activeCvLang;
+  const cv = buildTailoredCv(job, lang);
+  const contact = getLocalContact();
+
+  els.cvLangPt.classList.toggle("active", lang === "pt");
+  els.cvLangEn.classList.toggle("active", lang === "en");
+
+  if (job) {
+    els.cvModalBadge.textContent = `CV ATS · ${Math.round(job.match_score || 0)}% Match`;
+    els.cvModalTitle.textContent = `${job.company} — ${job.title}`;
+    els.cvModalSubtitle.textContent = `${job.modality} · ${job.area} · Versão ${lang === "en" ? "English (ATS)" : "Português (ATS)"}`;
+    els.cvAdaptationsBar.innerHTML = `
+      <strong>Adaptações ATS aplicadas:</strong>
+      <span>Resumo direcionado à vaga · Projeto principal no topo: <u>${escapeHtml(cv.meta.topProjectName)}</u> · Bullets e skills reordenados para: ${escapeHtml(cv.meta.matchedKeywords.join(", "))}</span>
+    `;
+  } else {
+    els.cvModalBadge.textContent = "CV BASE";
+    els.cvModalTitle.textContent = "Currículo Base & Contatos Locais";
+    els.cvModalSubtitle.textContent = "Configure seus dados locais (salvos apenas no navegador)";
+    els.cvAdaptationsBar.innerHTML = `<strong>Modo base:</strong> <span>Abra a partir de qualquer card de vaga para ver a variação ATS personalizada.</span>`;
+  }
+
+  els.cvPaper.innerHTML = renderCvHtml(cv, contact, false);
+}
+
+function openCvModal(job, openContactDrawer = false) {
+  if (!state.cvBase) {
+    showToast("Carregando base do currículo...");
+    return;
+  }
+  state.activeCvJob = job || null;
+  state.activeCvLang = detectPreferredLang(job);
+  const contact = getLocalContact();
+  els.localEmailInput.value = contact.email;
+  els.localPhoneInput.value = contact.phone;
+  els.cvContactDrawer.classList.toggle("hidden", !openContactDrawer);
+  renderActiveCv();
+  els.cvModal.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+}
+
+function closeCvModal() {
+  els.cvModal.classList.add("hidden");
+  document.body.style.overflow = "";
+}
+
+function printActiveCvPdf() {
+  if (!state.cvBase) return;
+  const job = state.activeCvJob;
+  const cv = buildTailoredCv(job, state.activeCvLang);
+  const contact = getLocalContact();
+  const slugCompany = String(job?.company || "Base")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-zA-Z0-9]+/g, "_")
+    .replace(/^_|_$/g, "");
+  const docTitle = `CV_Victor_Rodrigues_${slugCompany}_${state.activeCvLang.toUpperCase()}`;
+
+  const printWin = window.open("", "_blank", "width=900,height=1050");
+  if (!printWin) {
+    showToast("Permita pop-ups para gerar o PDF.");
+    return;
+  }
+
+  printWin.document.write(`<!DOCTYPE html>
+<html lang="${state.activeCvLang === "en" ? "en" : "pt-BR"}">
+<head>
+  <meta charset="UTF-8" />
+  <title>${escapeHtml(docTitle)}</title>
+  <style>
+    @page { size: A4; margin: 11mm 13mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 10.5pt;
+      line-height: 1.32;
+    }
+    h1 {
+      margin: 0 0 3px 0;
+      text-align: center;
+      font-size: 18pt;
+      font-weight: 700;
+      color: #000000;
+    }
+    .cv-contact-line {
+      text-align: center;
+      font-size: 9.8pt;
+      margin: 0 0 2px 0;
+    }
+    .cv-section { margin-top: 9px; }
+    .cv-section-title {
+      text-align: center;
+      font-size: 11pt;
+      font-weight: 700;
+      color: #000000;
+      border-bottom: 0.8pt solid #000000;
+      padding-bottom: 1.5px;
+      margin: 0 0 5px 0;
+      page-break-after: avoid;
+    }
+    .cv-summary-text { margin: 0; text-align: justify; }
+    .cv-entry { margin-bottom: 6px; }
+    .cv-entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 2px;
+      page-break-after: avoid;
+    }
+    .cv-entry-title { font-size: 10.5pt; }
+    .cv-entry-period { font-size: 9.8pt; white-space: nowrap; }
+    ul { margin: 2px 0 4px 0; padding-left: 16px; }
+    li { margin-bottom: 2px; text-align: justify; }
+  </style>
+</head>
+<body>
+  ${renderCvHtml(cv, contact, true)}
+  <script>
+    window.addEventListener("load", function () {
+      setTimeout(function () { window.print(); }, 250);
+    });
+  </script>
+</body>
+</html>`);
+  printWin.document.close();
+}
+
 function bindEvents() {
   els.themeToggle.addEventListener("click", toggleTheme);
+
+  els.contactSettingsBtn.addEventListener("click", () => openCvModal(null, true));
+  els.cvModalClose.addEventListener("click", closeCvModal);
+  els.cvModal.addEventListener("click", (e) => {
+    if (e.target === els.cvModal) closeCvModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !els.cvModal.classList.contains("hidden")) {
+      closeCvModal();
+    }
+  });
+
+  els.cvLangPt.addEventListener("click", () => {
+    state.activeCvLang = "pt";
+    renderActiveCv();
+  });
+
+  els.cvLangEn.addEventListener("click", () => {
+    state.activeCvLang = "en";
+    renderActiveCv();
+  });
+
+  els.cvToggleContact.addEventListener("click", () => {
+    els.cvContactDrawer.classList.toggle("hidden");
+  });
+
+  els.saveLocalContact.addEventListener("click", () => {
+    const payload = {
+      email: els.localEmailInput.value.trim(),
+      phone: els.localPhoneInput.value.trim(),
+    };
+    localStorage.setItem(CONTACT_STORAGE_KEY, JSON.stringify(payload));
+    els.cvContactDrawer.classList.add("hidden");
+    renderActiveCv();
+    showToast("Contatos salvos apenas neste navegador!");
+  });
+
+  els.clearLocalContact.addEventListener("click", () => {
+    localStorage.removeItem(CONTACT_STORAGE_KEY);
+    els.localEmailInput.value = "";
+    els.localPhoneInput.value = "";
+    renderActiveCv();
+    showToast("Contatos locais removidos.");
+  });
+
+  els.cvCopyText.addEventListener("click", () => {
+    if (!state.cvBase) return;
+    const cv = buildTailoredCv(state.activeCvJob, state.activeCvLang);
+    copyText(buildCvPlainText(cv, getLocalContact()));
+  });
+
+  els.cvPrintPdf.addEventListener("click", printActiveCvPdf);
 
   els.tipsToggle.addEventListener("click", () => {
     const expanded = els.tipsToggle.getAttribute("aria-expanded") === "true";
@@ -416,14 +931,18 @@ function bindEvents() {
 async function loadData() {
   const bust = Date.now();
   try {
-    const [metaRes, jobsRes] = await Promise.all([
+    const [metaRes, jobsRes, cvRes] = await Promise.all([
       fetch(`./data/meta.json?v=${bust}`),
       fetch(`./data/jobs.json?v=${bust}`),
+      fetch(`./data/cv-base.json?v=${bust}`),
     ]);
     if (!metaRes.ok || !jobsRes.ok) throw new Error("Falha ao carregar dados JSON");
     state.meta = await metaRes.json();
     const jobsData = await jobsRes.json();
     state.jobs = Array.isArray(jobsData) ? jobsData : [];
+    if (cvRes.ok) {
+      state.cvBase = await cvRes.json();
+    }
   } catch (err) {
     console.error(err);
     state.meta = {

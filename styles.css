@@ -847,3 +847,244 @@ details.detail-box[open] summary::after {
     justify-content: space-between;
   }
 }
+
+/* CV ATS Button on Job Cards */
+.job-action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.btn-cv {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+  border-color: color-mix(in srgb, var(--emerald) 35%, transparent);
+}
+
+.btn-cv:hover {
+  background: color-mix(in srgb, var(--emerald) 22%, transparent);
+  border-color: var(--emerald);
+}
+
+/* CV ATS Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.78);
+  backdrop-filter: blur(6px);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-shell {
+  width: min(960px, 100%);
+  max-height: 92vh;
+  background: var(--bg-elev);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  box-shadow: 0 24px 64px rgba(2, 6, 23, 0.6);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.modal-title-wrap h2 {
+  margin: 0.3rem 0 0.15rem;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.modal-subtitle {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.modal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+
+.toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.contact-drawer {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--primary-bg) 55%, var(--bg-card));
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.contact-drawer-info {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.contact-drawer-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.contact-drawer-fields input {
+  flex: 1 1 200px;
+  background: var(--bg-elev);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  font-family: inherit;
+  font-size: 0.84rem;
+}
+
+.cv-adaptations-bar {
+  padding: 0.65rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cv-adaptations-bar strong {
+  color: var(--emerald);
+}
+
+.modal-body {
+  padding: 1.25rem;
+  overflow-y: auto;
+  background: #1e293b;
+  flex: 1;
+}
+
+/* Classic ATS A4 Sheet (matches candidate PDF) */
+.cv-paper {
+  background: #ffffff;
+  color: #111111;
+  width: min(800px, 100%);
+  margin: 0 auto;
+  padding: 36px 44px;
+  border-radius: 4px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 13.5px;
+  line-height: 1.38;
+}
+
+.cv-paper h1 {
+  margin: 0 0 4px 0;
+  text-align: center;
+  font-size: 23px;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: 0.2px;
+}
+
+.cv-paper .cv-contact-line {
+  text-align: center;
+  font-size: 12.5px;
+  color: #111111;
+  margin: 0 0 2px 0;
+}
+
+.cv-paper .cv-contact-hint {
+  color: #b45309;
+  font-style: italic;
+}
+
+.cv-paper .cv-section {
+  margin-top: 12px;
+}
+
+.cv-paper .cv-section-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 2px;
+  margin: 0 0 7px 0;
+}
+
+.cv-paper .cv-summary-text {
+  margin: 0;
+  text-align: justify;
+}
+
+.cv-paper .cv-entry {
+  margin-bottom: 8px;
+}
+
+.cv-paper .cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.cv-paper .cv-entry-title {
+  font-size: 13.5px;
+  color: #000000;
+}
+
+.cv-paper .cv-entry-period {
+  font-size: 12.5px;
+  color: #111111;
+  white-space: nowrap;
+}
+
+.cv-paper ul {
+  margin: 2px 0 6px 0;
+  padding-left: 18px;
+}
+
+.cv-paper li {
+  margin-bottom: 2.5px;
+  text-align: justify;
+}
+
+@media (max-width: 640px) {
+  .cv-paper {
+    padding: 20px 18px;
+    font-size: 12.5px;
+  }
+
+  .cv-paper .cv-entry-header {
+    flex-direction: column;
+    gap: 1px;
+  }
+}
