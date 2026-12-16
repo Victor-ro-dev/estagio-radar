@@ -1,0 +1,982 @@
+[
+  {
+    "name": "Google",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.google.com/about/careers/applications/"
+  },
+  {
+    "name": "Amazon Web Services (AWS)",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo",
+    "url": "https://www.amazon.jobs/"
+  },
+  {
+    "name": "Microsoft",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.microsoft.com/"
+  },
+  {
+    "name": "Meta",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo",
+    "url": "https://www.metacareers.com/"
+  },
+  {
+    "name": "Apple",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo",
+    "url": "https://jobs.apple.com/"
+  },
+  {
+    "name": "Oracle",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.oracle.com/"
+  },
+  {
+    "name": "SAP",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://jobs.sap.com/"
+  },
+  {
+    "name": "Salesforce",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.salesforce.com/"
+  },
+  {
+    "name": "IBM",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Hortolândia / Campinas",
+    "url": "https://www.ibm.com/careers"
+  },
+  {
+    "name": "Cisco",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://jobs.cisco.com/"
+  },
+  {
+    "name": "Dell Technologies",
+    "category": "Big Techs & Cloud",
+    "regions": "Hortolândia / Campinas / Remoto",
+    "url": "https://jobs.dell.com/"
+  },
+  {
+    "name": "HP",
+    "category": "Big Techs & Cloud",
+    "regions": "Sorocaba / Barueri / Remoto",
+    "url": "https://jobs.hp.com/"
+  },
+  {
+    "name": "Intel",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://jobs.intel.com/"
+  },
+  {
+    "name": "NVIDIA",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Remoto",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  },
+  {
+    "name": "Qualcomm",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo / Campinas",
+    "url": "https://careers.qualcomm.com/"
+  },
+  {
+    "name": "Samsung Brasil (SRBR)",
+    "category": "Big Techs & Cloud",
+    "regions": "Campinas (P&D SRBR) / SP",
+    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers"
+  },
+  {
+    "name": "Motorola Solutions",
+    "category": "Big Techs & Cloud",
+    "regions": "Remoto (Brasil) / Campinas",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers"
+  },
+  {
+    "name": "Lenovo",
+    "category": "Big Techs & Cloud",
+    "regions": "Indaiatuba / Campinas / SP",
+    "url": "https://jobs.lenovo.com/"
+  },
+  {
+    "name": "Huawei",
+    "category": "Big Techs & Cloud",
+    "regions": "Sorocaba / São Paulo",
+    "url": "https://www.vagas.com.br/vagas-de-huawei-em-sorocaba"
+  },
+  {
+    "name": "Docusign",
+    "category": "Big Techs & Cloud",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://careers.docusign.com/"
+  },
+  {
+    "name": "GFT",
+    "category": "Consultorias & P&D",
+    "regions": "Sorocaba / Alphaville SP / Remoto",
+    "url": "https://jobs.gft.com/go/brazil/4412501/"
+  },
+  {
+    "name": "CI&T",
+    "category": "Consultorias & P&D",
+    "regions": "Campinas / Remoto",
+    "url": "https://ciandt.com/br/pt-br/carreiras"
+  },
+  {
+    "name": "Instituto de Pesquisas Eldorado",
+    "category": "Consultorias & P&D",
+    "regions": "Campinas",
+    "url": "https://institutoeldorado.gupy.io/"
+  },
+  {
+    "name": "SiDi",
+    "category": "Consultorias & P&D",
+    "regions": "Campinas / Remoto",
+    "url": "https://sidi.gupy.io/"
+  },
+  {
+    "name": "CPQD",
+    "category": "Consultorias & P&D",
+    "regions": "Campinas",
+    "url": "https://www.cpqd.com.br/carreiras/"
+  },
+  {
+    "name": "FIT - Instituto de Tecnologia",
+    "category": "Consultorias & P&D",
+    "regions": "Sorocaba",
+    "url": "https://www.fit-tecnologia.org.br/"
+  },
+  {
+    "name": "Accenture",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.accenture.com/br-pt/careers"
+  },
+  {
+    "name": "Capgemini",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Campinas / Remoto",
+    "url": "https://www.capgemini.com/br-pt/carreira/",
+    "note": "Verificada hoje (16/12): Fullstack Jr apenas em Recife/BSB e ServiceNow Jr em Barueri; Capgemini START em monitoramento."
+  },
+  {
+    "name": "Avanade",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.avanade.com/pt-br/career"
+  },
+  {
+    "name": "Thoughtworks",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.thoughtworks.com/pt-br/careers"
+  },
+  {
+    "name": "Globant",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://career.globant.com/"
+  },
+  {
+    "name": "NTT DATA",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.nttdata.com/"
+  },
+  {
+    "name": "Stefanini Group",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Jaguariúna / Remoto",
+    "url": "https://stefanini.com/pt-br/carreiras"
+  },
+  {
+    "name": "Compass UOL",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto / São Paulo",
+    "url": "https://compass.uol/pt/carreiras/"
+  },
+  {
+    "name": "TOTVS",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://totvs.gupy.io/"
+  },
+  {
+    "name": "Zup Innovation",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto / São Paulo",
+    "url": "https://www.zup.com.br/carreiras"
+  },
+  {
+    "name": "Cognizant",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.cognizant.com/"
+  },
+  {
+    "name": "TCS",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Barueri / Remoto",
+    "url": "https://www.tcs.com/careers"
+  },
+  {
+    "name": "Wipro",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.wipro.com/"
+  },
+  {
+    "name": "Infosys",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.infosys.com/careers/"
+  },
+  {
+    "name": "EPAM",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto (Brasil)",
+    "url": "https://www.epam.com/careers"
+  },
+  {
+    "name": "Deloitte",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Campinas",
+    "url": "https://www2.deloitte.com/br/pt/careers/carreiras.html"
+  },
+  {
+    "name": "KPMG",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo (Lighthouse Tech)",
+    "url": "https://kpmg.inhire.app/"
+  },
+  {
+    "name": "PwC",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Campinas",
+    "url": "https://www.pwc.com.br/pt/carreiras.html"
+  },
+  {
+    "name": "EY",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Campinas",
+    "url": "https://careers.ey.com/"
+  },
+  {
+    "name": "McKinsey (QuantumBlack)",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo",
+    "url": "https://www.mckinsey.com/careers"
+  },
+  {
+    "name": "BCG (BCG X)",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://careers.bcg.com/"
+  },
+  {
+    "name": "v(dev) — Grupo Visagio",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto (Brasil)",
+    "url": "https://vdev.gupy.io/"
+  },
+  {
+    "name": "MJV Technology & Innovation",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo / Remoto",
+    "url": "https://mjv.inhire.app/"
+  },
+  {
+    "name": "Radix",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto / São Paulo",
+    "url": "https://radix.inhire.app/"
+  },
+  {
+    "name": "Brasoftware",
+    "category": "Consultorias & P&D",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://brasoftware.inhire.app/"
+  },
+  {
+    "name": "FullStack",
+    "category": "Consultorias & P&D",
+    "regions": "Remoto (Brasil / LATAM)",
+    "url": "https://talent.fullstack.com/"
+  },
+  {
+    "name": "Itaú Unibanco",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://vemproitau.gupy.io/"
+  },
+  {
+    "name": "Bradesco",
+    "category": "Bancos & Fintechs",
+    "regions": "Osasco / São Paulo",
+    "url": "https://banco.bradesco/trabalheconosco/"
+  },
+  {
+    "name": "Santander",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Campinas",
+    "url": "https://www.santander.com.br/institucional-santander/trabalhe-conosco"
+  },
+  {
+    "name": "BTG Pactual",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://carreiras.btgpactual.com/"
+  },
+  {
+    "name": "XP Inc.",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://lp.xpi.com.br/programa_de_estagio"
+  },
+  {
+    "name": "Banco Safra",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo",
+    "url": "https://www.safra.com.br/sobre/carreiras.htm"
+  },
+  {
+    "name": "Banco BV",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://bancobv.gupy.io/"
+  },
+  {
+    "name": "Banco ABC Brasil",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo",
+    "url": "https://www.abcbrasil.com.br/carreiras/"
+  },
+  {
+    "name": "B3",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://b3.gupy.io/"
+  },
+  {
+    "name": "Sicredi",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / SP",
+    "url": "https://sicredi.gupy.io/"
+  },
+  {
+    "name": "Nubank",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://building.nubank.com.br/careers/"
+  },
+  {
+    "name": "Mercado Livre / Mercado Pago",
+    "category": "Bancos & Fintechs",
+    "regions": "Osasco / SP / Remoto",
+    "url": "https://careers-meli.mercadolibre.com/"
+  },
+  {
+    "name": "Inter",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / São Paulo",
+    "url": "https://carreiras.inter.co/"
+  },
+  {
+    "name": "C6 Bank",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo",
+    "url": "https://c6bank.gupy.io/"
+  },
+  {
+    "name": "PicPay",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://picpay.com/carreiras"
+  },
+  {
+    "name": "PagBank",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://pagbank.gupy.io/"
+  },
+  {
+    "name": "Stone",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://jornada.stone.com.br/"
+  },
+  {
+    "name": "Cielo",
+    "category": "Bancos & Fintechs",
+    "regions": "Barueri / São Paulo (Híbrido)",
+    "url": "https://cielo.inhire.app/tecnologia/vagas",
+    "note": "Verificada hoje (16/12): vagas de tech/IA em Pleno/Sênior/Especialista; vaga Júnior atual é exclusiva PcD."
+  },
+  {
+    "name": "Asaas",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto (Brasil)",
+    "url": "https://asaas.gupy.io/"
+  },
+  {
+    "name": "Neon",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://neon.gupy.io/"
+  },
+  {
+    "name": "Creditas",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo / Remoto",
+    "url": "https://www.creditas.com/carreiras"
+  },
+  {
+    "name": "CloudWalk",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / São Paulo",
+    "url": "https://www.cloudwalk.io/careers"
+  },
+  {
+    "name": "Dock",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / São Paulo",
+    "url": "https://dock.inhire.app/"
+  },
+  {
+    "name": "EBANX",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / São Paulo",
+    "url": "https://careers.ebanx.com/"
+  },
+  {
+    "name": "QI Tech",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo",
+    "url": "https://qitech.inhire.app/"
+  },
+  {
+    "name": "Brex",
+    "category": "Bancos & Fintechs",
+    "regions": "Remoto / São Paulo",
+    "url": "https://www.brex.com/careers"
+  },
+  {
+    "name": "Porto (Porto Seguro)",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://portoseguro.gupy.io/"
+  },
+  {
+    "name": "TransUnion",
+    "category": "Bancos & Fintechs",
+    "regions": "São Paulo (Híbrido 2x/sem)",
+    "url": "https://www.vagas.com.br/vagas-de-transunion"
+  },
+  {
+    "name": "Bask Health",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://jobs.workable.com/company/tzJ2Win5SoWhhZerQWrMjH/jobs-at-bask-health"
+  },
+  {
+    "name": "Shopee",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://careers.shopee.com.br/"
+  },
+  {
+    "name": "UOL",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo (Híbrido 1x/sem)",
+    "url": "https://uol.gupy.io/"
+  },
+  {
+    "name": "Gabriel",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo",
+    "url": "https://gabriel.inhire.app/"
+  },
+  {
+    "name": "Draiver",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil / Internacional)",
+    "url": "https://www.draiver.com/careers"
+  },
+  {
+    "name": "Lojas Quero-Quero S.A.",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://sedeadministrativaquero-quero.pandape.infojobs.com.br/"
+  },
+  {
+    "name": "ENGIE Brasil & TAG",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Brasil",
+    "url": "https://go.eureca.me/EstagioEngie&Tag_hotsite"
+  },
+  {
+    "name": "iFood",
+    "category": "Tech & Corporações",
+    "regions": "Osasco / Campinas / Remoto",
+    "url": "https://carreiras.ifood.com.br/"
+  },
+  {
+    "name": "Uber",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo",
+    "url": "https://www.uber.com/br/pt-br/careers/"
+  },
+  {
+    "name": "99 (DiDi)",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo",
+    "url": "https://99app.com/carreiras/"
+  },
+  {
+    "name": "QuintoAndar",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo / Campinas",
+    "url": "https://carreiras.quintoandar.com.br/"
+  },
+  {
+    "name": "Wellhub (Gympass)",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Remoto",
+    "url": "https://wellhub.com/pt-br/careers/"
+  },
+  {
+    "name": "Globo",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Remoto",
+    "url": "https://vempraglobo.gupy.io/"
+  },
+  {
+    "name": "Magalu",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Remoto",
+    "url": "https://carreiras.magazineluiza.com.br/"
+  },
+  {
+    "name": "VTEX",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://careers.vtex.com/"
+  },
+  {
+    "name": "RD Station",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://www.rdstation.com/carreiras/"
+  },
+  {
+    "name": "Hotmart",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://hotmart.com/pt-br/carreiras"
+  },
+  {
+    "name": "Pipefy",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://www.pipefy.com/careers/"
+  },
+  {
+    "name": "Conta Azul",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://contaazul.gupy.io/"
+  },
+  {
+    "name": "Olist",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://olist.gupy.io/"
+  },
+  {
+    "name": "Reclame AQUI",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://reclameaqui.gupy.io/"
+  },
+  {
+    "name": "Alura",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://alura.inhire.app/"
+  },
+  {
+    "name": "BigDataCorp",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://bigdatacorp.com.br/"
+  },
+  {
+    "name": "MOST Specialist Technologies",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://most.com.br/"
+  },
+  {
+    "name": "Escavador",
+    "category": "Tech & Corporações",
+    "regions": "Remoto (Brasil)",
+    "url": "https://www.escavador.com/"
+  },
+  {
+    "name": "Pin People",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo",
+    "url": "https://pinpeople.com.br/"
+  },
+  {
+    "name": "iSystems",
+    "category": "Tech & Corporações",
+    "regions": "São Carlos / Remoto",
+    "url": "https://isystems.gupy.io/"
+  },
+  {
+    "name": "Ambev Tech",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / São Paulo / Campinas",
+    "url": "https://ambevtech.gupy.io/"
+  },
+  {
+    "name": "Grupo Boticário",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://www.grupoboticario.com.br/programa-de-estagio-e-trainee/"
+  },
+  {
+    "name": "Natura &Co",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Cajamar",
+    "url": "https://natura.gupy.io/"
+  },
+  {
+    "name": "Vivo (Telefônica Brasil)",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://vivo.gupy.io/"
+  },
+  {
+    "name": "Claro",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Campinas",
+    "url": "https://claro.gupy.io/"
+  },
+  {
+    "name": "TIM",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo",
+    "url": "https://tim.gupy.io/"
+  },
+  {
+    "name": "Raízen",
+    "category": "Tech & Corporações",
+    "regions": "Piracicaba / Campinas / SP",
+    "url": "https://raizen.gupy.io/"
+  },
+  {
+    "name": "Dasa",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Remoto",
+    "url": "https://dasa.gupy.io/"
+  },
+  {
+    "name": "Fleury",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo (Híbrido)",
+    "url": "https://grupofleury.gupy.io/"
+  },
+  {
+    "name": "Suzano",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Interior SP",
+    "url": "https://suzano.gupy.io/"
+  },
+  {
+    "name": "Gerdau",
+    "category": "Tech & Corporações",
+    "regions": "São Paulo / Sorocaba",
+    "url": "https://gerdau.gupy.io/"
+  },
+  {
+    "name": "Vale",
+    "category": "Tech & Corporações",
+    "regions": "Remoto / SP",
+    "url": "https://vale.com/pt/carreiras"
+  },
+  {
+    "name": "Votorantim",
+    "category": "Tech & Corporações",
+    "regions": "Sorocaba / São Paulo",
+    "url": "https://votorantim.gupy.io/"
+  },
+  {
+    "name": "Prysmian",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://prysmiangroup.wd3.myworkdayjobs.com/Careers"
+  },
+  {
+    "name": "John Deere",
+    "category": "Indústria & Polo SP",
+    "regions": "Indaiatuba / Campinas",
+    "url": "https://careers.deere.com/"
+  },
+  {
+    "name": "FMC Corporation",
+    "category": "Indústria & Polo SP",
+    "regions": "Campinas (Híbrido)",
+    "url": "https://fmc.wd12.myworkdayjobs.com/FMC"
+  },
+  {
+    "name": "Saint-Gobain",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Vinhedo",
+    "url": "https://joinus.saint-gobain.com/"
+  },
+  {
+    "name": "Corteva Agriscience",
+    "category": "Indústria & Polo SP",
+    "regions": "Campinas / Alphaville SP",
+    "url": "https://www.ciadeestagios.com.br/vagas/corteva/"
+  },
+  {
+    "name": "Bosch",
+    "category": "Indústria & Polo SP",
+    "regions": "Campinas",
+    "url": "https://www.bosch.com.br/carreiras/"
+  },
+  {
+    "name": "3M",
+    "category": "Indústria & Polo SP",
+    "regions": "Sumaré / Campinas",
+    "url": "https://www.3m.com.br/3M/pt_BR/carreiras/"
+  },
+  {
+    "name": "Elsys",
+    "category": "Indústria & Polo SP",
+    "regions": "Valinhos / Campinas",
+    "url": "https://elsys.gupy.io/"
+  },
+  {
+    "name": "Toyota",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba / Indaiatuba",
+    "url": "https://toyota.gupy.io/"
+  },
+  {
+    "name": "Schaeffler",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://jobs.schaeffler.com/"
+  },
+  {
+    "name": "ZF",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://jobs.zf.com/"
+  },
+  {
+    "name": "Flex",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://flextronics.wd1.myworkdayjobs.com/Careers"
+  },
+  {
+    "name": "Metso",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://www.metso.com/careers/"
+  },
+  {
+    "name": "Clarios",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba",
+    "url": "https://www.clarios.com/careers"
+  },
+  {
+    "name": "Embraer",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba / São José dos Campos",
+    "url": "https://embraer.gupy.io/"
+  },
+  {
+    "name": "Ford",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Tatuí",
+    "url": "https://corporate.ford.com/careers.html"
+  },
+  {
+    "name": "General Motors",
+    "category": "Indústria & Polo SP",
+    "regions": "São Caetano / Indaiatuba",
+    "url": "https://search-careers.gm.com/"
+  },
+  {
+    "name": "Volkswagen",
+    "category": "Indústria & Polo SP",
+    "regions": "São Bernardo / São Paulo",
+    "url": "https://www.vw.com.br/pt/institucional/trabalhe-conosco.html"
+  },
+  {
+    "name": "Mercedes-Benz",
+    "category": "Indústria & Polo SP",
+    "regions": "São Bernardo / Campinas",
+    "url": "https://www.mercedes-benz.com.br/carreiras"
+  },
+  {
+    "name": "Stellantis",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Remoto",
+    "url": "https://careers.stellantis.com/"
+  },
+  {
+    "name": "Siemens",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Jundiaí",
+    "url": "https://jobs.siemens.com/"
+  },
+  {
+    "name": "ABB",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba / Guarulhos / SP",
+    "url": "https://careers.abb/"
+  },
+  {
+    "name": "Schneider Electric",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Cajamar",
+    "url": "https://careers.se.com/"
+  },
+  {
+    "name": "Rockwell Automation",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Jundiaí",
+    "url": "https://www.rockwellautomation.com/en-us/company/careers.html"
+  },
+  {
+    "name": "Honeywell",
+    "category": "Indústria & Polo SP",
+    "regions": "Barueri / São Paulo",
+    "url": "https://careers.honeywell.com/"
+  },
+  {
+    "name": "Emerson",
+    "category": "Indústria & Polo SP",
+    "regions": "Sorocaba / Barueri",
+    "url": "https://www.emerson.com/en-us/careers"
+  },
+  {
+    "name": "WEG",
+    "category": "Indústria & Polo SP",
+    "regions": "São Paulo / Interior SP",
+    "url": "https://www.weg.net/institutional/BR/pt/careers"
+  },
+  {
+    "name": "LinkedIn (Vagas & Postagens)",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil (Remoto / SP / Campinas / Sorocaba)",
+    "url": "https://www.linkedin.com/jobs/"
+  },
+  {
+    "name": "Gupy",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://portal.gupy.io/"
+  },
+  {
+    "name": "InHire",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://inhire.com.br/"
+  },
+  {
+    "name": "Vagas.com",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://www.vagas.com.br/"
+  },
+  {
+    "name": "Eureca",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://app.eureca.me/"
+  },
+  {
+    "name": "Universia",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://www.universia.net/br/emprego"
+  },
+  {
+    "name": "Greenhouse / Lever / Ashby / Workday",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil & Internacional Remoto",
+    "url": "https://boards.greenhouse.io/"
+  },
+  {
+    "name": "Workable / Selenios",
+    "category": "Portais & Plataformas",
+    "regions": "Remoto (Brasil / Internacional)",
+    "url": "https://jobs.workable.com/"
+  },
+  {
+    "name": "Sólides Vagas",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://vagas.solides.com.br/"
+  },
+  {
+    "name": "Joinrs",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://www.joinrs.com/"
+  },
+  {
+    "name": "Remotar",
+    "category": "Portais & Plataformas",
+    "regions": "100% Remoto",
+    "url": "https://remotar.com.br/"
+  },
+  {
+    "name": "EstágioTech",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil (Tech)",
+    "url": "https://estagiotech.com.br/"
+  },
+  {
+    "name": "Networkme",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://www.networkme.com.br/"
+  },
+  {
+    "name": "Nube",
+    "category": "Portais & Plataformas",
+    "regions": "Brasil",
+    "url": "https://www.nube.com.br/"
+  },
+  {
+    "name": "Dev na Gringa",
+    "category": "Portais & Plataformas",
+    "regions": "Internacional Remoto",
+    "url": "https://devnagringa.substack.com/"
+  },
+  {
+    "name": "Primeira Vaga / Cia de Estágios / 99jobs",
+    "category": "Portais & Plataformas",
+    "regions": "Programas de Estágio 2027",
+    "url": "https://primeiravaga.app/programas/estagio"
+  }
+]

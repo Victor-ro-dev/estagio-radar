@@ -1088,3 +1088,158 @@ details.detail-box[open] summary::after {
     gap: 1px;
   }
 }
+
+/* Route Tabs (#vagas / #empresas) */
+.route-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+.route-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.58rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-soft);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+
+.route-tab:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.route-tab.active {
+  background: var(--primary-bg);
+  border-color: color-mix(in srgb, var(--primary) 50%, transparent);
+  color: var(--primary);
+}
+
+.tab-count {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.75rem;
+  padding: 0.12rem 0.48rem;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  color: var(--text-soft);
+}
+
+.route-tab.active .tab-count {
+  background: color-mix(in srgb, var(--primary) 24%, transparent);
+  color: var(--primary);
+}
+
+.route-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.kpi-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Companies Directory Grid */
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 0.9rem;
+}
+
+.company-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7rem;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.company-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.company-card.has-open {
+  border-color: color-mix(in srgb, var(--emerald) 45%, transparent);
+}
+
+.company-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.company-name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.company-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+.company-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  background: var(--bg-soft);
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  line-height: 1.4;
+}
+
+.company-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--border);
+}
+
+.status-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.status-open {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+}
+
+.status-monitored {
+  background: var(--bg-soft);
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .kpi-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}

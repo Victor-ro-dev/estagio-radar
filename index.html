@@ -47,6 +47,17 @@
   </header>
 
   <main class="container main-content">
+    <!-- Navegação por Abas / Subrotas -->
+    <nav class="route-tabs" aria-label="Seções do Radar">
+      <a href="#vagas" class="route-tab active" id="tab-vagas" data-route="vagas">
+        📡 Vagas do Radar <span class="tab-count" id="tab-vagas-count">0</span>
+      </a>
+      <a href="#empresas" class="route-tab" id="tab-empresas" data-route="empresas">
+        🏢 Empresas Mapeadas <span class="tab-count" id="tab-empresas-count">0</span>
+      </a>
+    </nav>
+
+    <div id="view-vagas" class="route-view">
     <!-- KPIs -->
     <section class="kpi-grid" aria-label="Indicadores do dia">
       <article class="kpi-card">
@@ -183,6 +194,61 @@
       </div>
       <p class="history-empty" id="history-empty">Nenhuma execução registrada no histórico até o momento.</p>
     </section>
+    </div>
+
+    <!-- Subrota: Empresas Mapeadas (#empresas) -->
+    <div id="view-empresas" class="route-view hidden">
+      <section class="kpi-grid kpi-grid-3" aria-label="Resumo do mapeamento">
+        <article class="kpi-card">
+          <span class="kpi-label">Empresas Mapeadas</span>
+          <strong class="kpi-value" id="comp-kpi-total">0</strong>
+          <span class="kpi-hint">Empresas-alvo em rotação diária</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Com Vaga Aberta Hoje</span>
+          <strong class="kpi-value accent-emerald" id="comp-kpi-active">0</strong>
+          <span class="kpi-hint">Ativas no radar neste momento</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Portais &amp; Plataformas</span>
+          <strong class="kpi-value accent-blue" id="comp-kpi-portals">0</strong>
+          <span class="kpi-hint">LinkedIn, Gupy, InHire, Vagas.com, Eureca...</span>
+        </article>
+      </section>
+
+      <section class="panel filters-panel" aria-label="Filtros de empresas mapeadas">
+        <div class="filters-top">
+          <div class="search-box">
+            <label for="company-search-input" class="sr-only">Buscar empresa ou cidade</label>
+            <input
+              type="search"
+              id="company-search-input"
+              placeholder="Buscar empresa, portal ou cidade (ex: Cielo, Capgemini, Sorocaba, Campinas)..."
+              autocomplete="off"
+            />
+          </div>
+          <span class="results-count" id="companies-count">0 mapeadas</span>
+        </div>
+
+        <div class="filter-groups">
+          <div class="filter-group">
+            <span class="filter-label">Categoria / Status:</span>
+            <div class="pill-row" id="company-category-pills" role="group" aria-label="Filtrar empresas por categoria">
+              <button type="button" class="pill active" data-cat="Todas">Todas</button>
+              <button type="button" class="pill" data-cat="Com vaga aberta">🟢 Com vaga aberta hoje</button>
+              <button type="button" class="pill" data-cat="Big Techs & Cloud">Big Techs &amp; Cloud</button>
+              <button type="button" class="pill" data-cat="Consultorias & P&D">Consultorias &amp; P&amp;D</button>
+              <button type="button" class="pill" data-cat="Bancos & Fintechs">Bancos &amp; Fintechs</button>
+              <button type="button" class="pill" data-cat="Tech & Corporações">Tech &amp; Corporações</button>
+              <button type="button" class="pill" data-cat="Indústria & Polo SP">Indústria &amp; Polo SP</button>
+              <button type="button" class="pill" data-cat="Portais & Plataformas">Portais &amp; Plataformas</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="companies-container" class="companies-grid"></div>
+    </div>
   </main>
 
   <footer class="site-footer">

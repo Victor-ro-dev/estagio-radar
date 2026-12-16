@@ -2,6 +2,10 @@ const state = {
   meta: null,
   jobs: [],
   cvBase: null,
+  companies: [],
+  route: "vagas",
+  companySearch: "",
+  companyCategory: "Todas",
   activeCvJob: null,
   activeCvLang: "pt",
   search: "",
@@ -58,6 +62,19 @@ const els = {
   cvCopyText: document.getElementById("cv-copy-text"),
   cvPrintPdf: document.getElementById("cv-print-pdf"),
   cvPaper: document.getElementById("cv-paper"),
+  tabVagas: document.getElementById("tab-vagas"),
+  tabEmpresas: document.getElementById("tab-empresas"),
+  tabVagasCount: document.getElementById("tab-vagas-count"),
+  tabEmpresasCount: document.getElementById("tab-empresas-count"),
+  viewVagas: document.getElementById("view-vagas"),
+  viewEmpresas: document.getElementById("view-empresas"),
+  compKpiTotal: document.getElementById("comp-kpi-total"),
+  compKpiActive: document.getElementById("comp-kpi-active"),
+  compKpiPortals: document.getElementById("comp-kpi-portals"),
+  companySearchInput: document.getElementById("company-search-input"),
+  companyCategoryPills: document.getElementById("company-category-pills"),
+  companiesCount: document.getElementById("companies-count"),
+  companiesContainer: document.getElementById("companies-container"),
 };
 
 function initTheme() {
@@ -815,8 +832,164 @@ function printActiveCvPdf() {
   printWin.document.close();
 }
 
+function setRoute(route, updateHash = true) {
+  const valid = route === "empresas" ? "empresas" : "vagas";
+  state.route = valid;
+  els.viewVagas.classList.toggle("hidden", valid !== "vagas");
+  els.viewEmpresas.classList.toggle("hidden", valid !== "empresas");
+  els.tabVagas.classList.toggle("active", valid === "vagas");
+  els.tabEmpresas.classList.toggle("active", valid === "empresas");
+  if (updateHash) {
+    const targetHash = valid === "empresas" ? "#empresas" : "#vagas";
+    if (window.location.hash !== targetHash) {
+      history.replaceState(null, "", targetHash);
+    }
+  }
+}
+
+function syncRouteFromHash() {
+  const hash = (window.location.hash || "").toLowerCase();
+  setRoute(hash === "#empresas" ? "empresas" : "vagas", false);
+}
+
+function countOpenJobsForCompany(companyName) {
+  const target = normalizeToken(companyName);
+  const shortTarget = target.split("—")[0].split("(")[0].trim();
+  return state.jobs.filter((j) => {
+    const jc = normalizeToken(j.company);
+    return (
+      jc === target ||
+      jc.includes(shortTarget) ||
+      shortTarget.includes(jc)
+    );
+  }).length;
+}
+
+function renderCompanies() {
+  const all = state.companies || [];
+  const enriched = all.map((c) => ({
+    ...c,
+    openCount: c.category === "Portais & Plataformas" ? 0 : countOpenJobsForCompany(c.name),
+  }));
+
+  const portalsCount = enriched.filter((c) => c.category === "Portais & Plataformas").length;
+  const companiesOnly = enriched.length - portalsCount;
+  const activeCompaniesCount = enriched.filter((c) => c.openCount > 0).length;
+
+  els.tabVagasCount.textContent = String(state.jobs.length);
+  els.tabEmpresasCount.textContent = String(enriched.length);
+  els.compKpiTotal.textContent = String(companiesOnly);
+  els.compKpiActive.textContent = String(activeCompaniesCount);
+  els.compKpiPortals.textContent = String(portalsCount);
+
+  const q = normalizeToken(state.companySearch.trim());
+  const filtered = enriched
+    .filter((c) => {
+      if (state.companyCategory === "Com vaga aberta" && c.openCount === 0) return false;
+      if (
+        state.companyCategory !== "Todas" &&
+        state.companyCategory !== "Com vaga aberta" &&
+        c.category !== state.companyCategory
+      ) {
+        return false;
+      }
+      if (!q) return true;
+      return normalizeToken(`${c.name} ${c.category} ${c.regions} ${c.note || ""}`).includes(q);
+    })
+    .sort((a, b) => b.openCount - a.openCount || a.name.localeCompare(b.name, "pt-BR"));
+
+  els.companiesCount.textContent = `${filtered.length} ${filtered.length === 1 ? "item exibido" : "itens exibidos"}`;
+  els.companiesContainer.innerHTML = "";
+
+  filtered.forEach((c) => {
+    const card = document.createElement("article");
+    card.className = `company-card${c.openCount > 0 ? " has-open" : ""}`;
+
+    const statusBadge =
+      c.openCount > 0
+        ? `<span class="status-pill status-open">${c.openCount} ${c.openCount === 1 ? "vaga aberta" : "vagas abertas"}</span>`
+        : c.category === "Portais & Plataformas"
+        ? `<span class="status-pill status-monitored">Portal ativo</span>`
+        : `<span class="status-pill status-monitored">Monitorada</span>`;
+
+    card.innerHTML = `
+      <div>
+        <div class="company-card-top">
+          <h3 class="company-name">${escapeHtml(c.name)}</h3>
+          ${statusBadge}
+        </div>
+        <div class="company-meta">
+          <span class="badge badge-area">${escapeHtml(c.category)}</span>
+          <span>📍 ${escapeHtml(c.regions)}</span>
+        </div>
+        ${c.note ? `<p class="company-note">${escapeHtml(c.note)}</p>` : ""}
+      </div>
+      <div class="company-card-actions">
+        ${
+          c.openCount > 0
+            ? `<button type="button" class="btn btn-cv btn-small view-company-jobs-btn">Ver no radar →</button>`
+            : `<span class="kpi-hint">Em rotação diária</span>`
+        }
+        <a class="btn btn-ghost btn-small" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer">
+          Carreiras ↗
+        </a>
+      </div>
+    `;
+
+    const viewBtn = card.querySelector(".view-company-jobs-btn");
+    if (viewBtn) {
+      viewBtn.addEventListener("click", () => {
+        const searchTerm = c.name.split("—")[0].split("(")[0].trim();
+        state.search = searchTerm;
+        state.modality = "Todas";
+        state.area = "Todas";
+        state.onlyNew = false;
+        els.searchInput.value = searchTerm;
+        els.onlyNewToggle.checked = false;
+        els.modalityPills.querySelectorAll(".pill").forEach((p) => {
+          p.classList.toggle("active", p.dataset.modality === "Todas");
+        });
+        els.areaPills.querySelectorAll(".pill").forEach((p) => {
+          p.classList.toggle("active", p.dataset.area === "Todas");
+        });
+        renderJobs();
+        setRoute("vagas", true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    els.companiesContainer.appendChild(card);
+  });
+}
+
 function bindEvents() {
   els.themeToggle.addEventListener("click", toggleTheme);
+
+  els.tabVagas.addEventListener("click", (e) => {
+    e.preventDefault();
+    setRoute("vagas", true);
+  });
+
+  els.tabEmpresas.addEventListener("click", (e) => {
+    e.preventDefault();
+    setRoute("empresas", true);
+  });
+
+  window.addEventListener("hashchange", syncRouteFromHash);
+
+  els.companySearchInput.addEventListener("input", (e) => {
+    state.companySearch = e.target.value;
+    renderCompanies();
+  });
+
+  els.companyCategoryPills.addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-cat]");
+    if (!btn) return;
+    state.companyCategory = btn.dataset.cat;
+    els.companyCategoryPills.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+    btn.classList.add("active");
+    renderCompanies();
+  });
 
   els.contactSettingsBtn.addEventListener("click", () => openCvModal(null, true));
   els.cvModalClose.addEventListener("click", closeCvModal);
@@ -931,10 +1104,11 @@ function bindEvents() {
 async function loadData() {
   const bust = Date.now();
   try {
-    const [metaRes, jobsRes, cvRes] = await Promise.all([
+    const [metaRes, jobsRes, cvRes, compRes] = await Promise.all([
       fetch(`./data/meta.json?v=${bust}`),
       fetch(`./data/jobs.json?v=${bust}`),
       fetch(`./data/cv-base.json?v=${bust}`),
+      fetch(`./data/companies.json?v=${bust}`),
     ]);
     if (!metaRes.ok || !jobsRes.ok) throw new Error("Falha ao carregar dados JSON");
     state.meta = await metaRes.json();
@@ -942,6 +1116,10 @@ async function loadData() {
     state.jobs = Array.isArray(jobsData) ? jobsData : [];
     if (cvRes.ok) {
       state.cvBase = await cvRes.json();
+    }
+    if (compRes.ok) {
+      const compData = await compRes.json();
+      state.companies = Array.isArray(compData) ? compData : [];
     }
   } catch (err) {
     console.error(err);
@@ -954,8 +1132,10 @@ async function loadData() {
   }
   renderMeta(state.meta, state.jobs);
   renderJobs();
+  renderCompanies();
 }
 
 initTheme();
+syncRouteFromHash();
 bindEvents();
 loadData();
